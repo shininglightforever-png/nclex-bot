@@ -4653,5 +4653,170 @@
   "num": 930,
   "topic": "Electrolytes",
   "question": "A client with severe hyponatremia is receiving IV 3% sodium chloride. Which action is most important?"
+ },
+ {
+  "num": 931,
+  "topic": "Cardiac",
+  "question": "A client has a new pacemaker. The monitor shows pacing spikes that are not followed by a QRS complex. What does this mean?"
+ },
+ {
+  "num": 932,
+  "topic": "Neuro",
+  "question": "A client with a head injury has a MAP of 90 mmHg and an ICP of 20 mmHg. What is the cerebral perfusion pressure (CPP)?"
+ },
+ {
+  "num": 933,
+  "topic": "Newborn",
+  "question": "A newborn has frothy drooling, then coughs, chokes and turns blue during the first feeding. What should the nurse suspect?"
+ },
+ {
+  "num": 934,
+  "topic": "Respiratory",
+  "question": "A client had a total laryngectomy and now has a permanent neck stoma. Which instruction is most important?"
+ },
+ {
+  "num": 935,
+  "topic": "Mental Health",
+  "question": "A client who strongly dislikes a coworker is always overly kind and sweet to that coworker. Which defense mechanism is this?"
+ },
+ {
+  "num": 936,
+  "topic": "Pharmacology",
+  "question": "Heparin 25,000 units is mixed in 500 mL. The order is 1,000 units per hour. At what rate should the nurse set the pump?"
+ },
+ {
+  "num": 937,
+  "topic": "Endocrine",
+  "question": "A client's glucose is 62 mg/dL. The client is alert and drinks 4 oz of juice. When should the nurse recheck the glucose?"
+ },
+ {
+  "num": 938,
+  "topic": "Renal",
+  "question": "Which condition is a prerenal cause of acute kidney injury?"
+ },
+ {
+  "num": 939,
+  "topic": "IV Therapy",
+  "question": "A client's central line tubing disconnects. The client suddenly has chest pain, dyspnea and low BP. How should the nurse position the client?"
+ },
+ {
+  "num": 940,
+  "topic": "Cardiac",
+  "question": "A client's echocardiogram report lists an ejection fraction. Which value is normal for an adult?"
+ },
+ {
+  "num": 941,
+  "topic": "Maternity",
+  "question": "A pregnant client develops a DVT and needs an anticoagulant. Which medication should the nurse expect?"
+ },
+ {
+  "num": 942,
+  "topic": "Wound Care",
+  "question": "The nurse empties a client's Jackson-Pratt (JP) bulb drain. What should the nurse do before closing the port?"
+ },
+ {
+  "num": 943,
+  "topic": "Immune",
+  "question": "A client has HIV. Which CD4 count meets the definition of AIDS?"
+ },
+ {
+  "num": 944,
+  "topic": "Musculoskeletal",
+  "question": "A client uses a continuous passive motion (CPM) machine after a total knee replacement. Which action is correct?"
+ },
+ {
+  "num": 945,
+  "topic": "IV Therapy",
+  "question": "The order is 1,000 mL of normal saline over 8 hours. At what rate should the nurse set the IV pump?"
+ },
+ {
+  "num": 946,
+  "topic": "Cardiac",
+  "question": "A client starts niacin to lower cholesterol. Which side effect should the nurse teach the client to expect?"
+ },
+ {
+  "num": 947,
+  "topic": "Newborn",
+  "question": "Parents worry their newborn lost weight in the first few days. Up to how much weight loss is usually considered normal?"
+ },
+ {
+  "num": 948,
+  "topic": "Fundamentals",
+  "question": "A client who speaks little English needs discharge teaching. What should the nurse do?"
+ },
+ {
+  "num": 949,
+  "topic": "Peds Skin",
+  "question": "A child has atopic dermatitis (eczema). Which instruction should the nurse give the parents?"
+ },
+ {
+  "num": 950,
+  "topic": "Oncology",
+  "question": "A client with cancer has constant pain all day. Which pain medication schedule is best?"
+ },
+ {
+  "num": 951,
+  "topic": "Respiratory",
+  "question": "A client on a ventilator has the PEEP increased. Which finding should the nurse watch for?"
+ },
+ {
+  "num": 952,
+  "topic": "Safety",
+  "question": "The nurse gives 2 mg from a 4 mg vial of morphine. What should happen with the remaining 2 mg?"
+ },
+ {
+  "num": 953,
+  "topic": "Pharmacology",
+  "question": "A client is prescribed benzonatate capsules for a cough. Which instruction is correct?"
+ },
+ {
+  "num": 954,
+  "topic": "Peds Neuro",
+  "question": "Which finding in a 9-month-old should the nurse report as a possible sign of cerebral palsy?"
+ },
+ {
+  "num": 955,
+  "topic": "Fundamentals",
+  "question": "The nurse finishes teaching a client about a new inhaler. Which method best confirms understanding?"
+ },
+ {
+  "num": 956,
+  "topic": "Pharmacology",
+  "question": "A client taking warfarin wants to start ginkgo biloba for memory. What is the main concern?"
+ },
+ {
+  "num": 957,
+  "topic": "GI",
+  "question": "During a continuous tube feeding, a client has abdominal distention and vomits. What should the nurse do first?"
+ },
+ {
+  "num": 958,
+  "topic": "Pain",
+  "question": "A client is prescribed lidocaine 5% patches for nerve pain. Which instruction is correct?"
+ },
+ {
+  "num": 959,
+  "topic": "Mental Health",
+  "question": "A client has trouble falling asleep. Which instruction promotes better sleep?"
+ },
+ {
+  "num": 960,
+  "topic": "Renal",
+  "question": "A client has urge incontinence with a sudden, strong need to void. Which intervention should the nurse teach?"
+ },
+ {
+  "num": 961,
+  "topic": "Fluids",
+  "question": "A client with heart failure gained 2 kg overnight. About how much extra fluid does this equal?"
+ },
+ {
+  "num": 962,
+  "topic": "Skin",
+  "question": "A client on bed rest is at high risk for a pressure injury. At minimum, how often should the nurse reposition the client?"
+ },
+ {
+  "num": 963,
+  "topic": "Cardiac",
+  "question": "A client is scheduled for a cardiac catheterization with contrast dye. Which lab result should the nurse report before the procedure?"
  }
 ]
