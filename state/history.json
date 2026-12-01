@@ -4983,5 +4983,170 @@
   "num": 996,
   "topic": "Safety",
   "question": "An adult steps on a rusty nail. The last tetanus shot was 12 years ago. What should the nurse expect?"
+ },
+ {
+  "num": 997,
+  "topic": "Cardiac",
+  "question": "The nurse places 5-lead telemetry electrodes. Where does the white lead go?"
+ },
+ {
+  "num": 998,
+  "topic": "Peds",
+  "question": "Parents of a 7-month-old ask about giving honey to soothe a cough. What should the nurse say?"
+ },
+ {
+  "num": 999,
+  "topic": "Hematology",
+  "question": "A client has G6PD deficiency. Which food should the client avoid?"
+ },
+ {
+  "num": 1000,
+  "topic": "Respiratory",
+  "question": "A client will get nebulized acetylcysteine to thin thick mucus. Which medication is often given first?"
+ },
+ {
+  "num": 1001,
+  "topic": "Pharmacology",
+  "question": "A client taking daily NSAIDs is prescribed misoprostol to protect the stomach. Which teaching is most important?"
+ },
+ {
+  "num": 1002,
+  "topic": "Peds",
+  "question": "Which home water heater setting helps prevent scald burns in young children?"
+ },
+ {
+  "num": 1003,
+  "topic": "Renal",
+  "question": "Continuous bladder irrigation: 3,000 mL of irrigant was infused and total drainage is 3,800 mL. What is the true urine output?"
+ },
+ {
+  "num": 1004,
+  "topic": "Mental Health",
+  "question": "Which finding is most typical of antisocial personality disorder?"
+ },
+ {
+  "num": 1005,
+  "topic": "Maternity",
+  "question": "A client with type 1 diabetes is pregnant. How do insulin needs usually change after the first trimester?"
+ },
+ {
+  "num": 1006,
+  "topic": "Neuro",
+  "question": "A client has right-sided weakness after a stroke. How should the nurse teach the client to put on a shirt?"
+ },
+ {
+  "num": 1007,
+  "topic": "Pharmacology",
+  "question": "A client starts linezolid for a resistant infection. Which food should the client limit?"
+ },
+ {
+  "num": 1008,
+  "topic": "Respiratory",
+  "question": "Which end-tidal CO2 reading is within the normal range for an adult?"
+ },
+ {
+  "num": 1009,
+  "topic": "Cardiac",
+  "question": "A client with a STEMI may get a fibrinolytic. Which history is a contraindication?"
+ },
+ {
+  "num": 1010,
+  "topic": "Peds",
+  "question": "A parent asks about teething relief for a 10-month-old. Which product should the nurse advise against?"
+ },
+ {
+  "num": 1011,
+  "topic": "Legal + Ethics",
+  "question": "An off-duty nurse stops to help at a car crash. Which statement about Good Samaritan laws is correct?"
+ },
+ {
+  "num": 1012,
+  "topic": "Electrolytes",
+  "question": "Which client is most at risk for hyponatremia?"
+ },
+ {
+  "num": 1013,
+  "topic": "Musculoskeletal",
+  "question": "Back pain shoots down the leg when the nurse raises the client's straightened leg. What should the nurse suspect?"
+ },
+ {
+  "num": 1014,
+  "topic": "GI",
+  "question": "A client with bleeding varices has a balloon tamponade tube. Which item must be kept at the bedside?"
+ },
+ {
+  "num": 1015,
+  "topic": "Endocrine",
+  "question": "A client takes acarbose with insulin and has low blood sugar. Which treatment works best?"
+ },
+ {
+  "num": 1016,
+  "topic": "Safety",
+  "question": "An adult in the cafeteria grabs the throat and cannot speak or cough. What should the nurse do?"
+ },
+ {
+  "num": 1017,
+  "topic": "Mental Health",
+  "question": "A client says, \"I'll take the cake, the rake, the lake.\" What is this called?"
+ },
+ {
+  "num": 1018,
+  "topic": "Cardiac",
+  "question": "A client is starting prazosin for hypertension. Which instruction is most important for the first dose?"
+ },
+ {
+  "num": 1019,
+  "topic": "Maternity",
+  "question": "A client at 9 weeks of pregnancy has a transabdominal ultrasound today. Which instruction is correct?"
+ },
+ {
+  "num": 1020,
+  "topic": "Skin",
+  "question": "A client has a slow-healing pressure injury. Which nutrient is most important for wound healing?"
+ },
+ {
+  "num": 1021,
+  "topic": "Respiratory",
+  "question": "After shift report, which client should the nurse assess first?"
+ },
+ {
+  "num": 1022,
+  "topic": "Endocrine",
+  "question": "A client with Addison disease takes fludrocortisone. Which finding should the client report?"
+ },
+ {
+  "num": 1023,
+  "topic": "Infection Control",
+  "question": "A client was just bitten by a stray dog. What is the first action?"
+ },
+ {
+  "num": 1024,
+  "topic": "Cardiac",
+  "question": "A client with rapid atrial fibrillation gets IV diltiazem. Which finding should the nurse watch for most?"
+ },
+ {
+  "num": 1025,
+  "topic": "Peds",
+  "question": "A child with spina bifida is admitted. Which precaution is most important?"
+ },
+ {
+  "num": 1026,
+  "topic": "GI",
+  "question": "How long should the nurse listen in each quadrant before documenting absent bowel sounds?"
+ },
+ {
+  "num": 1027,
+  "topic": "Safety",
+  "question": "Why do some drug labels use tall man letters, like hydrOXYzine and hydrALAZINE?"
+ },
+ {
+  "num": 1028,
+  "topic": "Oncology",
+  "question": "Which finding is an early warning sign of laryngeal cancer?"
+ },
+ {
+  "num": 1029,
+  "topic": "Respiratory",
+  "question": "A client with COPD is losing weight and gets short of breath while eating. Which instruction is best?"
  }
 ]
