@@ -5148,5 +5148,170 @@
   "num": 1029,
   "topic": "Respiratory",
   "question": "A client with COPD is losing weight and gets short of breath while eating. Which instruction is best?"
+ },
+ {
+  "num": 1030,
+  "topic": "Cardiac",
+  "question": "A client with heart failure is on an IV dobutamine infusion. Which finding should the nurse report right away?"
+ },
+ {
+  "num": 1031,
+  "topic": "GI",
+  "question": "The nurse needs to irrigate a client's nasogastric tube that is on suction. Which solution should the nurse use?"
+ },
+ {
+  "num": 1032,
+  "topic": "Peds",
+  "question": "Which finding should the nurse expect in a child with hand, foot and mouth disease?"
+ },
+ {
+  "num": 1033,
+  "topic": "Electrolytes",
+  "question": "The nurse inflates a BP cuff on a client's arm and the hand and wrist spasm. Which imbalance does this suggest?"
+ },
+ {
+  "num": 1034,
+  "topic": "Mental Health",
+  "question": "Before surgery, a client says, \"I will not think about my bills until I get home.\" Which defense mechanism is this?"
+ },
+ {
+  "num": 1035,
+  "topic": "Endocrine",
+  "question": "A client uses an insulin pump. How often should the infusion set and site usually be changed?"
+ },
+ {
+  "num": 1036,
+  "topic": "Neuro",
+  "question": "The nurse touches the back of the throat to test the gag reflex. Which cranial nerves are being tested?"
+ },
+ {
+  "num": 1037,
+  "topic": "Respiratory",
+  "question": "A client gets oxygen at 2 L/min by nasal cannula. About what FiO2 does this deliver?"
+ },
+ {
+  "num": 1038,
+  "topic": "Maternity",
+  "question": "On day 3 after birth, a breastfeeding client has full, hard, tender breasts. Which action helps most?"
+ },
+ {
+  "num": 1039,
+  "topic": "Safety",
+  "question": "Which finding is the best reason for the nurse to call the rapid response team?"
+ },
+ {
+  "num": 1040,
+  "topic": "Hematology",
+  "question": "A client with sickle cell disease starts hydroxyurea. Which lab should the nurse monitor closely?"
+ },
+ {
+  "num": 1041,
+  "topic": "Cardiac",
+  "question": "The monitor shows PR intervals that get longer with each beat until a QRS is dropped. Which rhythm is this?"
+ },
+ {
+  "num": 1042,
+  "topic": "Renal",
+  "question": "After lying on the floor for hours after a fall, a client has tea-colored urine and a very high CK. Which treatment should the nurse expect?"
+ },
+ {
+  "num": 1043,
+  "topic": "Peds",
+  "question": "An infant with a cleft palate is waiting for surgery. Which feeding method should the nurse teach?"
+ },
+ {
+  "num": 1044,
+  "topic": "Oncology",
+  "question": "A client had a left mastectomy with lymph node removal. Which instruction is correct?"
+ },
+ {
+  "num": 1045,
+  "topic": "Endocrine",
+  "question": "A client with diabetes takes insulin and asks about drinking alcohol. Which instruction is correct?"
+ },
+ {
+  "num": 1046,
+  "topic": "Infection Control",
+  "question": "A client on droplet precautions must go to radiology. What should the client wear during transport?"
+ },
+ {
+  "num": 1047,
+  "topic": "Respiratory",
+  "question": "A client with pleurisy has sharp chest pain with deep breaths. Which action should the nurse teach?"
+ },
+ {
+  "num": 1048,
+  "topic": "Mental Health",
+  "question": "A client taking lithium asks about relief for a sore knee. Which option should the client avoid?"
+ },
+ {
+  "num": 1049,
+  "topic": "Musculoskeletal",
+  "question": "A client's bone density scan shows a T-score of -2.7. What does this result mean?"
+ },
+ {
+  "num": 1050,
+  "topic": "GI",
+  "question": "A client is prescribed oral bisacodyl tablets. Which instruction should the nurse give?"
+ },
+ {
+  "num": 1051,
+  "topic": "Maternity",
+  "question": "A client at 38 weeks of pregnancy has a biophysical profile. Which score is reassuring?"
+ },
+ {
+  "num": 1052,
+  "topic": "Neuro",
+  "question": "A client is in the postictal phase after a tonic-clonic seizure. Which finding should the nurse expect?"
+ },
+ {
+  "num": 1053,
+  "topic": "Fundamentals",
+  "question": "Which client goal is written correctly?"
+ },
+ {
+  "num": 1054,
+  "topic": "Burns",
+  "question": "Which finding fits a superficial partial-thickness burn?"
+ },
+ {
+  "num": 1055,
+  "topic": "Pharmacology",
+  "question": "A client applies a scopolamine patch for motion sickness. Which instruction is correct?"
+ },
+ {
+  "num": 1056,
+  "topic": "Mental Health",
+  "question": "A client repeats every word the nurse says. What is this called?"
+ },
+ {
+  "num": 1057,
+  "topic": "Peds",
+  "question": "A teen with scoliosis gets a standard back brace. How many hours a day is it usually worn?"
+ },
+ {
+  "num": 1058,
+  "topic": "GI",
+  "question": "A client with hepatic encephalopathy takes lactulose. Which medication may be added to lower ammonia?"
+ },
+ {
+  "num": 1059,
+  "topic": "Endocrine",
+  "question": "The nurse checks a client's capillary blood glucose. Where should the nurse prick the finger?"
+ },
+ {
+  "num": 1060,
+  "topic": "Priority",
+  "question": "A nurse floats from the postpartum unit to a medical unit. Which client is best to assign?"
+ },
+ {
+  "num": 1061,
+  "topic": "Cardiac",
+  "question": "A client is scheduled for a stress test with adenosine. What should the client avoid for 24 hours before the test?"
+ },
+ {
+  "num": 1062,
+  "topic": "Pain",
+  "question": "A client with advanced dementia cannot speak. Which tool is best for the nurse to assess pain?"
  }
 ]
