@@ -5313,5 +5313,170 @@
   "num": 1062,
   "topic": "Pain",
   "question": "A client with advanced dementia cannot speak. Which tool is best for the nurse to assess pain?"
+ },
+ {
+  "num": 1063,
+  "topic": "Cardiac",
+  "question": "A client had a cardiac catheterization through the right radial artery. Which assessment is the priority?"
+ },
+ {
+  "num": 1064,
+  "topic": "Neuro",
+  "question": "An older adult on warfarin fell 1 week ago. Now the client has a worsening headache and new confusion. What should the nurse suspect?"
+ },
+ {
+  "num": 1065,
+  "topic": "Oncology",
+  "question": "A client is receiving cyclophosphamide for cancer. Which instruction is most important?"
+ },
+ {
+  "num": 1066,
+  "topic": "Respiratory",
+  "question": "A client received the BCG vaccine as a child. Which TB screening test is preferred?"
+ },
+ {
+  "num": 1067,
+  "topic": "Endocrine",
+  "question": "A client takes repaglinide before each meal. The client plans to skip lunch today. What should the nurse teach?"
+ },
+ {
+  "num": 1068,
+  "topic": "Maternity",
+  "question": "On day 1 after birth, a breastfeeding client has cramping during feedings. What should the nurse explain?"
+ },
+ {
+  "num": 1069,
+  "topic": "GI",
+  "question": "During a colostomy irrigation, the client reports abdominal cramping. What should the nurse do first?"
+ },
+ {
+  "num": 1070,
+  "topic": "Peds",
+  "question": "Parents ask how to tell if their toddler is ready for toilet training. Which sign shows readiness?"
+ },
+ {
+  "num": 1071,
+  "topic": "Mental Health",
+  "question": "A client just told of a cancer diagnosis talks only about cell counts and research, showing no feelings. Which defense mechanism is this?"
+ },
+ {
+  "num": 1072,
+  "topic": "Neuro",
+  "question": "The nurse asks a client to clench the teeth while feeling the jaw muscles. Which cranial nerve is being tested?"
+ },
+ {
+  "num": 1073,
+  "topic": "Infection",
+  "question": "A teen has infectious mononucleosis and an enlarged spleen. Which instruction is most important?"
+ },
+ {
+  "num": 1074,
+  "topic": "Vascular",
+  "question": "A client has Buerger disease (thromboangiitis obliterans). Which instruction is most important?"
+ },
+ {
+  "num": 1075,
+  "topic": "Renal",
+  "question": "A client with a new ileal conduit has mucus threads in the urine. What should the nurse do?"
+ },
+ {
+  "num": 1076,
+  "topic": "Respiratory",
+  "question": "One day after abdominal surgery, a client is afraid to cough because of pain. What should the nurse teach?"
+ },
+ {
+  "num": 1077,
+  "topic": "Hematology",
+  "question": "A client is on a heparin infusion. The aPTT control is 30 seconds. Which result is usually in the therapeutic range?"
+ },
+ {
+  "num": 1078,
+  "topic": "Peds",
+  "question": "Which supplement is recommended for a healthy infant who is only breastfed?"
+ },
+ {
+  "num": 1079,
+  "topic": "Safety",
+  "question": "A hiker is bitten on the lower leg by a venomous snake. Which first aid action is correct?"
+ },
+ {
+  "num": 1080,
+  "topic": "Mental Health",
+  "question": "A client with schizophrenia says, \"I need my flobberdash to get better.\" What is this called?"
+ },
+ {
+  "num": 1081,
+  "topic": "GI",
+  "question": "The nurse is about to remove a client's nasogastric tube. What should the client do as the tube is pulled out?"
+ },
+ {
+  "num": 1082,
+  "topic": "Cardiac",
+  "question": "A client had a heart transplant. Why should the client warm up longer before exercise?"
+ },
+ {
+  "num": 1083,
+  "topic": "Skin",
+  "question": "A client has athlete's foot (tinea pedis). Which instruction should the nurse give?"
+ },
+ {
+  "num": 1084,
+  "topic": "Maternity",
+  "question": "During labor, a client breathing fast reports dizziness and tingling fingers. What should the nurse do?"
+ },
+ {
+  "num": 1085,
+  "topic": "Electrolytes",
+  "question": "A client has vomited for 2 days. Which acid-base imbalance is most likely?"
+ },
+ {
+  "num": 1086,
+  "topic": "Delegation",
+  "question": "Which is one of the five rights of delegation?"
+ },
+ {
+  "num": 1087,
+  "topic": "Pharmacology",
+  "question": "Naloxone reversed a client's morphine sedation. Why must the nurse keep monitoring closely?"
+ },
+ {
+  "num": 1088,
+  "topic": "Peds",
+  "question": "Which finding should the nurse expect in a 6-year-old with Legg-Calve-Perthes disease?"
+ },
+ {
+  "num": 1089,
+  "topic": "Older Adult",
+  "question": "The nurse teaches an older adult about hearing aid care. Which instruction is correct?"
+ },
+ {
+  "num": 1090,
+  "topic": "Burns",
+  "question": "A client spills hot coffee on the forearm. The skin is red and painful. Which first aid is best?"
+ },
+ {
+  "num": 1091,
+  "topic": "Electrolytes",
+  "question": "Which serum osmolality is within the normal adult range?"
+ },
+ {
+  "num": 1092,
+  "topic": "Musculoskeletal",
+  "question": "A client has a long leg cast. Which exercise helps keep thigh muscle strength?"
+ },
+ {
+  "num": 1093,
+  "topic": "Respiratory",
+  "question": "A client on 5 L/min oxygen by nasal cannula has a dry, sore nose. Which action helps?"
+ },
+ {
+  "num": 1094,
+  "topic": "Hematology",
+  "question": "Which findings should the nurse expect in a client with aplastic anemia?"
+ },
+ {
+  "num": 1095,
+  "topic": "Fundamentals",
+  "question": "A client ate 240 mL of ice chips. How much fluid intake should the nurse record?"
  }
 ]
