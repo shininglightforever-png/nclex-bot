@@ -5478,5 +5478,170 @@
   "num": 1095,
   "topic": "Fundamentals",
   "question": "A client ate 240 mL of ice chips. How much fluid intake should the nurse record?"
+ },
+ {
+  "num": 1096,
+  "topic": "Cardiac",
+  "question": "A client has an intra-aortic balloon pump placed through the femoral artery. The left radial pulse suddenly weakens. What should the nurse suspect?"
+ },
+ {
+  "num": 1097,
+  "topic": "Neuro",
+  "question": "The nurse places a vibrating tuning fork on the middle of the client's head and asks where the sound is heard. Which cranial nerve is being tested?"
+ },
+ {
+  "num": 1098,
+  "topic": "Pharmacology",
+  "question": "A client is starting simvastatin. When should the nurse teach the client to take it?"
+ },
+ {
+  "num": 1099,
+  "topic": "Respiratory",
+  "question": "After a car crash, a client has an open chest wound that makes a sucking sound with each breath. What should the nurse apply first?"
+ },
+ {
+  "num": 1100,
+  "topic": "Peds",
+  "question": "A newborn has Down syndrome (trisomy 21). Which condition should the nurse watch for because it is common in these infants?"
+ },
+ {
+  "num": 1101,
+  "topic": "Electrolytes",
+  "question": "A client has a serum calcium of 12.8 mg/dL with confusion and muscle weakness. Which treatment should the nurse expect first?"
+ },
+ {
+  "num": 1102,
+  "topic": "Maternity",
+  "question": "A client at 34 weeks of pregnancy was in a car crash. She now has sudden severe abdominal pain and a hard, rigid uterus. What should the nurse suspect?"
+ },
+ {
+  "num": 1103,
+  "topic": "Mental Health",
+  "question": "A client yells at a coworker, then brings the coworker coffee the next morning to make up for it. Which defense mechanism is this?"
+ },
+ {
+  "num": 1104,
+  "topic": "Pharmacology",
+  "question": "The order is amoxicillin 500 mg by mouth. The bottle reads 250 mg per 5 mL. How many mL should the nurse give?"
+ },
+ {
+  "num": 1105,
+  "topic": "Respiratory",
+  "question": "A client had a pneumonectomy (removal of one lung) yesterday. How should the nurse position the client?"
+ },
+ {
+  "num": 1106,
+  "topic": "GI",
+  "question": "A client is admitted with an acute flare of diverticulitis. Which diet should the nurse expect at first?"
+ },
+ {
+  "num": 1107,
+  "topic": "Safety",
+  "question": "A farmworker exposed to an organophosphate pesticide has heavy sweating, drooling, pinpoint pupils and a slow heart rate. Which medication should the nurse expect?"
+ },
+ {
+  "num": 1108,
+  "topic": "Cardiac",
+  "question": "A client had a large heart attack 6 hours ago. Which findings suggest cardiogenic shock?"
+ },
+ {
+  "num": 1109,
+  "topic": "Neuro",
+  "question": "A client with multiple sclerosis starts interferon beta injections. Which side effect is most common?"
+ },
+ {
+  "num": 1110,
+  "topic": "Peds",
+  "question": "Which milestone should the nurse expect in a healthy 4-month-old?"
+ },
+ {
+  "num": 1111,
+  "topic": "Renal",
+  "question": "During hemodialysis, a client's BP drops to 84/50 mmHg and the client feels dizzy. What should the nurse do first?"
+ },
+ {
+  "num": 1112,
+  "topic": "Oncology",
+  "question": "A client received chemotherapy. When is the white blood cell count usually at its lowest (the nadir)?"
+ },
+ {
+  "num": 1113,
+  "topic": "Endocrine",
+  "question": "Which fasting plasma glucose result meets the criterion for a diagnosis of diabetes?"
+ },
+ {
+  "num": 1114,
+  "topic": "GI",
+  "question": "Which lab result is the most specific sign of liver cell damage?"
+ },
+ {
+  "num": 1115,
+  "topic": "Musculoskeletal",
+  "question": "A client with a leg cast says the skin under the cast itches. Which instruction should the nurse give?"
+ },
+ {
+  "num": 1116,
+  "topic": "Mental Health",
+  "question": "A client with mania talks fast and jumps from one topic to another with loose connections. What is this called?"
+ },
+ {
+  "num": 1117,
+  "topic": "Infection Control",
+  "question": "A toddler is admitted with diarrhea caused by rotavirus. Which precautions should the nurse use?"
+ },
+ {
+  "num": 1118,
+  "topic": "Maternity",
+  "question": "A client at 32 weeks of pregnancy has heartburn after meals. Which instruction should the nurse give?"
+ },
+ {
+  "num": 1119,
+  "topic": "IV Therapy",
+  "question": "The order is 500 mL of IV fluid over 4 hours. The drop factor is 20 gtt/mL. How many drops per minute should the nurse set?"
+ },
+ {
+  "num": 1120,
+  "topic": "Respiratory",
+  "question": "A client with long-term COPD has a hemoglobin of 18.5 g/dL. What is the most likely cause?"
+ },
+ {
+  "num": 1121,
+  "topic": "Safety",
+  "question": "A client with severe hypothermia arrives in the ED. Which action is most important while moving the client?"
+ },
+ {
+  "num": 1122,
+  "topic": "Newborn",
+  "question": "The nurse strokes a newborn's cheek and the baby turns toward the touch and opens the mouth. Which reflex is this?"
+ },
+ {
+  "num": 1123,
+  "topic": "Oncology",
+  "question": "Which finding should the nurse expect in a client with multiple myeloma?"
+ },
+ {
+  "num": 1124,
+  "topic": "Legal + Ethics",
+  "question": "An alert adult refuses a blood transfusion because of religious beliefs. Which ethical principle supports honoring this choice?"
+ },
+ {
+  "num": 1125,
+  "topic": "Endocrine",
+  "question": "A client with type 1 diabetes plans a 30 minute walk. Blood glucose is 80 mg/dL. What should the nurse tell the client?"
+ },
+ {
+  "num": 1126,
+  "topic": "Electrolytes",
+  "question": "A client with low calcium is told to eat more calcium. Which food is the best source?"
+ },
+ {
+  "num": 1127,
+  "topic": "GI",
+  "question": "A client asks how hepatitis C is mainly spread. Which response by the nurse is correct?"
+ },
+ {
+  "num": 1128,
+  "topic": "Priority",
+  "question": "After report, which client should the nurse see first?"
  }
 ]
