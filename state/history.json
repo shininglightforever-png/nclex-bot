@@ -5643,5 +5643,170 @@
   "num": 1128,
   "topic": "Priority",
   "question": "After report, which client should the nurse see first?"
+ },
+ {
+  "num": 1129,
+  "topic": "Endocrine",
+  "question": "A client in thyroid storm has a temperature of 104\u00b0F (40\u00b0C). Which medication should the nurse expect for the fever?"
+ },
+ {
+  "num": 1130,
+  "topic": "Mental Health",
+  "question": "A client with mania says, \"I feel fine, mine, sign, line, shine.\" What is this called?"
+ },
+ {
+  "num": 1131,
+  "topic": "Peds",
+  "question": "An infant has a red diaper rash. Which instruction should the nurse give the parents?"
+ },
+ {
+  "num": 1132,
+  "topic": "Cardiac",
+  "question": "After chest surgery, a client has low BP, muffled heart sounds and distended neck veins. What should the nurse suspect?"
+ },
+ {
+  "num": 1133,
+  "topic": "Maternity",
+  "question": "On day 3 after birth, a client is tearful and moody but eats, sleeps and cares for her baby. What should the nurse say?"
+ },
+ {
+  "num": 1134,
+  "topic": "Renal",
+  "question": "A client has not voided for 6 hours since the urinary catheter was removed. The lower abdomen feels full. What should the nurse do first?"
+ },
+ {
+  "num": 1135,
+  "topic": "Respiratory",
+  "question": "A client having an asthma attack was wheezing loudly. Now the chest is quiet and the client is drowsy. What does this mean?"
+ },
+ {
+  "num": 1136,
+  "topic": "Pharmacology",
+  "question": "A client is starting disulfiram for alcohol use disorder. Which product should the client avoid?"
+ },
+ {
+  "num": 1137,
+  "topic": "Older Adult",
+  "question": "An older adult has thin, fragile skin. Which action helps prevent skin tears?"
+ },
+ {
+  "num": 1138,
+  "topic": "Neuro",
+  "question": "A client with a head injury has arms flexed tightly to the chest, fists clenched and legs extended. What is this called?"
+ },
+ {
+  "num": 1139,
+  "topic": "GI",
+  "question": "A client has lactose intolerance. Which dairy food is usually best tolerated?"
+ },
+ {
+  "num": 1140,
+  "topic": "Legal + Ethics",
+  "question": "The nurse tells a client the truth about a medication error, even though it is uncomfortable. Which ethical principle is this?"
+ },
+ {
+  "num": 1141,
+  "topic": "Vascular",
+  "question": "A client has varicose veins. Which instruction should the nurse give?"
+ },
+ {
+  "num": 1142,
+  "topic": "Pharmacology",
+  "question": "Parents ask about a cough syrup with codeine for their 8-year-old. What should the nurse say?"
+ },
+ {
+  "num": 1143,
+  "topic": "Safety",
+  "question": "A runner on a hot day is confused, with hot skin and a temperature of 105.8\u00b0F (41\u00b0C). What is the priority?"
+ },
+ {
+  "num": 1144,
+  "topic": "Priority",
+  "question": "After report, which client should the nurse see first?"
+ },
+ {
+  "num": 1145,
+  "topic": "Maternity",
+  "question": "A pregnant client has new dark patches on the forehead and cheeks. What should the nurse tell her?"
+ },
+ {
+  "num": 1146,
+  "topic": "Musculoskeletal",
+  "question": "A client is in Buck (skin) traction before hip surgery. Which assessment is most important?"
+ },
+ {
+  "num": 1147,
+  "topic": "Peds Cardiac",
+  "question": "Which finding should the nurse expect in an infant with a ventricular septal defect (VSD)?"
+ },
+ {
+  "num": 1148,
+  "topic": "Fundamentals",
+  "question": "The nurse uses a tympanic thermometer on an adult. How should the nurse pull the ear?"
+ },
+ {
+  "num": 1149,
+  "topic": "Mental Health",
+  "question": "After a stressful argument, a client suddenly cannot move one arm. Tests show no physical cause and the client seems calm. What is suspected?"
+ },
+ {
+  "num": 1150,
+  "topic": "Neuro",
+  "question": "After a right-sided stroke, a client ignores the left side of the body. Which action should the nurse take?"
+ },
+ {
+  "num": 1151,
+  "topic": "GI",
+  "question": "A client had gastric bypass surgery. Which diet instruction should the nurse give?"
+ },
+ {
+  "num": 1152,
+  "topic": "Oncology",
+  "question": "A client with metastatic cancer has new back pain and leg weakness. What should the nurse suspect?"
+ },
+ {
+  "num": 1153,
+  "topic": "IV Therapy",
+  "question": "A client's IV site is red, warm and tender with a red streak along the vein. What should the nurse do first?"
+ },
+ {
+  "num": 1154,
+  "topic": "Respiratory",
+  "question": "The nurse teaches a client to use a small-volume nebulizer. Which instruction is correct?"
+ },
+ {
+  "num": 1155,
+  "topic": "Legal",
+  "question": "A client with advanced dementia can no longer make decisions. Who should make health care decisions?"
+ },
+ {
+  "num": 1156,
+  "topic": "Peds",
+  "question": "A parent of a 6-week-old reports a rectal temperature of 100.6\u00b0F (38.1\u00b0C). What should the nurse advise?"
+ },
+ {
+  "num": 1157,
+  "topic": "Neuro",
+  "question": "A client had a lumbar laminectomy today. How should the nurse turn the client?"
+ },
+ {
+  "num": 1158,
+  "topic": "Pharmacology",
+  "question": "A client has bloody diarrhea and a fever of 102\u00b0F (38.9\u00b0C). Which product should the client avoid?"
+ },
+ {
+  "num": 1159,
+  "topic": "Safety",
+  "question": "When should the surgical team perform the time-out?"
+ },
+ {
+  "num": 1160,
+  "topic": "GI",
+  "question": "How should the nurse measure a nasogastric tube before insertion?"
+ },
+ {
+  "num": 1161,
+  "topic": "Assessment",
+  "question": "The nurse presses on a client's nail bed. Which capillary refill time is normal for an adult?"
  }
 ]
