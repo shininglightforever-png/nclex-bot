@@ -5973,5 +5973,170 @@
   "num": 1194,
   "topic": "Cardiac",
   "question": "A client in hypertensive emergency is on an IV BP medication. How much should BP drop in the first hour?"
+ },
+ {
+  "num": 1195,
+  "topic": "Cardiac",
+  "question": "During adult cardiac arrest, what is the usual IV epinephrine dose?"
+ },
+ {
+  "num": 1196,
+  "topic": "Newborn",
+  "question": "The nurse turns a newborn's head to one side. The arm on that side extends and the other arm flexes. Which reflex is this?"
+ },
+ {
+  "num": 1197,
+  "topic": "Mental Health",
+  "question": "A client answers a simple question with many extra details but finally gets to the answer. What is this called?"
+ },
+ {
+  "num": 1198,
+  "topic": "Antidotes",
+  "question": "A client took too many metoprolol tablets. HR is 38/min and BP stays low after atropine. Which medication should the nurse expect?"
+ },
+ {
+  "num": 1199,
+  "topic": "Peds",
+  "question": "Which finding suggests acute otitis media in a 10-month-old?"
+ },
+ {
+  "num": 1200,
+  "topic": "Safety",
+  "question": "A cleaning chemical spills in a client care area. Where should the nurse find safe cleanup information?"
+ },
+ {
+  "num": 1201,
+  "topic": "Neuro",
+  "question": "A client has a cluster headache with severe pain behind one eye. Which treatment often brings fast relief?"
+ },
+ {
+  "num": 1202,
+  "topic": "Maternity",
+  "question": "A pregnant client asks how to wear a seat belt. Which instruction is correct?"
+ },
+ {
+  "num": 1203,
+  "topic": "Oncology",
+  "question": "Before a client starts doxorubicin, which baseline test is most important?"
+ },
+ {
+  "num": 1204,
+  "topic": "Electrolytes",
+  "question": "Which client is most at risk for hypocalcemia?"
+ },
+ {
+  "num": 1205,
+  "topic": "Peds",
+  "question": "According to Erikson, which stage is a healthy 8-year-old working through?"
+ },
+ {
+  "num": 1206,
+  "topic": "Cardiac",
+  "question": "Which finding should the nurse expect in a client with an abdominal aortic aneurysm that has not ruptured?"
+ },
+ {
+  "num": 1207,
+  "topic": "Respiratory",
+  "question": "A client has used oxymetazoline nasal spray for 2 weeks. The stuffiness is now worse. What is the most likely cause?"
+ },
+ {
+  "num": 1208,
+  "topic": "Maternity",
+  "question": "During birth, the baby's head delivers but the shoulders get stuck. Which action should the nurse take first?"
+ },
+ {
+  "num": 1209,
+  "topic": "Safety",
+  "question": "When should the nurse replace a sharps container?"
+ },
+ {
+  "num": 1210,
+  "topic": "Neuro",
+  "question": "After a stroke, a client speaks fluently but the words make little sense. The client cannot follow commands. What is this called?"
+ },
+ {
+  "num": 1211,
+  "topic": "Pharmacology",
+  "question": "Before giving celecoxib, which allergy is most important for the nurse to ask about?"
+ },
+ {
+  "num": 1212,
+  "topic": "Professional",
+  "question": "The nurse tells a client, \"I will be back in 15 minutes with your pain medicine,\" and returns on time. Which ethical principle is this?"
+ },
+ {
+  "num": 1213,
+  "topic": "Cardiac",
+  "question": "The monitor shows a constant PR interval, but some P waves have no QRS after them. Which rhythm is this?"
+ },
+ {
+  "num": 1214,
+  "topic": "Maternity",
+  "question": "Which lab change is expected in a healthy pregnancy?"
+ },
+ {
+  "num": 1215,
+  "topic": "Mental Health",
+  "question": "Which approach is best for a client with paranoid personality disorder?"
+ },
+ {
+  "num": 1216,
+  "topic": "Peds",
+  "question": "An infant weighs 8 kg. Using 100 mL/kg/day, what is the daily maintenance fluid need?"
+ },
+ {
+  "num": 1217,
+  "topic": "Pharmacology",
+  "question": "A client who could become pregnant starts isotretinoin for severe acne. Which teaching is most important?"
+ },
+ {
+  "num": 1218,
+  "topic": "Endocrine",
+  "question": "A client in diabetic ketoacidosis breathes deep and fast. What is the purpose of this pattern?"
+ },
+ {
+  "num": 1219,
+  "topic": "Respiratory",
+  "question": "Breaths get deeper, then shallower, then stop for a while, in a repeating cycle. Which pattern is this?"
+ },
+ {
+  "num": 1220,
+  "topic": "Safety",
+  "question": "The unit shares one blood glucose meter. What should the nurse do between clients?"
+ },
+ {
+  "num": 1221,
+  "topic": "Priority",
+  "question": "The nurse gets report on 4 clients. Which client needs to be seen first?"
+ },
+ {
+  "num": 1222,
+  "topic": "Renal",
+  "question": "Why do clients with chronic kidney disease often develop anemia?"
+ },
+ {
+  "num": 1223,
+  "topic": "GI",
+  "question": "A client with cirrhosis has a prolonged PT and INR. What is the main cause?"
+ },
+ {
+  "num": 1224,
+  "topic": "Endocrine",
+  "question": "An older adult with heart disease starts levothyroxine. Why does the provider order a low starting dose?"
+ },
+ {
+  "num": 1225,
+  "topic": "Screening",
+  "question": "Which client meets the criteria for yearly lung cancer screening with low-dose CT?"
+ },
+ {
+  "num": 1226,
+  "topic": "Musculoskeletal",
+  "question": "A client cannot bear any weight on the right leg. Which crutch gait should the nurse teach?"
+ },
+ {
+  "num": 1227,
+  "topic": "Safety",
+  "question": "The RN watches a UAP care for a client. Which action needs correction?"
  }
 ]
