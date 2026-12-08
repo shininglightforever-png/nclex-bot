@@ -6138,5 +6138,170 @@
   "num": 1227,
   "topic": "Safety",
   "question": "The RN watches a UAP care for a client. Which action needs correction?"
+ },
+ {
+  "num": 1228,
+  "topic": "Mental Health",
+  "question": "A client who drinks heavily every day is admitted for surgery. When do alcohol withdrawal symptoms usually begin after the last drink?"
+ },
+ {
+  "num": 1229,
+  "topic": "Peds",
+  "question": "A preterm infant is ordered palivizumab before RSV season. What is the purpose of this medication?"
+ },
+ {
+  "num": 1230,
+  "topic": "Cardiac",
+  "question": "A client has chest pain at rest, often early in the morning, caused by coronary artery spasm. Which medication class is usually first-line?"
+ },
+ {
+  "num": 1231,
+  "topic": "Respiratory",
+  "question": "The nurse hears a grating sound over the lower side of the chest on both inspiration and expiration. The client has pain with deep breaths. What is this?"
+ },
+ {
+  "num": 1232,
+  "topic": "Maternity",
+  "question": "Which finding is a positive sign of pregnancy?"
+ },
+ {
+  "num": 1233,
+  "topic": "Hematology",
+  "question": "A client has hereditary hemochromatosis. Which supplement should the client avoid?"
+ },
+ {
+  "num": 1234,
+  "topic": "Neuro",
+  "question": "A client has amyotrophic lateral sclerosis (ALS). Which function usually stays intact?"
+ },
+ {
+  "num": 1235,
+  "topic": "Infection Control",
+  "question": "A client has a urinary tract infection with vancomycin-resistant enterococcus (VRE). Which precautions should the nurse use?"
+ },
+ {
+  "num": 1236,
+  "topic": "GI",
+  "question": "A client with a new colostomy wants to limit odor. Which food is most likely to increase odor?"
+ },
+ {
+  "num": 1237,
+  "topic": "Endocrine",
+  "question": "A client has fatigue, weight gain and always feels cold. TSH is high and free T4 is low. What do these results suggest?"
+ },
+ {
+  "num": 1238,
+  "topic": "Mental Health",
+  "question": "A client started haloperidol 5 days ago. Now the client paces, cannot sit still and says, \"I feel jittery inside.\" What is this?"
+ },
+ {
+  "num": 1239,
+  "topic": "Newborn",
+  "question": "Which finding should the nurse expect in a preterm newborn?"
+ },
+ {
+  "num": 1240,
+  "topic": "Cardiac",
+  "question": "The monitor shows an organized rhythm, but the client has no pulse. What should the nurse do first?"
+ },
+ {
+  "num": 1241,
+  "topic": "Peds",
+  "question": "A child with fever, cough and runny nose has tiny white spots inside the cheeks. Which illness is most likely?"
+ },
+ {
+  "num": 1242,
+  "topic": "Legal",
+  "question": "Which action by the nurse violates client privacy?"
+ },
+ {
+  "num": 1243,
+  "topic": "Oncology",
+  "question": "A client receiving bleomycin has a new dry cough and shortness of breath. What should the nurse suspect?"
+ },
+ {
+  "num": 1244,
+  "topic": "GI",
+  "question": "A client has painful hemorrhoids. Which instruction should the nurse give?"
+ },
+ {
+  "num": 1245,
+  "topic": "Fundamentals",
+  "question": "A client who speaks limited English needs discharge teaching. Which action is best?"
+ },
+ {
+  "num": 1246,
+  "topic": "Neuro",
+  "question": "A client with low back pain has new numbness of the buttocks and inner thighs and cannot void. What should the nurse do?"
+ },
+ {
+  "num": 1247,
+  "topic": "Emergency Prep",
+  "question": "Several clients arrive with inhalation anthrax. Which precautions should the nurse use?"
+ },
+ {
+  "num": 1248,
+  "topic": "Professional",
+  "question": "A client is declared brain dead and may be an organ donor. Who should ask the family about donation?"
+ },
+ {
+  "num": 1249,
+  "topic": "Respiratory",
+  "question": "On day 1 after abdominal surgery, a client has a low-grade fever and diminished breath sounds at the bases. Which action is best?"
+ },
+ {
+  "num": 1250,
+  "topic": "Musculoskeletal",
+  "question": "Which finding is most typical of fibromyalgia?"
+ },
+ {
+  "num": 1251,
+  "topic": "Professional",
+  "question": "The nurse gives every client the same quality of care, whatever their insurance. Which ethical principle is this?"
+ },
+ {
+  "num": 1252,
+  "topic": "IV Therapy",
+  "question": "The nurse is removing a client's central venous catheter. What should the client do as the catheter is pulled out?"
+ },
+ {
+  "num": 1253,
+  "topic": "Neuro",
+  "question": "A client with long-term heavy alcohol use is confused, unsteady and has abnormal eye movements. Which vitamin should the nurse expect to give first?"
+ },
+ {
+  "num": 1254,
+  "topic": "Screening",
+  "question": "Which instruction should the nurse give a client before a mammogram?"
+ },
+ {
+  "num": 1255,
+  "topic": "Oncology",
+  "question": "A client is receiving cisplatin. Which lab result should the nurse monitor most closely?"
+ },
+ {
+  "num": 1256,
+  "topic": "End of Life",
+  "question": "Which action is correct during postmortem care?"
+ },
+ {
+  "num": 1257,
+  "topic": "Neuro",
+  "question": "A client is scheduled for an EEG. Which instruction should the nurse give?"
+ },
+ {
+  "num": 1258,
+  "topic": "Hematology",
+  "question": "Which site is most often used for a bone marrow aspiration in an adult?"
+ },
+ {
+  "num": 1259,
+  "topic": "End of Life",
+  "question": "A client asks about hospice. Which statement by the nurse is correct?"
+ },
+ {
+  "num": 1260,
+  "topic": "Peds",
+  "question": "A parent says the 8-month-old's eyes often turn inward. What should the nurse do?"
  }
 ]
