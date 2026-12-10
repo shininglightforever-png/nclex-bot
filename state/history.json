@@ -6468,5 +6468,170 @@
   "num": 1293,
   "topic": "Oncology",
   "question": "The nurse is accessing a client's implanted port. Which needle should the nurse use?"
+ },
+ {
+  "num": 1294,
+  "topic": "Endocrine",
+  "question": "A client with type 1 diabetes has high glucose at 7 AM. A 3 AM check was also high, never low. What is the most likely cause?"
+ },
+ {
+  "num": 1295,
+  "topic": "Trauma",
+  "question": "After a car crash, a client has left upper abdominal pain and new pain in the left shoulder. What should the nurse suspect?"
+ },
+ {
+  "num": 1296,
+  "topic": "Eye",
+  "question": "A client starts pilocarpine eye drops for glaucoma. Which effect should the nurse teach the client about?"
+ },
+ {
+  "num": 1297,
+  "topic": "Immune",
+  "question": "Minutes after an IV antibiotic starts, a client has hives, wheezing and throat tightness. What should the nurse do first?"
+ },
+ {
+  "num": 1298,
+  "topic": "Peds",
+  "question": "A parent says the toddler's pupil looks white instead of red in flash photos. What should the nurse suspect?"
+ },
+ {
+  "num": 1299,
+  "topic": "Acid-Base",
+  "question": "Which arterial blood pH is within the normal range for an adult?"
+ },
+ {
+  "num": 1300,
+  "topic": "Respiratory",
+  "question": "A client starts an ipratropium inhaler for COPD. Which side effect should the nurse teach about?"
+ },
+ {
+  "num": 1301,
+  "topic": "Older Adult",
+  "question": "Why is meperidine usually avoided for pain in older adults?"
+ },
+ {
+  "num": 1302,
+  "topic": "Peds",
+  "question": "Parents ask about sun safety for their 3-month-old. Which instruction is best?"
+ },
+ {
+  "num": 1303,
+  "topic": "Oncology",
+  "question": "A client has neutropenia after chemotherapy. Which action should the nurse avoid?"
+ },
+ {
+  "num": 1304,
+  "topic": "Cardiac",
+  "question": "A client takes extended-release nifedipine. Which instruction should the nurse give?"
+ },
+ {
+  "num": 1305,
+  "topic": "GI",
+  "question": "The nurse measures abdominal girth daily for a client with ascites. Which technique is correct?"
+ },
+ {
+  "num": 1306,
+  "topic": "Renal",
+  "question": "Where should the nurse hang a client's urinary catheter drainage bag?"
+ },
+ {
+  "num": 1307,
+  "topic": "Immune",
+  "question": "Before a client starts adalimumab for rheumatoid arthritis, which test should the nurse expect?"
+ },
+ {
+  "num": 1308,
+  "topic": "Neuro",
+  "question": "Which intracranial pressure (ICP) reading is within the normal range for an adult?"
+ },
+ {
+  "num": 1309,
+  "topic": "Peds",
+  "question": "A child has taken high-dose oral steroids for 3 weeks. Which vaccine should be delayed?"
+ },
+ {
+  "num": 1310,
+  "topic": "Mental Health",
+  "question": "A client taking paroxetine feels better and wants to stop it today. Which response is best?"
+ },
+ {
+  "num": 1311,
+  "topic": "Cardiac",
+  "question": "Which central venous pressure (CVP) reading is within the normal range?"
+ },
+ {
+  "num": 1312,
+  "topic": "Peds",
+  "question": "A child just had tympanostomy (ear) tubes placed. What is the main purpose of the tubes?"
+ },
+ {
+  "num": 1313,
+  "topic": "Burns",
+  "question": "Mafenide acetate cream is applied to a client's burns. Which effect should the nurse expect?"
+ },
+ {
+  "num": 1314,
+  "topic": "Respiratory",
+  "question": "A client on home oxygen has dry, cracked lips and nostrils. Which product should the nurse recommend?"
+ },
+ {
+  "num": 1315,
+  "topic": "Immune",
+  "question": "A client starting antiretroviral therapy for HIV asks what matters most. Which teaching is most important?"
+ },
+ {
+  "num": 1316,
+  "topic": "GI",
+  "question": "Which total serum bilirubin level is within the normal adult range?"
+ },
+ {
+  "num": 1317,
+  "topic": "Oncology",
+  "question": "A client takes anastrozole after breast cancer treatment. Which teaching is most important?"
+ },
+ {
+  "num": 1318,
+  "topic": "Neuro",
+  "question": "A client starts pramipexole for restless legs syndrome. Which instruction is most important?"
+ },
+ {
+  "num": 1319,
+  "topic": "Hematology",
+  "question": "Which hematocrit is within the normal range for an adult male?"
+ },
+ {
+  "num": 1320,
+  "topic": "Peds",
+  "question": "Parents of a toddler have a backyard pool. Which safety measure is most important?"
+ },
+ {
+  "num": 1321,
+  "topic": "Infection",
+  "question": "A client has a new shingles rash. When does valacyclovir work best?"
+ },
+ {
+  "num": 1322,
+  "topic": "Neuro",
+  "question": "A client takes meclizine for vertigo. Which instruction is most important?"
+ },
+ {
+  "num": 1323,
+  "topic": "Respiratory",
+  "question": "Which spirometry result supports a diagnosis of COPD?"
+ },
+ {
+  "num": 1324,
+  "topic": "Skin",
+  "question": "A client starts oral terbinafine for a toenail fungal infection. Which lab should the nurse monitor?"
+ },
+ {
+  "num": 1325,
+  "topic": "Professional",
+  "question": "A nurse questions an unsafe order, and the provider refuses to change it. What should the nurse do next?"
+ },
+ {
+  "num": 1326,
+  "topic": "End of Life",
+  "question": "A dying client has noisy, gurgling breathing and the family is upset. What should the nurse do?"
  }
 ]
