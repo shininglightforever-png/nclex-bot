@@ -6633,5 +6633,170 @@
   "num": 1326,
   "topic": "End of Life",
   "question": "A dying client has noisy, gurgling breathing and the family is upset. What should the nurse do?"
+ },
+ {
+  "num": 1327,
+  "topic": "Endocrine",
+  "question": "A client taking semaglutide has severe upper abdominal pain spreading to the back, with vomiting. What should the nurse suspect?"
+ },
+ {
+  "num": 1328,
+  "topic": "Neuro",
+  "question": "With the client's hip and knee flexed, the nurse straightens the knee. The client has pain and resists. What does this suggest?"
+ },
+ {
+  "num": 1329,
+  "topic": "Peds",
+  "question": "A parent calls because a toddler just swallowed a button battery. What should the nurse advise?"
+ },
+ {
+  "num": 1330,
+  "topic": "Pharmacology",
+  "question": "A client takes furosemide once a day. When should the nurse teach the client to take it?"
+ },
+ {
+  "num": 1331,
+  "topic": "Peds",
+  "question": "A 13-year-old soccer player has a painful bump just below the kneecap that hurts with running. What is most likely?"
+ },
+ {
+  "num": 1332,
+  "topic": "Maternity",
+  "question": "A laboring client at 8 cm is irritable, nauseated and says she cannot go on. Which phase of labor is this?"
+ },
+ {
+  "num": 1333,
+  "topic": "Cardiac",
+  "question": "A client recovering from a heart attack is straining to have a bowel movement. Which order should the nurse expect?"
+ },
+ {
+  "num": 1334,
+  "topic": "Mental Health",
+  "question": "A client just learned a loved one died and is crying. The nurse sits quietly with the client. Which technique is this?"
+ },
+ {
+  "num": 1335,
+  "topic": "GI",
+  "question": "The nurse cuts the opening in a client's colostomy pouch barrier. How big should the opening be?"
+ },
+ {
+  "num": 1336,
+  "topic": "Respiratory",
+  "question": "A client is starting standard drug treatment for active tuberculosis. How long does treatment usually last?"
+ },
+ {
+  "num": 1337,
+  "topic": "Immune",
+  "question": "Which finding is classic in a client with systemic lupus erythematosus (SLE)?"
+ },
+ {
+  "num": 1338,
+  "topic": "Newborn",
+  "question": "Which stool should the nurse expect in a newborn during the first 24 hours?"
+ },
+ {
+  "num": 1339,
+  "topic": "Renal",
+  "question": "A client with chronic kidney disease is prescribed calcitriol. What is the purpose of this medication?"
+ },
+ {
+  "num": 1340,
+  "topic": "Pharmacology",
+  "question": "A client has trouble swallowing pills. Which medication should the nurse NOT crush?"
+ },
+ {
+  "num": 1341,
+  "topic": "Mental Health",
+  "question": "Which activity is best for a client in an acute manic episode?"
+ },
+ {
+  "num": 1342,
+  "topic": "Endocrine",
+  "question": "A client is back from a thyroidectomy. Which medication should the nurse keep readily available?"
+ },
+ {
+  "num": 1343,
+  "topic": "Peds",
+  "question": "Which findings are common in a child with acute lymphoblastic leukemia (ALL)?"
+ },
+ {
+  "num": 1344,
+  "topic": "Infection Control",
+  "question": "A client with pneumonia has new vital signs. Which set most suggests sepsis?"
+ },
+ {
+  "num": 1345,
+  "topic": "Cardiac",
+  "question": "A client with heart failure weighs daily at home. When should the client weigh?"
+ },
+ {
+  "num": 1346,
+  "topic": "Neuro",
+  "question": "The nurse performs a Rinne test with a tuning fork. Which result is normal?"
+ },
+ {
+  "num": 1347,
+  "topic": "Maternity",
+  "question": "A pregnant client asks about coffee. Which daily caffeine limit is usually advised?"
+ },
+ {
+  "num": 1348,
+  "topic": "GI",
+  "question": "A client with an inguinal hernia has sudden severe pain, vomiting and a firm, tender bulge that will not go back in. What should the nurse suspect?"
+ },
+ {
+  "num": 1349,
+  "topic": "Respiratory",
+  "question": "A client starts varenicline to quit smoking. Which side effect is most common?"
+ },
+ {
+  "num": 1350,
+  "topic": "Peds",
+  "question": "A 2-year-old says \"No!\" to everything, including taking medicine. Which approach is best?"
+ },
+ {
+  "num": 1351,
+  "topic": "Respiratory",
+  "question": "A client has exercise-induced bronchospasm. To prevent symptoms, when should the client use albuterol?"
+ },
+ {
+  "num": 1352,
+  "topic": "Musculoskeletal",
+  "question": "Which client has the highest risk for osteoporosis?"
+ },
+ {
+  "num": 1353,
+  "topic": "Fundamentals",
+  "question": "The nurse makes an error in a paper chart. How should the nurse correct it?"
+ },
+ {
+  "num": 1354,
+  "topic": "Electrolytes",
+  "question": "Which client is most at risk for hypomagnesemia?"
+ },
+ {
+  "num": 1355,
+  "topic": "Eye",
+  "question": "Which finding should the nurse expect in a client with a cataract?"
+ },
+ {
+  "num": 1356,
+  "topic": "Maternity",
+  "question": "A client's gestational diabetes is not controlled with diet and exercise. Which treatment is usually preferred?"
+ },
+ {
+  "num": 1357,
+  "topic": "Older Adult",
+  "question": "An older adult took extra doses of diphenhydramine. The client is confused with hot, dry, flushed skin and dilated pupils. What is most likely?"
+ },
+ {
+  "num": 1358,
+  "topic": "Fundamentals",
+  "question": "The nurse empties a surgical drain. The fluid is thin, watery and pale pink. How should the nurse describe it?"
+ },
+ {
+  "num": 1359,
+  "topic": "Peds",
+  "question": "A child takes methylphenidate for ADHD. Which should the nurse monitor closely?"
  }
 ]
