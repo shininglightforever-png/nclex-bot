@@ -6963,5 +6963,170 @@
   "num": 1392,
   "topic": "Newborn",
   "question": "A newborn's mother is hepatitis B surface antigen positive. What should the newborn receive within 12 hours of birth?"
+ },
+ {
+  "num": 1393,
+  "topic": "Cardiac",
+  "question": "A client's 12-lead ECG shows new ST elevation in leads II, III and aVF. Which area of the heart is most likely affected?"
+ },
+ {
+  "num": 1394,
+  "topic": "Peds",
+  "question": "The nurse is taking a health history from a 15-year-old who came with a parent. Which approach is best?"
+ },
+ {
+  "num": 1395,
+  "topic": "Skin",
+  "question": "A 6-year-old has scaly, patchy hair loss from tinea capitis (scalp ringworm). Which treatment should the nurse expect?"
+ },
+ {
+  "num": 1396,
+  "topic": "Respiratory",
+  "question": "A client is on a non-rebreather mask at 15 L/min. Which finding needs the nurse's action?"
+ },
+ {
+  "num": 1397,
+  "topic": "Mental Health",
+  "question": "A client with moderate Alzheimer disease needs to get dressed. Which approach by the nurse is best?"
+ },
+ {
+  "num": 1398,
+  "topic": "Renal",
+  "question": "A client with chronic kidney disease wants to use a salt substitute to cut sodium. What should the nurse say?"
+ },
+ {
+  "num": 1399,
+  "topic": "Oncology",
+  "question": "After chemotherapy, a client has an ANC of 300/mm3 and a temperature of 101.3\u00b0F (38.5\u00b0C). What should the nurse expect first?"
+ },
+ {
+  "num": 1400,
+  "topic": "Maternity",
+  "question": "A client at 8 weeks of pregnancy asks if she can keep using her hot tub. Which response is best?"
+ },
+ {
+  "num": 1401,
+  "topic": "Peds",
+  "question": "A 7-year-old has outgrown a harnessed car seat. When can the child stop using a booster seat?"
+ },
+ {
+  "num": 1402,
+  "topic": "Endocrine",
+  "question": "A client in diabetic ketoacidosis (DKA) is breathing very deep and fast. What is the main reason?"
+ },
+ {
+  "num": 1403,
+  "topic": "Eye",
+  "question": "A small metal object is stuck in a client's eye after a work accident. What should the nurse do first?"
+ },
+ {
+  "num": 1404,
+  "topic": "Vascular",
+  "question": "A client with a new DVT in the left calf asks the nurse to rub the sore leg. Which response is best?"
+ },
+ {
+  "num": 1405,
+  "topic": "GI",
+  "question": "A client with acute pancreatitis has severe upper abdominal pain. Which position may help ease it?"
+ },
+ {
+  "num": 1406,
+  "topic": "Pharmacology",
+  "question": "A client starts scheduled oxycodone for cancer pain. Which order should the nurse also expect?"
+ },
+ {
+  "num": 1407,
+  "topic": "Neuro",
+  "question": "A client has Huntington disease. The client's adult child asks about the chance of inheriting it. What should the nurse explain?"
+ },
+ {
+  "num": 1408,
+  "topic": "Respiratory",
+  "question": "A client with a chest tube has a crackling feeling under the skin near the insertion site. What does this suggest?"
+ },
+ {
+  "num": 1409,
+  "topic": "Newborn",
+  "question": "Parents ask how to bathe their newborn before the umbilical cord stump falls off. What should the nurse teach?"
+ },
+ {
+  "num": 1410,
+  "topic": "Burns",
+  "question": "A client spilled hot coffee on the forearm a minute ago. The skin is red and painful with no blisters. What first aid is best?"
+ },
+ {
+  "num": 1411,
+  "topic": "Endocrine",
+  "question": "A client injects insulin into the abdomen every day. Which teaching about site rotation is correct?"
+ },
+ {
+  "num": 1412,
+  "topic": "Emergency",
+  "question": "A hiker was bitten on the lower leg by a venomous snake. Which action is correct?"
+ },
+ {
+  "num": 1413,
+  "topic": "Mental Health",
+  "question": "A client with PTSD has frequent nightmares. Which medication may be prescribed to reduce them?"
+ },
+ {
+  "num": 1414,
+  "topic": "Cardiac",
+  "question": "A client's blood pressure is 148/88 mmHg. What is the pulse pressure?"
+ },
+ {
+  "num": 1415,
+  "topic": "Infection Control",
+  "question": "A child has chickenpox. When can the child go back to school?"
+ },
+ {
+  "num": 1416,
+  "topic": "GI",
+  "question": "A client has a new colostomy. When should the client empty the pouch?"
+ },
+ {
+  "num": 1417,
+  "topic": "Mental Health",
+  "question": "A client admitted involuntarily refuses a routine oral medication. There is no emergency. Which statement is correct?"
+ },
+ {
+  "num": 1418,
+  "topic": "Emergency",
+  "question": "A client was stung by a bee and the stinger is still in the skin. There are no allergy signs. What should the nurse do?"
+ },
+ {
+  "num": 1419,
+  "topic": "Maternity",
+  "question": "A client at 32 weeks of pregnancy is choking and cannot speak or cough. What should the nurse do?"
+ },
+ {
+  "num": 1420,
+  "topic": "Cardiac",
+  "question": "Which instruction about storing sublingual nitroglycerin tablets is correct?"
+ },
+ {
+  "num": 1421,
+  "topic": "Peds",
+  "question": "A child is on day 2 of antibiotics for strep throat. Which instruction helps prevent reinfection?"
+ },
+ {
+  "num": 1422,
+  "topic": "Skin",
+  "question": "A client on bed rest is at high risk for pressure injuries. Which action best protects the heels?"
+ },
+ {
+  "num": 1423,
+  "topic": "Burns",
+  "question": "A client has an electrical burn from a high-voltage line. The skin wounds look small. What is the priority?"
+ },
+ {
+  "num": 1424,
+  "topic": "Emergency",
+  "question": "A teen's permanent front tooth was knocked out in a game. The tooth is clean and whole. What should the nurse advise?"
+ },
+ {
+  "num": 1425,
+  "topic": "Legal + Ethics",
+  "question": "A client has a do-not-resuscitate (DNR) order. Which statement about the client's care is correct?"
  }
 ]
