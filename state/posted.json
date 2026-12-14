@@ -44,6 +44,16 @@
       "key": "1288-1290:ig_reel",
       "at": "2026-12-09T21:17:27.656072-05:00",
       "error": "IG container 18504711661098734 failed"
+    },
+    {
+      "key": "1423-1425:ig_reel",
+      "at": "2026-12-13T23:17:44.672498-05:00",
+      "error": "17841402962016119/media: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AW5VST0iGEN2pbAY_gwkMYZ\"}}"
+    },
+    {
+      "key": "1423-1425:fb_reel",
+      "at": "2026-12-13T23:17:44.672498-05:00",
+      "error": "FB reel upload: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     }
   ],
   "0154:ig_carousel": {
