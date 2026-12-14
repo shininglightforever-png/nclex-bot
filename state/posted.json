@@ -69,6 +69,21 @@
       "key": "1423-1425:ig2_reel",
       "at": "2026-12-13T23:57:45.914862-05:00",
       "error": "17841400291579810/media: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AimOvj2Ja1RaUwaOUrZFx_9\"}}"
+    },
+    {
+      "key": "1423-1425:ig_reel",
+      "at": "2026-12-14T01:17:31.574786-05:00",
+      "error": "17841402962016119/media: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AIHqs48NLnIv4aqCqGfbcjH\"}}"
+    },
+    {
+      "key": "1423-1425:ig2_reel",
+      "at": "2026-12-14T01:17:31.574786-05:00",
+      "error": "IG container 18653459377009720 failed"
+    },
+    {
+      "key": "1426-1428:ig_reel",
+      "at": "2026-12-14T01:17:31.574786-05:00",
+      "error": "17841402962016119/media: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AJiysmxIuJ42VYFJ0UXDIyf\"}}"
     }
   ],
   "0154:ig_carousel": {
@@ -4754,5 +4769,13 @@
   "1420-1422:ig2_reel": {
     "at": "2026-12-13T21:57:40.992627-05:00",
     "result": "18121412287827363"
+  },
+  "1423-1425:fb_reel": {
+    "at": "2026-12-14T01:17:31.574786-05:00",
+    "result": "1815940446370446"
+  },
+  "1426-1428:fb_reel": {
+    "at": "2026-12-14T01:17:31.574786-05:00",
+    "result": "1180389364736348"
   }
 }
