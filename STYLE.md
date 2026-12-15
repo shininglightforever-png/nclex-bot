@@ -63,4 +63,3 @@ This is a HIGH-YIELD <topic area> question every nursing student should know! ðŸ
 
 #NCLEX #NursingSchool #NCLEXPrep <3 to 5 topic hashtags> #NursingStudent #FutureRN #NursingEducation
 ```
-Note: the "Correct Answer" line is the one place a dash is allowed because it is Ryan's template.
