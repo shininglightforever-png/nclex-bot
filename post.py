@@ -12,6 +12,7 @@ Results are written to state/posted.json so nothing posts twice.
 import datetime as dt, json, os, sys, time, glob
 import requests
 from zoneinfo import ZoneInfo
+from cta import to_comment_version, to_bio_version
 
 TZ = ZoneInfo("America/Indiana/Indianapolis")
 GRAPH = "https://graph.facebook.com/v21.0"
@@ -35,16 +36,15 @@ DRY = os.environ.get("DRY_RUN") == "1"
 STATE = "state/posted.json"
 
 # Comment-to-DM: Meta Business Suite auto-DMs the Gumroad link to anyone who
-# comments BANK on @ryan__glass, ryanglass444 or the Facebook Page.
-OLD_CTA = "📚 Want 150 more? Full NCLEX question bank with rationales: link in bio"
-NEW_CTA = "📩 Comment BANK and I'll DM you 150 more NCLEX practice questions with rationales"
+# comments BANK on @ryan__glass, ryanglass444 or the Facebook Page, and FREE
+# DMs the free 20-question set. See cta.py.
 BANK_PLATFORMS = {"ig_reel", "ig2_reel", "fb_reel", "ig_carousel", "fb_photos"}
 
 
 def caption_for(cap, platform):
     if platform in BANK_PLATFORMS:
-        return cap.replace(OLD_CTA, NEW_CTA)
-    return cap
+        return to_comment_version(cap)
+    return to_bio_version(cap)
 
 
 def log(*a):

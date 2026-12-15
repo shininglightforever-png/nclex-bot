@@ -1,5 +1,6 @@
 """Builds index.html: a phone page with each day's profile photos and captions."""
 import glob, html, json
+from cta import profile_lines, link_comment, to_bio_version
 
 DAYS_SHOWN = 3  # newest days shown open; older days go in a collapsed archive
 
@@ -7,19 +8,18 @@ DAYS_SHOWN = 3  # newest days shown open; older days go in a collapsed archive
 # so the caption points people to Ryan's profile (link in his intro and featured post).
 # The link comment is only for posts on his own profile, never in groups.
 FOLLOW_LINE = "❤️ Follow @ryan__glass for daily NCLEX practice questions!"
-FB_CTA = "📚 Want 150 more practice questions with rationales? The full question bank is linked on my profile 👤"
-# TikTok photo posts on the 2 small accounts that can't have a bio link
-TT_CTA = "📚 Want 150 more practice questions with rationales? The full question bank is linked on @ryan__glass 👤"
-FB_LINK_COMMENT = ("📚 150 NCLEX practice questions with full rationales 👉 "
-                   "https://shinelight37.gumroad.com/l/ryan_glass")
+# Old CTAs, stripped from captions saved before the topic-matched lines (cta.py)
+OLD_FB_CTA = "📚 Want 150 more practice questions with rationales? The full question bank is linked on my profile 👤"
 
 
-def fb_photo_caption(cap):
-    if FB_CTA in cap:
-        return cap
+def fb_photo_caption(cap, topic="", where="my profile"):
+    """Facebook profile caption. where="@ryan__glass" gives the version for the
+    TikTok photo accounts that can't have a bio link."""
+    cap = cap.replace(f"\n\n{OLD_FB_CTA}", "").replace(OLD_FB_CTA, "")
+    lines = profile_lines(topic, where)
     if FOLLOW_LINE in cap:
-        return cap.replace(FOLLOW_LINE, f"{FB_CTA}\n\n{FOLLOW_LINE}", 1)
-    return f"{cap}\n\n{FB_CTA}"
+        return cap.replace(FOLLOW_LINE, f"{lines}\n\n{FOLLOW_LINE}", 1)
+    return f"{cap}\n\n{lines}"
 
 
 def write_kit(path="index.html"):
@@ -32,8 +32,8 @@ def write_kit(path="index.html"):
     allp = sorted((ph for d in days.values() for ph in d["photos"]), key=lambda ph: ph["num"])
     upnext_data = json.dumps({str(ph["num"]): {
         "img": ph["image"], "topic": ph["topic"],
-        "cap": fb_photo_caption(ph["caption"]),
-        "tt": fb_photo_caption(ph["caption"]).replace(FB_CTA, TT_CTA)} for ph in allp}).replace("</", "<\\/")
+        "cap": fb_photo_caption(ph["caption"], ph["topic"]),
+        "tt": fb_photo_caption(ph["caption"], ph["topic"], "@ryan__glass")} for ph in allp}).replace("</", "<\\/")
     blocks, archive = [], []
     for idx, date in enumerate(sorted(days, reverse=True)):
         recent = idx < DAYS_SHOWN
@@ -44,7 +44,7 @@ def write_kit(path="index.html"):
         if day["reels"]:
             out.append('<h3>Reels for TikTok</h3>')
             for it in day["reels"]:
-                cap = html.escape(it["caption"])
+                cap = html.escape(to_bio_version(it["caption"]))
                 out.append(f'''
 <article class="post">
   <div class="meta"><span class="num">#{it["id"]}</span><span>post around {it["time"][11:16]}</span></div>
@@ -59,9 +59,9 @@ def write_kit(path="index.html"):
         if day["photos"]:
             out.append('<h3>Photos for your Facebook profile</h3>')
             for ph in day["photos"]:
-                cap = html.escape(fb_photo_caption(ph["caption"]))
-                link = html.escape(FB_LINK_COMMENT)
-                tt = html.escape(fb_photo_caption(ph["caption"]).replace(FB_CTA, TT_CTA))
+                cap = html.escape(fb_photo_caption(ph["caption"], ph["topic"]))
+                link = html.escape(link_comment(ph["topic"]))
+                tt = html.escape(fb_photo_caption(ph["caption"], ph["topic"], "@ryan__glass"))
                 out.append(f'''
 <article class="post">
   <div class="meta"><span class="num">#{ph["num"]}</span><span>{html.escape(ph["topic"])} · post around {ph["time"]}</span></div>

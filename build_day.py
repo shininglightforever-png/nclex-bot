@@ -10,6 +10,7 @@ import json, os, sys, shutil
 from reel3 import render_reel
 from photo_card import photo_card
 from kit import write_kit
+from cta import bio_lines
 
 HASHTAGS = "#nclex #nclexprep #nursingstudent #nursingschool #nclexrn #futurenurse #nursing"
 # Reels: every slot of the day including overnight (local time)
@@ -38,7 +39,7 @@ def main(src, date, folder=None):
         hook = group[0]["q"].get("caption", "3 NCLEX questions. How many can you get?")
         cap = (f"{hook}\n\n🧠 3 NCLEX questions. Answer before the timer runs out!"
                f"\n\n👇 How many did you get? Comment below"
-               f"\n\n📚 Want 150 more? Full NCLEX question bank with rationales: link in bio"
+               f"\n\n{bio_lines([g['q'].get('topic', '') for g in group])}"
                f"\n\n❤️ Follow @ryan__glass for daily NCLEX practice"
                f"\n\n{HASHTAGS}")
         items.append({
