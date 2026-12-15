@@ -7458,5 +7458,75 @@
   "num": 1491,
   "topic": "Peds",
   "question": "How should a parent give liquid medicine to a toddler with an oral syringe?"
+ },
+ {
+  "num": "P392",
+  "topic": "Pharmacology",
+  "question": "A client starts spironolactone for heart failure. Which lab result should the nurse watch for most closely?"
+ },
+ {
+  "num": "P393",
+  "topic": "Cardiac",
+  "question": "Which group of findings suggests cardiac tamponade?"
+ },
+ {
+  "num": "P394",
+  "topic": "Respiratory",
+  "question": "The nurse teaches a client to use an incentive spirometer after surgery. Which instruction is correct?"
+ },
+ {
+  "num": "P395",
+  "topic": "Endocrine",
+  "question": "Which finding should the nurse expect in a client with SIADH?"
+ },
+ {
+  "num": "P396",
+  "topic": "Peds",
+  "question": "A 9-month-old has sudden crying spells with the knees drawn up. Which stool suggests intussusception?"
+ },
+ {
+  "num": "P397",
+  "topic": "Maternity",
+  "question": "A client receiving IV magnesium sulfate has a respiratory rate of 10/min and absent reflexes. Which medication should the nurse have ready?"
+ },
+ {
+  "num": "P398",
+  "topic": "Mental Health",
+  "question": "A client takes phenelzine, an MAOI antidepressant. Which food should the client avoid?"
+ },
+ {
+  "num": "P399",
+  "topic": "GI",
+  "question": "A client with cirrhosis and hepatic encephalopathy receives lactulose. Which finding shows it is working?"
+ },
+ {
+  "num": "P400",
+  "topic": "Neuro",
+  "question": "Which finding is the earliest sign of increased intracranial pressure?"
+ },
+ {
+  "num": "P401",
+  "topic": "Infection Control",
+  "question": "A child is admitted with chickenpox (varicella). Which precautions should the nurse use?"
+ },
+ {
+  "num": "P402",
+  "topic": "Renal",
+  "question": "The nurse assesses a client's arteriovenous (AV) fistula used for hemodialysis. Which finding shows it is working?"
+ },
+ {
+  "num": "P403",
+  "topic": "Safety",
+  "question": "A client has a PCA pump with morphine after surgery. Who should press the dose button?"
+ },
+ {
+  "num": "P404",
+  "topic": "Hematology",
+  "question": "A client is admitted in sickle cell crisis. Which interventions are the priority?"
+ },
+ {
+  "num": "P405",
+  "topic": "Electrolytes",
+  "question": "After a thyroidectomy, the client's hand spasms when the nurse inflates a BP cuff. What does this suggest?"
  }
 ]

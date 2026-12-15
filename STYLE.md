@@ -45,7 +45,7 @@ This is a HIGH-YIELD <topic area> question every nursing student should know! �
 .
 .
 
-✅ Correct Answer: <letter> — <answer text>
+✅ Correct Answer: <letter>. <answer text>
 
 🧠 Rationale: <2 to 4 short sentences, one per line, blank line between>
 
