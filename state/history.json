@@ -7528,5 +7528,185 @@
   "num": "P405",
   "topic": "Electrolytes",
   "question": "After a thyroidectomy, the client's hand spasms when the nurse inflates a BP cuff. What does this suggest?"
+ },
+ {
+  "num": 1492,
+  "topic": "Fundamentals",
+  "question": "The nurse gives an IM injection using the Z-track method. What is the main purpose?"
+ },
+ {
+  "num": 1493,
+  "topic": "Cardiac",
+  "question": "The nurse hears an S4 heart sound just before S1 in a client with long-term hypertension. What does it usually suggest?"
+ },
+ {
+  "num": 1494,
+  "topic": "Peds",
+  "question": "At about what age does a healthy infant start picking up small objects with the thumb and finger (pincer grasp)?"
+ },
+ {
+  "num": 1495,
+  "topic": "Respiratory",
+  "question": "A client coughs up bright red, frothy blood mixed with sputum. What is this called?"
+ },
+ {
+  "num": 1496,
+  "topic": "Mental Health",
+  "question": "A client says, \"I could not sleep at all last night.\" The nurse replies, \"You could not sleep last night?\" Which technique is this?"
+ },
+ {
+  "num": 1497,
+  "topic": "Oncology",
+  "question": "A client with neutropenia after chemotherapy is going home. Which temperature should the client report to the provider right away?"
+ },
+ {
+  "num": 1498,
+  "topic": "Maternity",
+  "question": "An Rh-negative pregnant client has a negative antibody screen. When is Rho(D) immune globulin routinely given during pregnancy?"
+ },
+ {
+  "num": 1499,
+  "topic": "Pharmacology",
+  "question": "A client taking opioids is prescribed docusate. How does this medication help?"
+ },
+ {
+  "num": 1500,
+  "topic": "Neuro",
+  "question": "A client arrives with sudden facial droop and arm weakness. Which test must be done before alteplase can be given?"
+ },
+ {
+  "num": 1501,
+  "topic": "Infection Control",
+  "question": "A client with an egg allergy asks about the yearly flu vaccine. What should the nurse say?"
+ },
+ {
+  "num": 1502,
+  "topic": "Endocrine",
+  "question": "A client is diagnosed with Hashimoto thyroiditis. Which condition does it most often cause?"
+ },
+ {
+  "num": 1503,
+  "topic": "Electrolytes",
+  "question": "A potassium of 6.4 mEq/L comes back. The client has no symptoms, the ECG is normal and the lab says the sample was hemolyzed. What should the nurse do?"
+ },
+ {
+  "num": 1504,
+  "topic": "Priority",
+  "question": "On a telemetry unit, which client needs the nurse first?"
+ },
+ {
+  "num": 1505,
+  "topic": "Peds",
+  "question": "Parents of a healthy 6-week-old with colic ask what may help. Which suggestion is best?"
+ },
+ {
+  "num": 1506,
+  "topic": "Cardiac",
+  "question": "A client with chest pain has new ST depression on the ECG. What does this most likely show?"
+ },
+ {
+  "num": 1507,
+  "topic": "Mental Health",
+  "question": "Which level of anxiety best helps a client learn?"
+ },
+ {
+  "num": 1508,
+  "topic": "GI",
+  "question": "A client had an upper endoscopy (EGD) today. Which finding should the nurse report right away?"
+ },
+ {
+  "num": 1509,
+  "topic": "Pharmacology",
+  "question": "A client starts daily oral prednisone. Which instruction is correct?"
+ },
+ {
+  "num": 1510,
+  "topic": "Renal",
+  "question": "Which eGFR result shows kidney failure (stage 5 chronic kidney disease)?"
+ },
+ {
+  "num": 1511,
+  "topic": "Maternity",
+  "question": "During pregnancy, hemoglobin often drops slightly. What is the main reason?"
+ },
+ {
+  "num": 1512,
+  "topic": "Safety",
+  "question": "A client uses a portable oxygen tank at home. How should the tank be stored?"
+ },
+ {
+  "num": 1513,
+  "topic": "Neuro",
+  "question": "Before each seizure, a client notices a smell of burning rubber. What is this called?"
+ },
+ {
+  "num": 1514,
+  "topic": "Respiratory",
+  "question": "The nurse hears low-pitched snoring sounds over the large airways that clear after the client coughs. What are these?"
+ },
+ {
+  "num": 1515,
+  "topic": "Emergency",
+  "question": "A child is bitten on the arm by a neighbor's dog. What should be done first?"
+ },
+ {
+  "num": 1516,
+  "topic": "Mental Health",
+  "question": "A client is shouting, clenching fists and pacing toward the nurse. What should the nurse do first?"
+ },
+ {
+  "num": 1517,
+  "topic": "Pharmacology",
+  "question": "A client takes hydrocodone-acetaminophen for pain. Which instruction is most important?"
+ },
+ {
+  "num": 1518,
+  "topic": "Maternity",
+  "question": "A healthy pregnant client with no complications asks about exercise. Which advice is best?"
+ },
+ {
+  "num": 1519,
+  "topic": "Neuro",
+  "question": "Which finding is usually the earliest sign of Alzheimer disease?"
+ },
+ {
+  "num": 1520,
+  "topic": "Fundamentals",
+  "question": "Which is the most reliable measure of how much pain an alert adult has?"
+ },
+ {
+  "num": 1521,
+  "topic": "Respiratory",
+  "question": "Which finding shows a client having an asthma attack is working hard to breathe?"
+ },
+ {
+  "num": 1522,
+  "topic": "GI",
+  "question": "A client with gastritis asks about pain relief for a headache. Which medication should the client avoid?"
+ },
+ {
+  "num": 1523,
+  "topic": "Older Adult",
+  "question": "An older adult takes many medicines from several providers. Which action best helps prevent harmful interactions?"
+ },
+ {
+  "num": 1524,
+  "topic": "Peds",
+  "question": "Parents are mixing powdered infant formula. Which instruction is correct?"
+ },
+ {
+  "num": "P406",
+  "topic": "Hematology",
+  "question": "A client with iron deficiency anemia asks which food has the most iron. Which food should the nurse suggest?"
+ },
+ {
+  "num": "P407",
+  "topic": "Newborn",
+  "question": "A newborn is about to be weighed. Which action best prevents heat loss by conduction?"
+ },
+ {
+  "num": "P408",
+  "topic": "Musculoskeletal",
+  "question": "Which finding should the nurse expect in an older adult with advanced osteoporosis?"
  }
 ]
