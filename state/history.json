@@ -7708,5 +7708,185 @@
   "num": "P408",
   "topic": "Musculoskeletal",
   "question": "Which finding should the nurse expect in an older adult with advanced osteoporosis?"
+ },
+ {
+  "num": 1525,
+  "topic": "Cardiac",
+  "question": "The ECG shows a PR interval of 0.28 seconds. Every P wave is followed by a QRS. Which rhythm is this?"
+ },
+ {
+  "num": 1526,
+  "topic": "Peds",
+  "question": "Parents ask when their baby will likely start to fear strangers. At about what age does stranger anxiety usually begin?"
+ },
+ {
+  "num": 1527,
+  "topic": "GI",
+  "question": "A client has jaundice and pale, clay-colored stools. What do these stools most likely suggest?"
+ },
+ {
+  "num": 1528,
+  "topic": "Neuro",
+  "question": "A client suddenly says, \"This is the worst headache of my life,\" then vomits. What should the nurse suspect?"
+ },
+ {
+  "num": 1529,
+  "topic": "Maternity",
+  "question": "A new mother asks why her baby should get colostrum, the thick yellow first milk. What should the nurse say?"
+ },
+ {
+  "num": 1530,
+  "topic": "Electrolytes",
+  "question": "A client on a low-sodium diet asks which food to limit. Which food is highest in sodium?"
+ },
+ {
+  "num": 1531,
+  "topic": "Pharmacology",
+  "question": "A client started weekly semaglutide injections. Which symptom should the client report right away?"
+ },
+ {
+  "num": 1532,
+  "topic": "Mental Health",
+  "question": "A client with schizophrenia believes TV news anchors are sending personal messages to the client. What is this called?"
+ },
+ {
+  "num": 1533,
+  "topic": "Respiratory",
+  "question": "A client has a right-sided pneumothorax. Which percussion sound should the nurse expect over the right chest?"
+ },
+ {
+  "num": 1534,
+  "topic": "Cardiac",
+  "question": "A client in complete heart block has a heart rate of 34/min, BP 78/44 mmHg and dizziness. Which treatment should the nurse expect?"
+ },
+ {
+  "num": 1535,
+  "topic": "Eye",
+  "question": "A client's vision is 20/40 on the Snellen chart. What does this mean?"
+ },
+ {
+  "num": 1536,
+  "topic": "Renal",
+  "question": "A client's urine dipstick is positive for nitrites. What does this most likely suggest?"
+ },
+ {
+  "num": 1537,
+  "topic": "Mental Health",
+  "question": "A client with PTSD asks about treatment. Which approach is first-line?"
+ },
+ {
+  "num": 1538,
+  "topic": "Newborn",
+  "question": "A newborn has soft, puffy scalp swelling that crosses the suture lines. What is this called?"
+ },
+ {
+  "num": 1539,
+  "topic": "Acid-Base",
+  "question": "A client took too many aspirin tablets 1 hour ago. Which acid-base change usually happens first?"
+ },
+ {
+  "num": 1540,
+  "topic": "Burns",
+  "question": "Which finding fits a full-thickness burn?"
+ },
+ {
+  "num": 1541,
+  "topic": "Pharmacology",
+  "question": "A client with a penicillin allergy is prescribed IV cefazolin. What should the nurse do first?"
+ },
+ {
+  "num": 1542,
+  "topic": "Neuro",
+  "question": "During a Romberg test, the client sways and nearly falls when the eyes are closed. What does this suggest?"
+ },
+ {
+  "num": 1543,
+  "topic": "Cardiac",
+  "question": "A client's BP is 134/86 mmHg on repeated checks. How is this classified?"
+ },
+ {
+  "num": 1544,
+  "topic": "Peds",
+  "question": "A hospitalized toddler screams, cries and clings to the door after the parent leaves. Which stage of separation anxiety is this?"
+ },
+ {
+  "num": 1545,
+  "topic": "GI",
+  "question": "A client with hepatitis asks about pain relievers. Which over-the-counter medicine should the client limit or avoid?"
+ },
+ {
+  "num": 1546,
+  "topic": "Pharmacology",
+  "question": "IV vitamin K (phytonadione) is ordered for a high INR. Which reaction should the nurse watch for most closely?"
+ },
+ {
+  "num": 1547,
+  "topic": "Oncology",
+  "question": "A client treated for colon cancer has a CEA level checked every few months. What is the main purpose?"
+ },
+ {
+  "num": 1548,
+  "topic": "Emergency",
+  "question": "The nurse gives chest compressions to an adult in cardiac arrest. What is the correct depth?"
+ },
+ {
+  "num": 1549,
+  "topic": "Mental Health",
+  "question": "A client with generalized anxiety disorder needs long-term medication. Which drug class is usually first-line?"
+ },
+ {
+  "num": 1550,
+  "topic": "Respiratory",
+  "question": "A client is diagnosed with sarcoidosis. Which organ is most often affected?"
+ },
+ {
+  "num": 1551,
+  "topic": "Musculoskeletal",
+  "question": "A client is having a first gout attack. Which joint is most often affected?"
+ },
+ {
+  "num": 1552,
+  "topic": "Cardiac",
+  "question": "After a femoral cardiac catheterization, the leg on that side is cool and pale with a weak pulse. What should the nurse do?"
+ },
+ {
+  "num": 1553,
+  "topic": "Safety",
+  "question": "A client on oxygen has dry, cracked lips. Which product should the nurse avoid?"
+ },
+ {
+  "num": 1554,
+  "topic": "Endocrine",
+  "question": "A client on insulin wakes with night sweats, nightmares and a morning headache. What should the nurse suspect?"
+ },
+ {
+  "num": 1555,
+  "topic": "Pharmacology",
+  "question": "A client taking allopurinol for gout develops a new skin rash. What should the nurse tell the client?"
+ },
+ {
+  "num": 1556,
+  "topic": "Professional",
+  "question": "An alert client asks to read their own medical record. What should the nurse do?"
+ },
+ {
+  "num": 1557,
+  "topic": "Peds",
+  "question": "A 7-year-old is learning to ride a bike. Which helmet teaching is correct?"
+ },
+ {
+  "num": "P409",
+  "topic": "Hematology",
+  "question": "A lymph node biopsy shows Reed-Sternberg cells. Which diagnosis does this confirm?"
+ },
+ {
+  "num": "P410",
+  "topic": "Older Adult",
+  "question": "An older adult has age-related hearing loss (presbycusis). Which sounds are usually hardest to hear first?"
+ },
+ {
+  "num": "P411",
+  "topic": "Immune",
+  "question": "Which reaction is an example of a type I (immediate) hypersensitivity reaction?"
  }
 ]
