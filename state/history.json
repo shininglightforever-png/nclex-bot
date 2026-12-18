@@ -7888,5 +7888,185 @@
   "num": "P411",
   "topic": "Immune",
   "question": "Which reaction is an example of a type I (immediate) hypersensitivity reaction?"
+ },
+ {
+  "num": 1558,
+  "topic": "GI",
+  "question": "A client is diagnosed with Wilson disease. Which mineral builds up in the liver and brain?"
+ },
+ {
+  "num": 1559,
+  "topic": "Maternity",
+  "question": "A client's water broke 26 hours ago. She is in labor with a temperature of 102\u00b0F (38.9\u00b0C), a tender uterus and a fetal heart rate of 176/min. What should the nurse suspect?"
+ },
+ {
+  "num": 1560,
+  "topic": "Respiratory",
+  "question": "A client gets the first omalizumab injection for asthma at the clinic. What is most important after the injection?"
+ },
+ {
+  "num": 1561,
+  "topic": "Mental Health",
+  "question": "A client avoids buses, crowds and open spaces for fear of not being able to escape if panic starts. Which condition fits best?"
+ },
+ {
+  "num": 1562,
+  "topic": "Endocrine",
+  "question": "A client on dialysis takes cinacalcet for secondary hyperparathyroidism. Which finding should the nurse report?"
+ },
+ {
+  "num": 1563,
+  "topic": "Infection Control",
+  "question": "Several hotel guests have Legionnaires' disease. How does this infection usually spread?"
+ },
+ {
+  "num": 1564,
+  "topic": "Peds",
+  "question": "A 5-day-old who was feeding well suddenly has bright green vomiting and a swollen belly. What should the nurse suspect?"
+ },
+ {
+  "num": 1565,
+  "topic": "Neuro",
+  "question": "A 7-year-old is newly diagnosed with absence seizures only. Which medication is usually the first choice?"
+ },
+ {
+  "num": 1566,
+  "topic": "Respiratory",
+  "question": "A client with pulmonary arterial hypertension starts bosentan. Which lab should be checked every month?"
+ },
+ {
+  "num": 1567,
+  "topic": "Cardiac",
+  "question": "A client with severe heart failure is started on an IV milrinone infusion. What should the nurse monitor most closely?"
+ },
+ {
+  "num": 1568,
+  "topic": "Immune",
+  "question": "Which finding is most common in a client with Sj\u00f6gren syndrome?"
+ },
+ {
+  "num": 1569,
+  "topic": "Musculoskeletal",
+  "question": "A client with gout takes febuxostat. Which finding should the client report right away?"
+ },
+ {
+  "num": 1570,
+  "topic": "Pharmacology",
+  "question": "A client takes azathioprine after a kidney transplant. Which new order should the nurse question?"
+ },
+ {
+  "num": 1571,
+  "topic": "Bone Health",
+  "question": "A client is due for a denosumab injection for osteoporosis. Which low lab value must be corrected first?"
+ },
+ {
+  "num": 1572,
+  "topic": "Cardiac",
+  "question": "A client starts ezetimibe. How does this medication lower cholesterol?"
+ },
+ {
+  "num": 1573,
+  "topic": "Cardiac",
+  "question": "A client with a fast heart rate is started on IV esmolol. Which statement about this drug is correct?"
+ },
+ {
+  "num": 1574,
+  "topic": "Peds",
+  "question": "A 10-year-old takes atomoxetine for ADHD. Which finding should the parents report right away?"
+ },
+ {
+  "num": 1575,
+  "topic": "Peds",
+  "question": "An infant has osteogenesis imperfecta (brittle bone disease). How should the nurse lift the baby during a diaper change?"
+ },
+ {
+  "num": 1576,
+  "topic": "Pharmacology",
+  "question": "A client is receiving IV daptomycin for a serious infection. Which lab should the nurse monitor weekly?"
+ },
+ {
+  "num": 1577,
+  "topic": "Newborn",
+  "question": "A newborn is diagnosed with classic galactosemia. Which feeding is correct?"
+ },
+ {
+  "num": 1578,
+  "topic": "Renal",
+  "question": "A client goes home after shock wave lithotripsy for a kidney stone. Which instruction is correct?"
+ },
+ {
+  "num": 1579,
+  "topic": "Cardiac",
+  "question": "A client with chronic angina will start ranolazine. Which result should the nurse check first?"
+ },
+ {
+  "num": 1580,
+  "topic": "Teamwork",
+  "question": "A client coughs and has a wet voice while drinking. Which team member should evaluate the client's swallowing?"
+ },
+ {
+  "num": 1581,
+  "topic": "Neuro",
+  "question": "A client has foodborne botulism. Which assessment is the priority?"
+ },
+ {
+  "num": 1582,
+  "topic": "Hematology",
+  "question": "The nurse receives a unit of platelets from the blood bank. Which action is correct?"
+ },
+ {
+  "num": 1583,
+  "topic": "Respiratory",
+  "question": "A client has cor pulmonale. What is the most common cause of this condition?"
+ },
+ {
+  "num": 1584,
+  "topic": "Perioperative",
+  "question": "Before surgery, which client history makes succinylcholine unsafe?"
+ },
+ {
+  "num": 1585,
+  "topic": "Infection Control",
+  "question": "A client finds mouse droppings in a cabin. Which cleaning method lowers the risk of hantavirus?"
+ },
+ {
+  "num": 1586,
+  "topic": "Neuro",
+  "question": "A client with ALS starts riluzole. Which statement shows the client understands the medication?"
+ },
+ {
+  "num": 1587,
+  "topic": "Renal",
+  "question": "After a new arm fistula for dialysis, the client's hand on that side is cold, pale and painful. What should the nurse suspect?"
+ },
+ {
+  "num": 1588,
+  "topic": "Pharmacology",
+  "question": "A client takes simvastatin. The provider adds gemfibrozil. What should the nurse do?"
+ },
+ {
+  "num": 1589,
+  "topic": "Electrolytes",
+  "question": "A client with kidney failure takes milk of magnesia every day. Which finding suggests a high magnesium level?"
+ },
+ {
+  "num": 1590,
+  "topic": "Mental Health",
+  "question": "A client starts trazodone at bedtime for depression with poor sleep. Which instruction is most important?"
+ },
+ {
+  "num": "P412",
+  "topic": "Oncology",
+  "question": "A 68-year-old has yellow skin, dark urine, weight loss and a new diagnosis of diabetes. The client has no abdominal pain. Which condition should the nurse suspect?"
+ },
+ {
+  "num": "P413",
+  "topic": "Dermatology",
+  "question": "A client started sulfamethoxazole-trimethoprim 10 days ago. Now there is a fever, sore eyes, mouth sores and painful, blistering skin. Which condition should the nurse suspect?"
+ },
+ {
+  "num": "P414",
+  "topic": "Infectious Disease",
+  "question": "A client returned from a trip to West Africa 2 weeks ago. The client has repeated shaking chills, high fever and heavy sweating. Which test should the nurse expect?"
  }
 ]

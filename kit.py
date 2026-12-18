@@ -26,6 +26,8 @@ def write_kit(path="index.html"):
     days = {}
     for p in sorted(glob.glob("queue/*/plan.json")):
         d = json.load(open(p))
+        if "date" not in d:  # one-off promo plans are Instagram only, not for the phone page
+            continue
         day = days.setdefault(d["date"], {"reels": [], "photos": []})
         day["photos"] += d.get("photos", [])
         day["reels"] += [it for it in d.get("items", []) if it.get("video") and not it.get("skip")]
