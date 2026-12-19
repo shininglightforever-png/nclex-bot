@@ -8068,5 +8068,185 @@
   "num": "P414",
   "topic": "Infectious Disease",
   "question": "A client returned from a trip to West Africa 2 weeks ago. The client has repeated shaking chills, high fever and heavy sweating. Which test should the nurse expect?"
+ },
+ {
+  "num": 1591,
+  "topic": "Cardiac",
+  "question": "A client taking ivabradine for heart failure notices brief flashes of brightness when lights change. What should the nurse say?"
+ },
+ {
+  "num": 1592,
+  "topic": "GI",
+  "question": "A client with cirrhosis and hepatic encephalopathy takes rifaximin. How does this medication help?"
+ },
+ {
+  "num": 1593,
+  "topic": "Neuro",
+  "question": "A client starts pregabalin for diabetic nerve pain. Which instruction is most important?"
+ },
+ {
+  "num": 1594,
+  "topic": "Renal",
+  "question": "A client with kidney disease takes patiromer for chronic high potassium. Which instruction is correct?"
+ },
+ {
+  "num": 1595,
+  "topic": "Respiratory",
+  "question": "A client with severe COPD takes roflumilast to prevent flare-ups. Which side effect should the nurse monitor over time?"
+ },
+ {
+  "num": 1596,
+  "topic": "Hematology",
+  "question": "A client with iron overload from many transfusions gets deferoxamine. The urine turns reddish. What should the nurse do?"
+ },
+ {
+  "num": 1597,
+  "topic": "Cardiac",
+  "question": "A client takes midodrine for orthostatic hypotension. When should the last dose of the day be taken?"
+ },
+ {
+  "num": 1598,
+  "topic": "Peds",
+  "question": "A formula-fed preterm infant has a swollen belly, bloody stools and large feeding residuals. What should the nurse do first?"
+ },
+ {
+  "num": 1599,
+  "topic": "Endocrine",
+  "question": "A hospitalized client with SIADH starts tolvaptan. Which lab must be checked most closely?"
+ },
+ {
+  "num": 1600,
+  "topic": "Perioperative",
+  "question": "After surgery, a client still has muscle weakness from rocuronium. Which medication reverses it?"
+ },
+ {
+  "num": 1601,
+  "topic": "Neuro",
+  "question": "A family asks what memantine will do for a parent with moderate Alzheimer disease. Which response is best?"
+ },
+ {
+  "num": 1602,
+  "topic": "GI",
+  "question": "Four hours after an ERCP, which client report should concern the nurse most?"
+ },
+ {
+  "num": 1603,
+  "topic": "Cardiac",
+  "question": "During an IV procainamide infusion, the client's QRS becomes much wider and BP drops. What should the nurse do first?"
+ },
+ {
+  "num": 1604,
+  "topic": "Respiratory",
+  "question": "After a chest injury, a client has absent breath sounds and a dull percussion note on the left, with low BP. What should the nurse suspect?"
+ },
+ {
+  "num": 1605,
+  "topic": "Mental Health",
+  "question": "A client in recovery from alcohol use disorder will start acamprosate. Which lab should the nurse check first?"
+ },
+ {
+  "num": 1606,
+  "topic": "Infection",
+  "question": "A client gets single-dose fosfomycin granules for a simple bladder infection. How should it be taken?"
+ },
+ {
+  "num": 1607,
+  "topic": "Musculoskeletal",
+  "question": "A runner has sharp heel pain that is worst with the first steps in the morning. Which condition is most likely?"
+ },
+ {
+  "num": 1608,
+  "topic": "Hematology",
+  "question": "A client develops heparin-induced thrombocytopenia (HIT). Heparin is stopped. Which medication should the nurse expect?"
+ },
+ {
+  "num": 1609,
+  "topic": "Endocrine",
+  "question": "A client takes long-term octreotide for acromegaly. Which complication should the nurse watch for?"
+ },
+ {
+  "num": 1610,
+  "topic": "Renal",
+  "question": "A client's ultrasound report says \"hydronephrosis.\" What does this mean?"
+ },
+ {
+  "num": 1611,
+  "topic": "Peds",
+  "question": "A child with a very high blood lead level is prescribed succimer. How does it work?"
+ },
+ {
+  "num": 1612,
+  "topic": "Pharmacology",
+  "question": "A client takes tizanidine for muscle spasms. Which new antibiotic order should the nurse question?"
+ },
+ {
+  "num": 1613,
+  "topic": "Cardiac",
+  "question": "A college athlete has myocarditis after a viral illness. When can the client return to sports?"
+ },
+ {
+  "num": 1614,
+  "topic": "GI",
+  "question": "A client starts linaclotide for irritable bowel syndrome with constipation. When should it be taken?"
+ },
+ {
+  "num": 1615,
+  "topic": "Skin",
+  "question": "A client has smooth, milky-white skin patches from vitiligo and asks about the cause. Which response is correct?"
+ },
+ {
+  "num": 1616,
+  "topic": "Electrolytes",
+  "question": "A client gets digoxin immune fab for digoxin toxicity. Which lab may fall quickly afterward?"
+ },
+ {
+  "num": 1617,
+  "topic": "Respiratory",
+  "question": "A client starts pirfenidone for idiopathic pulmonary fibrosis. Which instruction is correct?"
+ },
+ {
+  "num": 1618,
+  "topic": "Mental Health",
+  "question": "A child takes daily guanfacine for ADHD. Why should parents never stop it suddenly?"
+ },
+ {
+  "num": 1619,
+  "topic": "Neuro",
+  "question": "A client with multiple sclerosis takes the first dose of fingolimod in the clinic. What must be monitored for 6 hours?"
+ },
+ {
+  "num": 1620,
+  "topic": "Endocrine",
+  "question": "A client on mealtime insulin starts pramlintide injections. Which instruction is correct?"
+ },
+ {
+  "num": 1621,
+  "topic": "Infection",
+  "question": "A family with a 3-year-old wants a pet. Which pet carries a well-known risk of Salmonella for young children?"
+ },
+ {
+  "num": 1622,
+  "topic": "Oncology",
+  "question": "A client with HER2-positive breast cancer will start trastuzumab. Which baseline test is most important?"
+ },
+ {
+  "num": 1623,
+  "topic": "Ears",
+  "question": "A client goes home after a stapedectomy for hearing loss. Which instruction is correct?"
+ },
+ {
+  "num": "P415",
+  "topic": "Nutrition",
+  "question": "An older adult who eats mostly tea and toast has bleeding gums, easy bruising and wounds that heal slowly. Which deficiency should the nurse suspect?"
+ },
+ {
+  "num": "P416",
+  "topic": "Toxicology",
+  "question": "A client drank antifreeze (ethylene glycol) by mistake 1 hour ago. Which medication should the nurse expect to give?"
+ },
+ {
+  "num": "P417",
+  "topic": "Eye Health",
+  "question": "A client sleeps in contact lenses and now has a red, painful eye, blurred vision and light sensitivity. What should the nurse tell the client to do?"
  }
 ]
