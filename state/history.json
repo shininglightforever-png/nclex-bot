@@ -8248,5 +8248,185 @@
   "num": "P417",
   "topic": "Eye Health",
   "question": "A client sleeps in contact lenses and now has a red, painful eye, blurred vision and light sensitivity. What should the nurse tell the client to do?"
+ },
+ {
+  "num": 1624,
+  "topic": "Cardiac",
+  "question": "A client has chest pain right after a sudden family loss. The coronary arteries are clear, but the left ventricle balloons out. What should the nurse suspect?"
+ },
+ {
+  "num": 1625,
+  "topic": "Respiratory",
+  "question": "A client with bronchiectasis has thick sputum every day. Which daily routine helps the most?"
+ },
+ {
+  "num": 1626,
+  "topic": "Neuro",
+  "question": "A client with multiple sclerosis gets natalizumab infusions. Which finding should be reported right away?"
+ },
+ {
+  "num": 1627,
+  "topic": "Peds",
+  "question": "A 3-month-old has a soft bulge at the navel when crying. It slides back in easily. What should the nurse tell the parents?"
+ },
+ {
+  "num": 1628,
+  "topic": "Maternity",
+  "question": "After heavy blood loss during birth, a client cannot make milk, is very tired and has low BP. What should the nurse suspect?"
+ },
+ {
+  "num": 1629,
+  "topic": "Rheumatology",
+  "question": "A client with scleroderma has a new headache, BP 214/122 mmHg and a rising creatinine. What should the nurse suspect?"
+ },
+ {
+  "num": 1630,
+  "topic": "Infection Control",
+  "question": "Parents find a bat in the room where their child was sleeping. They see no bite. What should the nurse advise?"
+ },
+ {
+  "num": 1631,
+  "topic": "Hematology",
+  "question": "A client with von Willebrand disease asks about over-the-counter products. Which one should the client avoid?"
+ },
+ {
+  "num": 1632,
+  "topic": "GI",
+  "question": "A client has Zollinger-Ellison syndrome. A tumor makes too much gastrin and causes many ulcers. Which treatment should the nurse expect?"
+ },
+ {
+  "num": 1633,
+  "topic": "Cardiac",
+  "question": "A client with Wolff-Parkinson-White syndrome goes into rapid atrial fibrillation. Which order should the nurse question?"
+ },
+ {
+  "num": 1634,
+  "topic": "Neuro",
+  "question": "An older adult has a shuffling walk, new memory loss and urine leakage. A scan shows enlarged ventricles. Which condition fits best?"
+ },
+ {
+  "num": 1635,
+  "topic": "Mental Health",
+  "question": "A client gets esketamine nasal spray in the clinic for depression. What is required after each dose?"
+ },
+ {
+  "num": 1636,
+  "topic": "Renal",
+  "question": "A client has narrowing of both renal arteries and high blood pressure. Which new order should the nurse question?"
+ },
+ {
+  "num": 1637,
+  "topic": "Infection",
+  "question": "A client cleaned out an old chicken coop. Now there is a fever, cough and chest pain. Which fungal infection should the nurse suspect?"
+ },
+ {
+  "num": 1638,
+  "topic": "Musculoskeletal",
+  "question": "A ceiling painter has shoulder pain at night and cannot hold the arm out to the side. Which injury should the nurse suspect?"
+ },
+ {
+  "num": 1639,
+  "topic": "Emergency",
+  "question": "After a benzocaine throat spray, a client turns gray-blue. SpO2 stays 85% on oxygen and the blood looks chocolate brown. Which medication should the nurse expect?"
+ },
+ {
+  "num": 1640,
+  "topic": "Peds",
+  "question": "A healthy 4-month-old has a flat spot on the back of the head. Which instruction should the nurse give the parents?"
+ },
+ {
+  "num": 1641,
+  "topic": "Oncology",
+  "question": "Before paclitaxel, a client gets dexamethasone, diphenhydramine and famotidine. What is the main reason?"
+ },
+ {
+  "num": 1642,
+  "topic": "Respiratory",
+  "question": "A countertop cutter has silicosis from years of stone dust. This client has a higher risk for which infection?"
+ },
+ {
+  "num": 1643,
+  "topic": "Cardiac",
+  "question": "A client will get prasugrel after a coronary stent. Which history makes this drug unsafe?"
+ },
+ {
+  "num": 1644,
+  "topic": "Electrolytes",
+  "question": "One day after a parathyroidectomy, a client has tingling lips and muscle cramps. Which lab should the nurse check first?"
+ },
+ {
+  "num": 1645,
+  "topic": "Neuro",
+  "question": "A client has an essential tremor that makes it hard to hold a cup. Which medication should the nurse expect?"
+ },
+ {
+  "num": 1646,
+  "topic": "Infection",
+  "question": "After a camping trip, a client has 2 weeks of greasy, foul-smelling diarrhea and gas. What is the most likely source?"
+ },
+ {
+  "num": 1647,
+  "topic": "Eye Care",
+  "question": "A client has a stye on the upper eyelid. Which instruction is correct?"
+ },
+ {
+  "num": 1648,
+  "topic": "Immune",
+  "question": "A client will start eculizumab for a rare blood disease. Which vaccine matters most before the first dose?"
+ },
+ {
+  "num": 1649,
+  "topic": "Pregnancy",
+  "question": "At 33 weeks, a client has severe itching of the palms and soles that is worse at night. There is no rash. Which test should the nurse expect?"
+ },
+ {
+  "num": 1650,
+  "topic": "GI",
+  "question": "A client swallowed a camera capsule to check the small bowel. What must the client avoid until it passes?"
+ },
+ {
+  "num": 1651,
+  "topic": "Cardiac",
+  "question": "A client starting dofetilide for atrial fibrillation must stay in the hospital for at least 3 days. What is the main reason?"
+ },
+ {
+  "num": 1652,
+  "topic": "Nutrition",
+  "question": "A client with a very poor diet has diarrhea, confusion and a rash on sun-exposed skin. Which deficiency should the nurse suspect?"
+ },
+ {
+  "num": 1653,
+  "topic": "Priority",
+  "question": "At shift change on an orthopedic and medical unit, which client needs the nurse right away?"
+ },
+ {
+  "num": 1654,
+  "topic": "Renal",
+  "question": "A client has interstitial cystitis (bladder pain syndrome). Which drink is most likely to trigger pain?"
+ },
+ {
+  "num": 1655,
+  "topic": "Skin",
+  "question": "A client has rosacea with facial redness. Which daily habit helps prevent flare-ups?"
+ },
+ {
+  "num": 1656,
+  "topic": "Peds",
+  "question": "After a cold, a 6-year-old has raised purple spots on the legs, joint pain and belly pain. Platelets are normal. Which follow-up test matters most?"
+ },
+ {
+  "num": "P418",
+  "topic": "Home Safety",
+  "question": "On a cold night, a whole family has headaches, dizziness and nausea. They feel better outdoors. What should the nurse on the phone tell them to do first?"
+ },
+ {
+  "num": "P419",
+  "topic": "Postpartum Heart Health",
+  "question": "Three weeks after giving birth, a client wakes up at night short of breath and cannot lie flat. Both legs are swollen, and the nurse hears crackles in the lungs. What should the nurse suspect?"
+ },
+ {
+  "num": "P420",
+  "topic": "Airway Swelling",
+  "question": "A client with hereditary angioedema has a swollen tongue and a new hoarse voice. There are no hives. What is the nurse's priority?"
  }
 ]
