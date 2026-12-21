@@ -8428,5 +8428,185 @@
   "num": "P420",
   "topic": "Airway Swelling",
   "question": "A client with hereditary angioedema has a swollen tongue and a new hoarse voice. There are no hives. What is the nurse's priority?"
+ },
+ {
+  "num": 1657,
+  "topic": "Cardiac",
+  "question": "A client arrives in the ED with chest pain. Within how many minutes of arrival should a 12-lead ECG be done?"
+ },
+ {
+  "num": 1658,
+  "topic": "Maternity",
+  "question": "A client in labor tested positive for group B strep at 36 weeks. Which treatment should the nurse expect?"
+ },
+ {
+  "num": 1659,
+  "topic": "GI",
+  "question": "A client with a new ileostomy asks which food can block the stoma. Which food should the nurse name?"
+ },
+ {
+  "num": 1660,
+  "topic": "Mental Health",
+  "question": "A client says, \"I'll tell you something, but you must promise not to tell anyone.\" Which response is best?"
+ },
+ {
+  "num": 1661,
+  "topic": "Peds",
+  "question": "By about what age should a healthy infant no longer have head lag when pulled to sit?"
+ },
+ {
+  "num": 1662,
+  "topic": "Pharmacology",
+  "question": "A client taking warfarin is started on amiodarone. What change in the INR should the nurse expect?"
+ },
+ {
+  "num": 1663,
+  "topic": "Respiratory",
+  "question": "A client with pneumonia has thick secretions that are hard to cough up. Which action helps thin them?"
+ },
+ {
+  "num": 1664,
+  "topic": "Musculoskeletal",
+  "question": "A client just had a forearm cast applied. How should the arm be positioned for the first 24 to 48 hours?"
+ },
+ {
+  "num": 1665,
+  "topic": "Endocrine",
+  "question": "A client with diabetes plans to go running after lunch. Where is the best site to inject the mealtime insulin?"
+ },
+ {
+  "num": 1666,
+  "topic": "Infection Control",
+  "question": "A client asks how to avoid spreading a cold sore. Which instruction is correct?"
+ },
+ {
+  "num": 1667,
+  "topic": "Cardiac",
+  "question": "A client has a pulmonary artery catheter. Which reading best reflects left ventricular filling pressure?"
+ },
+ {
+  "num": 1668,
+  "topic": "Peds",
+  "question": "A parent plans to tape a coin over an infant's umbilical hernia. What should the nurse say?"
+ },
+ {
+  "num": 1669,
+  "topic": "Electrolytes",
+  "question": "A client with low magnesium asks which food is a good source. Which food should the nurse name?"
+ },
+ {
+  "num": 1670,
+  "topic": "GI",
+  "question": "A client has a T-tube after common bile duct surgery. Where should the nurse keep the drainage bag?"
+ },
+ {
+  "num": 1671,
+  "topic": "Infection Control",
+  "question": "Which client should not receive the nasal spray flu vaccine?"
+ },
+ {
+  "num": 1672,
+  "topic": "Priority",
+  "question": "Four clients had surgery today. Which client should the nurse see first?"
+ },
+ {
+  "num": 1673,
+  "topic": "Endocrine",
+  "question": "A client uses a continuous glucose monitor. When should the client check with a fingerstick?"
+ },
+ {
+  "num": 1674,
+  "topic": "Oncology",
+  "question": "An older adult who smokes reports painless blood in the urine. What should the nurse suspect?"
+ },
+ {
+  "num": 1675,
+  "topic": "Mental Health",
+  "question": "A client with schizophrenia says the voices are telling him to do something. What should the nurse ask first?"
+ },
+ {
+  "num": 1676,
+  "topic": "Newborn",
+  "question": "A newborn is having the pulse oximetry screen for critical heart defects. Where should the sensors go?"
+ },
+ {
+  "num": 1677,
+  "topic": "Nutrition",
+  "question": "A client is ordered a full liquid diet. Which food is allowed?"
+ },
+ {
+  "num": 1678,
+  "topic": "Respiratory",
+  "question": "The nurse teaches a client with COPD the huff cough. Which instruction is correct?"
+ },
+ {
+  "num": 1679,
+  "topic": "Surgical",
+  "question": "After jaw surgery, a client's teeth are wired together. Which item must be at the bedside at all times?"
+ },
+ {
+  "num": 1680,
+  "topic": "Pharmacology",
+  "question": "A client starts a steroid nasal spray for seasonal allergies. When should the client expect full relief?"
+ },
+ {
+  "num": 1681,
+  "topic": "Hematology",
+  "question": "A client with sickle cell disease is planning a vacation. Which activity should the client avoid?"
+ },
+ {
+  "num": 1682,
+  "topic": "Peds",
+  "question": "A child starts desmopressin at bedtime for bedwetting. Which instruction is most important?"
+ },
+ {
+  "num": 1683,
+  "topic": "Oncology",
+  "question": "A client with neutropenia asks about food safety. Which food should the client avoid?"
+ },
+ {
+  "num": 1684,
+  "topic": "Neuro",
+  "question": "A client is on bed rest after a stroke. Which item helps prevent foot drop?"
+ },
+ {
+  "num": 1685,
+  "topic": "Endocrine",
+  "question": "A client uses an insulin pen. What should the client do after pressing the dose button?"
+ },
+ {
+  "num": 1686,
+  "topic": "Fundamentals",
+  "question": "How far should the nurse insert a rectal suppository in an adult?"
+ },
+ {
+  "num": 1687,
+  "topic": "Respiratory",
+  "question": "A client with emphysema is losing weight. Which meal plan should the nurse suggest?"
+ },
+ {
+  "num": 1688,
+  "topic": "GI",
+  "question": "A client with chronic pancreatitis takes pancrelipase with meals. Which finding shows it is working?"
+ },
+ {
+  "num": 1689,
+  "topic": "Safety",
+  "question": "A client with diabetes has numb feet from neuropathy. How should the client check bath water?"
+ },
+ {
+  "num": "P421",
+  "topic": "Myasthenia Gravis",
+  "question": "A client with myasthenia gravis is admitted with pneumonia. Which antibiotic order should the nurse question?"
+ },
+ {
+  "num": "P422",
+  "topic": "Poison Safety",
+  "question": "A toddler swallowed some of a parent's pills and is now drowsy with a weak gag reflex. Activated charcoal is ordered. What should the nurse do?"
+ },
+ {
+  "num": "P423",
+  "topic": "Tracheostomy",
+  "question": "A client has a cuffed, fenestrated tracheostomy tube. What must the nurse do before capping the tube?"
  }
 ]
