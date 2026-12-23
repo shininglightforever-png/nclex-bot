@@ -28,6 +28,7 @@ PAGE_ID_2 = os.environ.get("FB_PAGE_ID_2")
 PAGE_TOKEN_2 = os.environ.get("FB_PAGE_TOKEN_2")
 IG_ID_2 = os.environ.get("IG_USER_ID_2")
 IG2_DELAY = dt.timedelta(minutes=40)
+IG2_WINDOW = dt.timedelta(hours=6)
 TT_KEY = os.environ.get("TIKTOK_CLIENT_KEY")
 TT_SECRET = os.environ.get("TIKTOK_CLIENT_SECRET")
 TT_REFRESH = os.environ.get("TIKTOK_REFRESH_TOKEN")
@@ -180,8 +181,8 @@ def main():
             if item.get("skip") or when > now:
                 continue
             # only catch up on items from the last 12 hours
-            if now - when > dt.timedelta(hours=12):
-                continue
+            # (the second Instagram is checked on its own below, from when the main post went out)
+            stale = now - when > dt.timedelta(hours=12)
             platforms = list(item["platforms"])
             if IG_ID_2 and PAGE_TOKEN_2 and "ig_reel" in platforms:
                 platforms.append("ig2_reel")
@@ -190,9 +191,14 @@ def main():
                 if key in state:
                     continue
                 if platform == "ig2_reel":
-                    # 40 min after the main account; never back-fill old reels in a burst
-                    if now < when + IG2_DELAY or now - (when + IG2_DELAY) > dt.timedelta(minutes=90):
+                    # 40 min after the main account actually posted (GitHub runs can be hours late),
+                    # falling back to the scheduled time; never back-fill old reels in a burst
+                    main = state.get(f"{item['id']}:ig_reel")
+                    base = dt.datetime.fromisoformat(main["at"]).astimezone(TZ) if main else when
+                    if now < base + IG2_DELAY or now - (base + IG2_DELAY) > IG2_WINDOW:
                         continue
+                elif stale:
+                    continue
                 cap = caption_for(item["caption"], platform)
                 try:
                     if DRY:
