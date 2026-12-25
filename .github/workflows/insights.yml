@@ -1,0 +1,29 @@
+name: Pull Instagram insights
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Pull
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          IG_USER_ID_2: ${{ secrets.IG_USER_ID_2 }}
+        run: python insights.py
+      - name: Save
+        run: |
+          git config user.name "nclex-bot"
+          git config user.email "nclex-bot@users.noreply.github.com"
+          git add state/insights.json
+          git diff --cached --quiet || (git commit -m "Insights snapshot" && git pull --rebase && git push)
