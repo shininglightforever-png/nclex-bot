@@ -36,7 +36,11 @@ for acct, ig in ((1, post.IG_ID), (2, post.IG_ID_2)):
                         errors.append(str(e)[:200])
             rows.append(row)
         nxt = page.get("paging", {}).get("next")
-        path, params = (nxt.split("v21.0/", 1)[1].split("?")[0], dict(p.split("=", 1) for p in nxt.split("?", 1)[1].split("&") if not p.startswith("access_token"))) if nxt else (None, None)
+        after = page.get("paging", {}).get("cursors", {}).get("after")
+        if nxt and after:
+            params = dict(params, after=after)
+        else:
+            path = None
     out["accounts"][str(acct)] = {"username": info.get("username"), "followers": info.get("followers_count"),
                                   "media": rows, "errors": errors}
 os.makedirs("state", exist_ok=True)
