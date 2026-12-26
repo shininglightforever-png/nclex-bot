@@ -9328,5 +9328,185 @@
   "num": "P435",
   "topic": "Holiday Leftovers Food Safety",
   "question": "After a big holiday dinner, how soon should leftover turkey and side dishes be put in the refrigerator?"
+ },
+ {
+  "num": 1822,
+  "topic": "Cardiac",
+  "question": "At a well-child visit, a 6-year-old's heart rate speeds up with each breath in and slows with each breath out. What should the nurse do?"
+ },
+ {
+  "num": 1823,
+  "topic": "Maternity",
+  "question": "At 36 weeks, a client has mild swelling of both ankles at the end of the day. BP is normal and she has no headache. What should the nurse advise?"
+ },
+ {
+  "num": 1824,
+  "topic": "Musculoskeletal",
+  "question": "A 6-year-old falls and a forearm bone bends and cracks on one side only. Why is this type of fracture common in children?"
+ },
+ {
+  "num": 1825,
+  "topic": "Endocrine",
+  "question": "A child newly diagnosed with type 1 diabetes now needs much less insulin. The parents ask if the diabetes is going away. What should the nurse say?"
+ },
+ {
+  "num": 1826,
+  "topic": "Peds",
+  "question": "A 6-year-old with long-term constipation has stool accidents in his underwear. Which plan should the nurse teach the parents?"
+ },
+ {
+  "num": 1827,
+  "topic": "Legal",
+  "question": "A nurse skips the armband check, and a client gets another client's medication and is harmed. Which legal term fits best?"
+ },
+ {
+  "num": 1828,
+  "topic": "Neuro",
+  "question": "After a right-hemisphere stroke, a client with left-sided weakness keeps trying to get up alone and denies any problem. What best explains this?"
+ },
+ {
+  "num": 1829,
+  "topic": "Peds",
+  "question": "During a tantrum, a 2-year-old holds his breath, turns blue and briefly passes out, then recovers quickly. What should the nurse tell the parents?"
+ },
+ {
+  "num": 1830,
+  "topic": "Mental Health",
+  "question": "A client's home is so full of saved papers and items that rooms cannot be used. The client is very distressed at the idea of throwing anything away. Which condition fits?"
+ },
+ {
+  "num": 1831,
+  "topic": "Respiratory",
+  "question": "A client has a sudden high fever, shaking chills, sharp chest pain with breathing and rust-colored sputum. Which illness is most likely?"
+ },
+ {
+  "num": 1832,
+  "topic": "Neuro",
+  "question": "A client has brief spinning dizziness when rolling over in bed or looking up. Hearing is normal. Which treatment should the nurse expect?"
+ },
+ {
+  "num": 1833,
+  "topic": "Perioperative",
+  "question": "Which method is best for removing hair at a planned surgical site?"
+ },
+ {
+  "num": 1834,
+  "topic": "Vascular",
+  "question": "A client with peripheral artery disease has calf pain when walking that goes away with rest. Which exercise plan should the nurse teach?"
+ },
+ {
+  "num": 1835,
+  "topic": "Maternity",
+  "question": "A client at 30 weeks of pregnancy has a dull low backache. Which exercise should the nurse teach?"
+ },
+ {
+  "num": 1836,
+  "topic": "Safety",
+  "question": "Before giving a drug, the nurse sees the pharmacy sent the wrong dose and stops it. No harm reached the client. What should the nurse do next?"
+ },
+ {
+  "num": 1837,
+  "topic": "Hematology",
+  "question": "A low-risk client with leg swelling has a normal D-dimer. What does this result most likely mean?"
+ },
+ {
+  "num": 1838,
+  "topic": "Immune",
+  "question": "A client has very dry eyes, a dry mouth and trouble swallowing dry food. Which autoimmune condition should the nurse suspect?"
+ },
+ {
+  "num": 1839,
+  "topic": "Fundamentals",
+  "question": "Two staff members will move a client up in bed. The client can lie flat safely. Which action is correct?"
+ },
+ {
+  "num": 1840,
+  "topic": "Renal",
+  "question": "After a TURP, a client on continuous bladder irrigation has painful bladder spasms. The catheter is draining well. Which medication should the nurse expect?"
+ },
+ {
+  "num": 1841,
+  "topic": "Endocrine",
+  "question": "A child starts daily growth hormone injections. When should the parents usually give the dose?"
+ },
+ {
+  "num": 1842,
+  "topic": "ENT",
+  "question": "A teen has a severe one-sided sore throat, trouble opening the mouth and a muffled \"hot potato\" voice. The uvula is pushed to one side. What should the nurse suspect?"
+ },
+ {
+  "num": 1843,
+  "topic": "Mental Health",
+  "question": "For over a year, a client has avoided eating in restaurants and speaking in class because of an intense fear of being judged. Which condition fits?"
+ },
+ {
+  "num": 1844,
+  "topic": "Newborn",
+  "question": "A baby born at 28 weeks has grunting, nasal flaring and chest retractions. Which treatment helps the lungs stay open?"
+ },
+ {
+  "num": 1845,
+  "topic": "Professional",
+  "question": "A client had surgery on the wrong knee. The hospital wants to find out what in its system allowed this. What is this process called?"
+ },
+ {
+  "num": 1846,
+  "topic": "Mental Health",
+  "question": "A client with depression says, \"I made one mistake at work, so I'm a total failure.\" Which response by the nurse uses cognitive behavioral therapy?"
+ },
+ {
+  "num": 1847,
+  "topic": "Fundamentals",
+  "question": "During a blood draw, a client turns pale and sweaty and says she feels faint. What should the nurse do first?"
+ },
+ {
+  "num": 1848,
+  "topic": "Peds",
+  "question": "Parents say their healthy 2-month-old spits up after most feeds but is gaining weight well. What should the nurse teach?"
+ },
+ {
+  "num": 1849,
+  "topic": "Oncology",
+  "question": "A client taking oral capecitabine for cancer has red, tender, swollen palms and soles. What should the nurse do?"
+ },
+ {
+  "num": 1850,
+  "topic": "Musculoskeletal",
+  "question": "A client with osteoarthritis of the knees wants to stay active. Which exercise should the nurse suggest?"
+ },
+ {
+  "num": 1851,
+  "topic": "Respiratory",
+  "question": "A client with severe COPD gets short of breath while dressing. Which tip helps save energy?"
+ },
+ {
+  "num": 1852,
+  "topic": "Emergency",
+  "question": "An adult was pulled from a lake after a short time underwater. He is now alert and breathing well. What should the nurse advise?"
+ },
+ {
+  "num": 1853,
+  "topic": "Pharmacology",
+  "question": "A 5-year-old needs an IV start. The nurse plans to use lidocaine-prilocaine (EMLA) cream. When should it be applied?"
+ },
+ {
+  "num": 1854,
+  "topic": "Legal",
+  "question": "In the cafeteria, a nurse makes false, damaging spoken comments about a client to coworkers. What is this an example of?"
+ },
+ {
+  "num": "P436",
+  "topic": "Snow Blindness",
+  "question": "After a sunny day of skiing without sunglasses, a client has painful, red, gritty eyes, tearing and light sensitivity that started hours later. What is the most likely cause?"
+ },
+ {
+  "num": "P437",
+  "topic": "Holiday Plant Safety",
+  "question": "At a holiday party, a toddler chewed part of a poinsettia leaf and has mild mouth irritation. What is the best first step?"
+ },
+ {
+  "num": "P438",
+  "topic": "Chilblains",
+  "question": "After hours in cold, damp weather, a client has itchy, red-purple swollen patches on the toes. The skin is not frozen. Which action is best?"
  }
 ]
