@@ -84,6 +84,11 @@
       "key": "1426-1428:ig_reel",
       "at": "2026-12-14T01:17:31.574786-05:00",
       "error": "17841402962016119/media: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AJiysmxIuJ42VYFJ0UXDIyf\"}}"
+    },
+    {
+      "key": "1816-1818:fb_reel",
+      "at": "2026-12-25T21:17:36.662357-05:00",
+      "error": "FB reel upload: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 503 Service Unavailable\"}}"
     }
   ],
   "0154:ig_carousel": {
@@ -6361,5 +6366,9 @@
   "1813-1815:ig2_reel": {
     "at": "2026-12-25T21:12:46.612019-05:00",
     "result": "18030621560944859"
+  },
+  "1816-1818:ig_reel": {
+    "at": "2026-12-25T21:17:36.662357-05:00",
+    "result": "18108681164651911"
   }
 }
