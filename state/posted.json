@@ -94,6 +94,11 @@
       "key": "1843-1845:fb_reel",
       "at": "2026-12-26T17:17:31.995411-05:00",
       "error": "FB reel upload: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 503 Service Unavailable\"}}"
+    },
+    {
+      "key": "1864-1866:fb_reel",
+      "at": "2026-12-27T08:18:00.596578-05:00",
+      "error": "FB reel upload: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 503 Service Unavailable\"}}"
     }
   ],
   "0154:ig_carousel": {
@@ -6563,5 +6568,9 @@
   "1861-1863:ig2_reel": {
     "at": "2026-12-27T05:58:02.116429-05:00",
     "result": "18175212442473286"
+  },
+  "1864-1866:ig_reel": {
+    "at": "2026-12-27T08:18:00.596578-05:00",
+    "result": "18584084242074721"
   }
 }
