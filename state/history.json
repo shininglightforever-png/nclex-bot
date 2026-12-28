@@ -9688,5 +9688,185 @@
   "num": "P441",
   "topic": "Cold Air Asthma",
   "question": "A child with asthma wants to go sledding in freezing weather. Which instruction helps prevent an asthma attack?"
+ },
+ {
+  "num": 1888,
+  "topic": "Cardiac",
+  "question": "Two days after a heart attack, a client has a new loud murmur, crackles and sudden severe shortness of breath. What should the nurse suspect?"
+ },
+ {
+  "num": 1889,
+  "topic": "Neuro",
+  "question": "The nurse has a client touch the nose, then the nurse's finger, back and forth. Which area is being tested?"
+ },
+ {
+  "num": 1890,
+  "topic": "Peds",
+  "question": "A newborn is born with gastroschisis, with the bowel outside the abdomen. What should the nurse do first?"
+ },
+ {
+  "num": 1891,
+  "topic": "Respiratory",
+  "question": "Which finding shows a client on a ventilator may be ready to start weaning?"
+ },
+ {
+  "num": 1892,
+  "topic": "Renal",
+  "question": "A client is going home with a suprapubic catheter. Which instruction is correct?"
+ },
+ {
+  "num": 1893,
+  "topic": "Mental Health",
+  "question": "A client with mania is pacing and talking loudly in a busy dayroom. What should the nurse do first?"
+ },
+ {
+  "num": 1894,
+  "topic": "Endocrine",
+  "question": "A client with hyperthyroidism asks about diet. Which diet is best?"
+ },
+ {
+  "num": 1895,
+  "topic": "Infection Control",
+  "question": "The nurse is collecting a culture from an open wound. Which technique is correct?"
+ },
+ {
+  "num": 1896,
+  "topic": "Skin",
+  "question": "A client has a small blister from a minor kitchen burn. Which instruction is correct?"
+ },
+ {
+  "num": 1897,
+  "topic": "Cardiac",
+  "question": "The nurse counts 8 QRS complexes on a 6-second ECG strip. What is the heart rate?"
+ },
+ {
+  "num": 1898,
+  "topic": "Maternity",
+  "question": "A client in the first trimester asks if needing to urinate often is normal. What should the nurse say?"
+ },
+ {
+  "num": 1899,
+  "topic": "GI",
+  "question": "In which order should the nurse assess a client's abdomen?"
+ },
+ {
+  "num": 1900,
+  "topic": "Pharmacology",
+  "question": "A client is prescribed a liquid iron supplement. Which instruction is correct?"
+ },
+ {
+  "num": 1901,
+  "topic": "Respiratory",
+  "question": "A client with a fractured rib takes shallow breaths because of pain. What is the priority teaching?"
+ },
+ {
+  "num": 1902,
+  "topic": "Endocrine",
+  "question": "A client with diabetes insipidus passes about 6 liters of urine a day. Which finding should the nurse expect?"
+ },
+ {
+  "num": 1903,
+  "topic": "Safety",
+  "question": "An IV pump alarms for a downstream occlusion. What should the nurse check first?"
+ },
+ {
+  "num": 1904,
+  "topic": "Neuro",
+  "question": "After a right-sided stroke, a client is impulsive and has poor judgment. Which nursing action is most important?"
+ },
+ {
+  "num": 1905,
+  "topic": "Newborn",
+  "question": "A breastfed newborn has mild jaundice on day 3. Which instruction helps lower the bilirubin?"
+ },
+ {
+  "num": 1906,
+  "topic": "Renal",
+  "question": "A client with end-stage kidney disease asks for a fruit snack. Which fruit is lowest in potassium?"
+ },
+ {
+  "num": 1907,
+  "topic": "Mental Health",
+  "question": "A nurse needs help from a coworker. Which statement is an example of assertive communication?"
+ },
+ {
+  "num": 1908,
+  "topic": "Musculoskeletal",
+  "question": "A client has an arm sling after a shoulder injury. How should the sling be positioned?"
+ },
+ {
+  "num": 1909,
+  "topic": "Safety",
+  "question": "A client with a seizure disorder asks about swimming. What should the nurse say?"
+ },
+ {
+  "num": 1910,
+  "topic": "Electrolytes",
+  "question": "A client with a very low albumin has heavy swelling, low BP and falling urine output. What does this suggest?"
+ },
+ {
+  "num": 1911,
+  "topic": "Peds",
+  "question": "Parents of a toddler ask where to keep medicines at home. Which place is safest?"
+ },
+ {
+  "num": 1912,
+  "topic": "Cardiac",
+  "question": "At a first clinic visit, how should the nurse check BP in a client with suspected hypertension?"
+ },
+ {
+  "num": 1913,
+  "topic": "Pharmacology",
+  "question": "A client is changing a medication skin patch. What should the client do with the old patch?"
+ },
+ {
+  "num": 1914,
+  "topic": "Mental Health",
+  "question": "A client wants to use guided imagery for pain. Which instruction is correct?"
+ },
+ {
+  "num": 1915,
+  "topic": "Infection Control",
+  "question": "Before entering an airborne isolation room, the nurse puts on an N95 respirator. What must the nurse do?"
+ },
+ {
+  "num": 1916,
+  "topic": "Neuro",
+  "question": "A client with epilepsy feels the usual warning aura before a seizure. What should the client do first?"
+ },
+ {
+  "num": 1917,
+  "topic": "Cardiac",
+  "question": "During cardiac rehab, which finding means the client should stop exercising?"
+ },
+ {
+  "num": 1918,
+  "topic": "Safety",
+  "question": "A confused client keeps pulling at the IV line. Which action should the nurse try first?"
+ },
+ {
+  "num": 1919,
+  "topic": "Maternity",
+  "question": "A postpartum client asks when to call about bleeding at home. Which finding should she report?"
+ },
+ {
+  "num": 1920,
+  "topic": "Fundamentals",
+  "question": "A client at high fall risk wants to walk to the bathroom alone at night. What should the nurse do?"
+ },
+ {
+  "num": "P442",
+  "topic": "Older Adult",
+  "question": "An older adult with severe arthritis often leaks urine because she cannot get to the bathroom in time. Her bladder works normally. Which action helps most?"
+ },
+ {
+  "num": "P443",
+  "topic": "Oncology",
+  "question": "A client receiving radiation to the head and neck has a very dry mouth. Which instruction helps most?"
+ },
+ {
+  "num": "P444",
+  "topic": "Perioperative",
+  "question": "A healthy adult is having elective surgery with general anesthesia tomorrow. Which instruction about clear liquids is usually correct?"
  }
 ]
