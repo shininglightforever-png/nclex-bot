@@ -9868,5 +9868,185 @@
   "num": "P444",
   "topic": "Perioperative",
   "question": "A healthy adult is having elective surgery with general anesthesia tomorrow. Which instruction about clear liquids is usually correct?"
+ },
+ {
+  "num": 1921,
+  "topic": "Cardiac",
+  "question": "A client on warfarin missed yesterday's dose and remembers today. Which instruction is correct?"
+ },
+ {
+  "num": 1922,
+  "topic": "Respiratory",
+  "question": "A client has received oxygen at an FiO2 of 80% for 2 days. Which finding is an early sign of oxygen toxicity?"
+ },
+ {
+  "num": 1923,
+  "topic": "Peds",
+  "question": "A child had a tonsillectomy this morning. Which drink should the nurse avoid offering?"
+ },
+ {
+  "num": 1924,
+  "topic": "Neuro",
+  "question": "After a stroke, a client has normal arm strength but cannot use a toothbrush correctly. What is this called?"
+ },
+ {
+  "num": 1925,
+  "topic": "GI",
+  "question": "A client is scheduled for a urea breath test for H. pylori. Which instruction is correct?"
+ },
+ {
+  "num": 1926,
+  "topic": "Pharmacology",
+  "question": "A client with a seizure disorder is prescribed tramadol for pain. What is the main concern?"
+ },
+ {
+  "num": 1927,
+  "topic": "Endocrine",
+  "question": "A client is back from a thyroidectomy. How should the nurse position the client?"
+ },
+ {
+  "num": 1928,
+  "topic": "Maternity",
+  "question": "A client had a cesarean birth yesterday and wants to breastfeed. Which position keeps pressure off the incision?"
+ },
+ {
+  "num": 1929,
+  "topic": "Infection Control",
+  "question": "A client had a stem cell transplant and is severely immunosuppressed. Which room is best?"
+ },
+ {
+  "num": 1930,
+  "topic": "Renal",
+  "question": "The nurse checks a post-void residual with a bladder scanner. Which volume is usually normal for an adult?"
+ },
+ {
+  "num": 1931,
+  "topic": "Mental Health",
+  "question": "A client answers questions by drifting to other topics and never gets back to the point. What is this called?"
+ },
+ {
+  "num": 1932,
+  "topic": "Musculoskeletal",
+  "question": "A client who plays tennis has pain on the outer elbow that gets worse when gripping. Which condition is most likely?"
+ },
+ {
+  "num": 1933,
+  "topic": "Hematology",
+  "question": "A client with folate deficiency anemia asks which food is a good source of folate. Which should the nurse suggest?"
+ },
+ {
+  "num": 1934,
+  "topic": "Oncology",
+  "question": "A client with lung cancer has a sodium of 124 mEq/L and very concentrated urine. Which type of lung cancer most often causes this?"
+ },
+ {
+  "num": 1935,
+  "topic": "Safety",
+  "question": "The nurse needs to step away from a 2-year-old's crib for a moment. What must the nurse do first?"
+ },
+ {
+  "num": 1936,
+  "topic": "Cardiac",
+  "question": "Which fasting triglyceride level is considered normal for an adult?"
+ },
+ {
+  "num": 1937,
+  "topic": "Respiratory",
+  "question": "The nurse checks tactile fremitus over an area of pneumonia with consolidation. Which finding should the nurse expect?"
+ },
+ {
+  "num": 1938,
+  "topic": "Newborn",
+  "question": "The nurse places a finger in a newborn's palm and the baby grips it tightly. Which reflex is this?"
+ },
+ {
+  "num": 1939,
+  "topic": "Endocrine",
+  "question": "A client gets regular insulin subcut at 0730. When is the client most at risk for hypoglycemia?"
+ },
+ {
+  "num": 1940,
+  "topic": "Peds",
+  "question": "At about what age can most healthy children ride a tricycle?"
+ },
+ {
+  "num": 1941,
+  "topic": "GI",
+  "question": "After gastric surgery, a client's NG tube suddenly stops draining. What should the nurse do?"
+ },
+ {
+  "num": 1942,
+  "topic": "Cardiac",
+  "question": "A healthy marathon runner has a resting heart rate of 46/min, no symptoms and a normal BP. What does this most likely mean?"
+ },
+ {
+  "num": 1943,
+  "topic": "Neuro",
+  "question": "The nurse stands behind the client and whispers numbers into one ear at a time. Which cranial nerve is being tested?"
+ },
+ {
+  "num": 1944,
+  "topic": "Maternity",
+  "question": "A client in the second trimester has constipation. Which instruction should the nurse give?"
+ },
+ {
+  "num": 1945,
+  "topic": "Pharmacology",
+  "question": "A client is starting amoxicillin-clavulanate. Which instruction helps reduce stomach upset?"
+ },
+ {
+  "num": 1946,
+  "topic": "Infection",
+  "question": "A client asks how to lower the risk of West Nile virus in the summer. Which instruction is best?"
+ },
+ {
+  "num": 1947,
+  "topic": "Older Adult",
+  "question": "Which sleep change is a normal part of aging?"
+ },
+ {
+  "num": 1948,
+  "topic": "Skin",
+  "question": "Which finding describes a stage 3 pressure injury?"
+ },
+ {
+  "num": 1949,
+  "topic": "Fundamentals",
+  "question": "A client is unconscious after a stroke and cannot move. Which type of range-of-motion exercise should the nurse perform?"
+ },
+ {
+  "num": 1950,
+  "topic": "Legal",
+  "question": "What defines the scope of practice for registered nurses in a state?"
+ },
+ {
+  "num": 1951,
+  "topic": "Perioperative",
+  "question": "A client arrives in the PACU after general anesthesia. What should the nurse assess first?"
+ },
+ {
+  "num": 1952,
+  "topic": "Emergency",
+  "question": "An adult is unresponsive but breathing normally. No injury is suspected. How should the nurse position the client while help comes?"
+ },
+ {
+  "num": 1953,
+  "topic": "Nutrition",
+  "question": "A client follows a strict vegan diet. Which supplement is usually needed?"
+ },
+ {
+  "num": "P445",
+  "topic": "Airplane Ear",
+  "question": "A client with a mild cold is flying home after the holidays. Which action best helps prevent ear pain as the plane descends?"
+ },
+ {
+  "num": "P446",
+  "topic": "Cold Medicine Safety",
+  "question": "A client with the flu takes a multi-symptom cold medicine and also takes acetaminophen tablets every 6 hours. What is the main concern?"
+ },
+ {
+  "num": "P447",
+  "topic": "Car Seat Safety",
+  "question": "A parent wants to buckle a toddler into a car seat while the child wears a thick, puffy winter coat. What should the nurse teach?"
  }
 ]
