@@ -10,9 +10,13 @@ Needs: pip install playwright --break-system-packages && python -m playwright in
 Reel timing matches the old format: per question 15 s question + countdown,
 2 s answer reveal, 5 s rationale, then a 3 s end card (69 s total).
 """
-import base64, io, json, math, pathlib, subprocess
+import base64, io, json, math, pathlib, subprocess, sys
 from PIL import Image, ImageDraw
-from playwright.sync_api import sync_playwright
+try:
+    from playwright.sync_api import sync_playwright
+except ImportError:  # set itself up on a fresh machine
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "playwright", "--break-system-packages"], check=True)
+    from playwright.sync_api import sync_playwright
 
 HERE = pathlib.Path(__file__).resolve().parent / "lifeos"
 URL = (HERE / "post.html").as_uri()
@@ -53,7 +57,11 @@ FG_CSS = """html,body{background:transparent!important}.aurora,header{visibility
 class Browser:
     def __init__(self):
         self.p = sync_playwright().start()
-        self.b = self.p.chromium.launch(args=LAUNCH)
+        try:
+            self.b = self.p.chromium.launch(args=LAUNCH)
+        except Exception:
+            subprocess.run([sys.executable, "-m", "playwright", "install", "--with-deps", "chromium"], check=False)
+            self.b = self.p.chromium.launch(args=LAUNCH)
 
     def page(self, D, theme, H, css_w, fit=None):
         scale = W / css_w
