@@ -195,7 +195,8 @@ def main():
                     # falling back to the scheduled time; never back-fill old reels in a burst
                     main = state.get(f"{item['id']}:ig_reel")
                     base = dt.datetime.fromisoformat(main["at"]).astimezone(TZ) if main else when
-                    if now < base + IG2_DELAY or now - (base + IG2_DELAY) > IG2_WINDOW:
+                    # 5 min grace: the :56 check can land seconds before the 40 min mark
+                    if now < base + IG2_DELAY - dt.timedelta(minutes=5) or now - (base + IG2_DELAY) > IG2_WINDOW:
                         continue
                 elif stale:
                     continue
