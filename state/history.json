@@ -10408,5 +10408,185 @@
   "num": "P453",
   "topic": "Hearing Safety",
   "question": "A family plans to watch fireworks up close at midnight with their 1-year-old. Which action best protects the child's hearing?"
+ },
+ {
+  "num": 2020,
+  "topic": "Cardiac",
+  "question": "A client with SVT gets adenosine by rapid IV push. The monitor shows about 5 seconds of asystole, then sinus rhythm. What should the nurse do?"
+ },
+ {
+  "num": 2021,
+  "topic": "Newborn",
+  "question": "A term newborn born by cesarean breathes 78 times a minute with mild grunting at 2 hours. Color and SpO2 are good. What is most likely?"
+ },
+ {
+  "num": 2022,
+  "topic": "Burns",
+  "question": "A worker has dry lime powder on the forearm after a chemical spill. What should the nurse do first?"
+ },
+ {
+  "num": 2023,
+  "topic": "Endocrine",
+  "question": "A client taking methimazole for hyperthyroidism has a new sore throat and fever. What should the nurse do?"
+ },
+ {
+  "num": 2024,
+  "topic": "Hematology",
+  "question": "A 9-month-old with sickle cell disease has painful, swollen hands and feet. What is most likely?"
+ },
+ {
+  "num": 2025,
+  "topic": "Neuro",
+  "question": "After a blow to the head, a client is knocked out briefly, wakes and talks normally, then becomes hard to arouse. What should the nurse suspect?"
+ },
+ {
+  "num": 2026,
+  "topic": "Maternity",
+  "question": "A client has been on an oxytocin infusion for many hours. She now has a headache, confusion and low urine output. What should the nurse suspect?"
+ },
+ {
+  "num": 2027,
+  "topic": "Renal",
+  "question": "A client weighs 72 kg before hemodialysis and 70 kg after. About how much fluid was removed?"
+ },
+ {
+  "num": 2028,
+  "topic": "Cardiac",
+  "question": "A client with a new pacemaker asks about using a cell phone. Which instruction is correct?"
+ },
+ {
+  "num": 2029,
+  "topic": "Peds",
+  "question": "A baby born at 32 weeks is now 6 months old. Which age should the nurse use to check milestones?"
+ },
+ {
+  "num": 2030,
+  "topic": "Mental Health",
+  "question": "A teen in the hospital admires her nurse and starts to talk and dress like her. Which defense mechanism is this?"
+ },
+ {
+  "num": 2031,
+  "topic": "ENT",
+  "question": "A child has a live insect buzzing in the ear canal. There is no sign of a torn eardrum. What should be done first?"
+ },
+ {
+  "num": 2032,
+  "topic": "Cardiac",
+  "question": "A client with stable angina now has chest pain at rest that lasts longer and is not relieved like before. What does this suggest?"
+ },
+ {
+  "num": 2033,
+  "topic": "Respiratory",
+  "question": "A client with emphysema has a barrel-shaped chest. What causes this?"
+ },
+ {
+  "num": 2034,
+  "topic": "GI",
+  "question": "Before a tube feeding, the nurse checks gastric residual and gets 100 mL. The feeding will continue. What should the nurse do with the residual?"
+ },
+ {
+  "num": 2035,
+  "topic": "Mental Health",
+  "question": "The nurse asks a client, \"Why did you stop taking your medicine?\" Why is this not therapeutic?"
+ },
+ {
+  "num": 2036,
+  "topic": "Maternity",
+  "question": "A pregnant client has heartburn. Which antacid should she avoid?"
+ },
+ {
+  "num": 2037,
+  "topic": "Infection Control",
+  "question": "A client will travel to an area with poor sanitation. Which vaccine helps prevent an infection spread by food and water?"
+ },
+ {
+  "num": 2038,
+  "topic": "Nutrition",
+  "question": "A client's body mass index (BMI) is 31. How should the nurse classify this?"
+ },
+ {
+  "num": 2039,
+  "topic": "Pharmacology",
+  "question": "A client takes kava supplements for anxiety. Which organ is most at risk?"
+ },
+ {
+  "num": 2040,
+  "topic": "Peds",
+  "question": "A parent asks how to check bath water for an infant. Which method is best?"
+ },
+ {
+  "num": 2041,
+  "topic": "Legal",
+  "question": "A nurse tells a client, \"If you don't take this pill, I will tie you to the bed.\" What could this be called?"
+ },
+ {
+  "num": 2042,
+  "topic": "Skin",
+  "question": "A client has a stage 2 pressure injury on the sacrum. Which position is best?"
+ },
+ {
+  "num": 2043,
+  "topic": "Eye",
+  "question": "A client has a corneal abrasion from wearing contact lenses. Which instruction is correct?"
+ },
+ {
+  "num": 2044,
+  "topic": "Infection",
+  "question": "A child was scratched by a kitten. A week later, a lymph node near the scratch is swollen and tender. What is most likely?"
+ },
+ {
+  "num": 2045,
+  "topic": "Electrolytes",
+  "question": "A client's total calcium is 7.2 mg/dL. Which ECG change should the nurse expect?"
+ },
+ {
+  "num": 2046,
+  "topic": "Newborn",
+  "question": "The nurse uses a bulb syringe to clear a newborn's airway. Which area should be suctioned first?"
+ },
+ {
+  "num": 2047,
+  "topic": "Pharmacology",
+  "question": "A client taking warfarin wants to start high-dose fish oil capsules. What should the nurse say?"
+ },
+ {
+  "num": 2048,
+  "topic": "Infection",
+  "question": "A client with a common cold asks for an antibiotic. What should the nurse explain?"
+ },
+ {
+  "num": 2049,
+  "topic": "Safety",
+  "question": "Parents of a 3-year-old live in a second-floor apartment. Which action best prevents falls from windows?"
+ },
+ {
+  "num": 2050,
+  "topic": "Safety",
+  "question": "Why does the nurse scan the client's wristband and the medication barcode before giving a drug?"
+ },
+ {
+  "num": 2051,
+  "topic": "Eye",
+  "question": "The nurse will give an eye drop and an eye ointment to the same eye. Which action is correct?"
+ },
+ {
+  "num": 2052,
+  "topic": "Pharmacology",
+  "question": "A client asks how to get rid of leftover pain pills at home. Which option is best?"
+ },
+ {
+  "num": "P454",
+  "topic": "Exertional Rhabdomyolysis",
+  "question": "After a first intense spin class for a New Year's resolution, a client has very sore, swollen thighs and cola-colored urine the next day. What should the client do?"
+ },
+ {
+  "num": "P455",
+  "topic": "Caffeine Withdrawal",
+  "question": "A client who drinks 4 cups of coffee a day quits all at once for the new year. On day 2, there is a throbbing headache and trouble focusing. Which advice is best?"
+ },
+ {
+  "num": "P456",
+  "topic": "Dietary Fiber",
+  "question": "A client's New Year's resolution is to eat more fiber. Which instruction is best?"
  }
 ]
