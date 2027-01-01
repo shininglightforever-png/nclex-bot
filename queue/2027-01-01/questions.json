@@ -1,0 +1,631 @@
+{
+ "questions": [
+  {
+   "qtype": "Pharmacology",
+   "topic": "Cardiac",
+   "question": "A client with SVT gets adenosine by rapid IV push. The monitor shows about 5 seconds of asystole, then sinus rhythm. What should the nurse do?",
+   "options": [
+    "Start chest compressions",
+    "Keep monitoring, this is expected",
+    "Give atropine IV",
+    "Prepare to defibrillate"
+   ],
+   "answer": "B",
+   "answer_label": "Expected brief pause",
+   "bullets": [
+    "Adenosine briefly blocks the AV node",
+    "A short pause is expected",
+    "Half-life is under 10 seconds",
+    "Push fast, then flush with saline"
+   ]
+  },
+  {
+   "qtype": "Signs + Treatment",
+   "topic": "Newborn",
+   "question": "A term newborn born by cesarean breathes 78 times a minute with mild grunting at 2 hours. Color and SpO2 are good. What is most likely?",
+   "options": [
+    "Respiratory distress syndrome",
+    "Meconium aspiration",
+    "Transient tachypnea of the newborn",
+    "Pneumothorax"
+   ],
+   "answer": "C",
+   "answer_label": "Transient tachypnea (TTN)",
+   "bullets": [
+    "Extra lung fluid after cesarean",
+    "Less labor squeeze to clear fluid",
+    "Usually clears in 24 to 72 hours",
+    "RDS is mainly in preterm babies"
+   ]
+  },
+  {
+   "qtype": "Priority",
+   "topic": "Burns",
+   "question": "A worker has dry lime powder on the forearm after a chemical spill. What should the nurse do first?",
+   "options": [
+    "Brush off the powder, then flush",
+    "Flush with water right away",
+    "Apply a neutralizing solution",
+    "Cover with burn ointment"
+   ],
+   "answer": "A",
+   "answer_label": "Brush off, then flush",
+   "bullets": [
+    "Water can activate some dry chemicals",
+    "Brush the powder off first",
+    "Then flush with lots of water",
+    "Never neutralize on the skin"
+   ]
+  },
+  {
+   "qtype": "Pharmacology",
+   "topic": "Endocrine",
+   "question": "A client taking methimazole for hyperthyroidism has a new sore throat and fever. What should the nurse do?",
+   "options": [
+    "Give acetaminophen and continue",
+    "Double the next dose",
+    "Tell the client this is expected",
+    "Hold the dose and report it now"
+   ],
+   "answer": "D",
+   "answer_label": "Hold and report now",
+   "bullets": [
+    "Methimazole can cause agranulocytosis",
+    "Sore throat and fever are red flags",
+    "Provider will check a CBC",
+    "Teach to report infection signs"
+   ]
+  },
+  {
+   "qtype": "Signs + Treatment",
+   "topic": "Hematology",
+   "question": "A 9-month-old with sickle cell disease has painful, swollen hands and feet. What is most likely?",
+   "options": [
+    "Kawasaki disease",
+    "Dactylitis (hand-foot syndrome)",
+    "Juvenile arthritis",
+    "Cellulitis"
+   ],
+   "answer": "B",
+   "answer_label": "Dactylitis",
+   "bullets": [
+    "Often the first crisis in infants",
+    "Sickled cells block small bone blood flow",
+    "Treat with fluids and pain control",
+    "Most common from 6 months to 2 years"
+   ]
+  },
+  {
+   "qtype": "Priority",
+   "topic": "Neuro",
+   "question": "After a blow to the head, a client is knocked out briefly, wakes and talks normally, then becomes hard to arouse. What should the nurse suspect?",
+   "options": [
+    "Simple concussion",
+    "Migraine",
+    "Epidural hematoma",
+    "Chronic subdural hematoma"
+   ],
+   "answer": "C",
+   "answer_label": "Epidural hematoma",
+   "bullets": [
+    "Classic lucid interval, then decline",
+    "Arterial bleed that grows fast",
+    "Emergency surgery is often needed",
+    "Watch LOC and pupils closely"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "Maternity",
+   "question": "A client has been on an oxytocin infusion for many hours. She now has a headache, confusion and low urine output. What should the nurse suspect?",
+   "options": [
+    "Water intoxication",
+    "Magnesium toxicity",
+    "Postpartum infection",
+    "Normal labor fatigue"
+   ],
+   "answer": "A",
+   "answer_label": "Water intoxication",
+   "bullets": [
+    "Oxytocin has an antidiuretic effect",
+    "Fluid builds up, sodium drops",
+    "Stop the infusion, notify provider",
+    "Track intake, output and sodium"
+   ]
+  },
+  {
+   "qtype": "Calculation",
+   "topic": "Renal",
+   "question": "A client weighs 72 kg before hemodialysis and 70 kg after. About how much fluid was removed?",
+   "options": [
+    "About 200 mL",
+    "About 4 liters",
+    "About 20 mL",
+    "About 2 liters"
+   ],
+   "answer": "D",
+   "answer_label": "About 2 liters",
+   "bullets": [
+    "1 kg weight change is about 1 liter",
+    "72 minus 70 = 2 kg",
+    "Weigh before and after each run",
+    "Same scale, same clothing"
+   ]
+  },
+  {
+   "qtype": "Teaching",
+   "topic": "Cardiac",
+   "question": "A client with a new pacemaker asks about using a cell phone. Which instruction is correct?",
+   "options": [
+    "Cell phones are never allowed",
+    "Hold it to the opposite ear",
+    "Carry it in a pocket over the device",
+    "Turn the phone off at night"
+   ],
+   "answer": "B",
+   "answer_label": "Use the opposite ear",
+   "bullets": [
+    "Phones are safe with a few steps",
+    "Keep phone 6 inches from device",
+    "Use the ear on the other side",
+    "Do not carry it over the pacemaker"
+   ]
+  },
+  {
+   "qtype": "Growth + Development",
+   "topic": "Peds",
+   "question": "A baby born at 32 weeks is now 6 months old. Which age should the nurse use to check milestones?",
+   "options": [
+    "6 months",
+    "8 months",
+    "About 4 months",
+    "2 months"
+   ],
+   "answer": "C",
+   "answer_label": "Corrected age: 4 months",
+   "bullets": [
+    "Subtract the weeks born early",
+    "Born 8 weeks early = 2 months",
+    "6 months minus 2 = 4 months",
+    "Use corrected age until about 2"
+   ]
+  },
+  {
+   "qtype": "Defense Mechanism",
+   "topic": "Mental Health",
+   "question": "A teen in the hospital admires her nurse and starts to talk and dress like her. Which defense mechanism is this?",
+   "options": [
+    "Identification",
+    "Projection",
+    "Regression",
+    "Displacement"
+   ],
+   "answer": "A",
+   "answer_label": "Identification",
+   "bullets": [
+    "Taking on traits of someone admired",
+    "Common in teens",
+    "Can build self-esteem",
+    "Projection puts own feelings on others"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "ENT",
+   "question": "A child has a live insect buzzing in the ear canal. There is no sign of a torn eardrum. What should be done first?",
+   "options": [
+    "Remove it with tweezers",
+    "Dig it out with a cotton swab",
+    "Blow air into the ear",
+    "Put in a few drops of mineral oil"
+   ],
+   "answer": "D",
+   "answer_label": "Mineral oil drops",
+   "bullets": [
+    "Oil stops the insect from moving",
+    "Then it can be flushed out gently",
+    "Never poke with swabs or tweezers",
+    "Skip oil if eardrum may be torn"
+   ]
+  },
+  {
+   "qtype": "Priority",
+   "topic": "Cardiac",
+   "question": "A client with stable angina now has chest pain at rest that lasts longer and is not relieved like before. What does this suggest?",
+   "options": [
+    "Stable angina",
+    "Unstable angina",
+    "Pericarditis",
+    "Muscle strain"
+   ],
+   "answer": "B",
+   "answer_label": "Unstable angina",
+   "bullets": [
+    "New, resting or worsening pain is unstable",
+    "It can lead to a heart attack",
+    "Treat it as an emergency",
+    "Stable angina eases with rest"
+   ]
+  },
+  {
+   "qtype": "Signs + Treatment",
+   "topic": "Respiratory",
+   "question": "A client with emphysema has a barrel-shaped chest. What causes this?",
+   "options": [
+    "Fluid around the heart",
+    "Weak chest muscles",
+    "Extra fat in the chest wall",
+    "Air trapped in the lungs"
+   ],
+   "answer": "D",
+   "answer_label": "Air trapping",
+   "bullets": [
+    "Damaged alveoli trap air",
+    "Lungs overinflate over time",
+    "Chest grows front to back",
+    "Pursed-lip breathing helps exhale"
+   ]
+  },
+  {
+   "qtype": "Fundamentals",
+   "topic": "GI",
+   "question": "Before a tube feeding, the nurse checks gastric residual and gets 100 mL. The feeding will continue. What should the nurse do with the residual?",
+   "options": [
+    "Return it to the stomach",
+    "Throw it away",
+    "Send it to the lab",
+    "Save it for the next feeding"
+   ],
+   "answer": "A",
+   "answer_label": "Return it",
+   "bullets": [
+    "Residual holds fluid and electrolytes",
+    "Returning it prevents losses",
+    "Discard only if ordered or abnormal",
+    "Follow facility residual limits"
+   ]
+  },
+  {
+   "qtype": "Communication",
+   "topic": "Mental Health",
+   "question": "The nurse asks a client, \"Why did you stop taking your medicine?\" Why is this not therapeutic?",
+   "options": [
+    "It is a closed question",
+    "It gives false reassurance",
+    "It can make the client defensive",
+    "It changes the subject"
+   ],
+   "answer": "C",
+   "answer_label": "Causes defensiveness",
+   "bullets": [
+    "Why questions can feel like blame",
+    "Client may feel judged",
+    "Try: tell me about stopping it",
+    "Open, nonjudging prompts work best"
+   ]
+  },
+  {
+   "qtype": "Pharmacology",
+   "topic": "Maternity",
+   "question": "A pregnant client has heartburn. Which antacid should she avoid?",
+   "options": [
+    "Calcium carbonate",
+    "Sodium bicarbonate (baking soda)",
+    "Magnesium hydroxide",
+    "Aluminum hydroxide"
+   ],
+   "answer": "B",
+   "answer_label": "Avoid sodium bicarbonate",
+   "bullets": [
+    "Baking soda adds a big sodium load",
+    "Can cause fluid retention and alkalosis",
+    "Calcium carbonate is usually safe",
+    "Small meals, stay upright after eating"
+   ]
+  },
+  {
+   "qtype": "Prevention",
+   "topic": "Infection Control",
+   "question": "A client will travel to an area with poor sanitation. Which vaccine helps prevent an infection spread by food and water?",
+   "options": [
+    "Hepatitis B vaccine",
+    "Tetanus vaccine",
+    "Shingles vaccine",
+    "Hepatitis A vaccine"
+   ],
+   "answer": "D",
+   "answer_label": "Hepatitis A vaccine",
+   "bullets": [
+    "Hepatitis A spreads fecal-oral",
+    "Dirty food and water carry it",
+    "Get the vaccine before travel",
+    "Wash hands, drink safe water"
+   ]
+  },
+  {
+   "qtype": "Nutrition",
+   "topic": "Nutrition",
+   "question": "A client's body mass index (BMI) is 31. How should the nurse classify this?",
+   "options": [
+    "Obesity",
+    "Normal weight",
+    "Overweight",
+    "Underweight"
+   ],
+   "answer": "A",
+   "answer_label": "Obesity (class 1)",
+   "bullets": [
+    "Normal BMI: 18.5 to 24.9",
+    "Overweight: 25 to 29.9",
+    "Obesity: 30 or higher",
+    "BMI = kg divided by m squared"
+   ]
+  },
+  {
+   "qtype": "Pharmacology",
+   "topic": "Pharmacology",
+   "question": "A client takes kava supplements for anxiety. Which organ is most at risk?",
+   "options": [
+    "Kidneys",
+    "Lungs",
+    "Liver",
+    "Thyroid"
+   ],
+   "answer": "C",
+   "answer_label": "Liver",
+   "bullets": [
+    "Kava is linked to liver damage",
+    "Report yellow skin or dark urine",
+    "Avoid with alcohol and sedatives",
+    "Tell providers about all supplements"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "Peds",
+   "question": "A parent asks how to check bath water for an infant. Which method is best?",
+   "options": [
+    "Test it with fingertips only",
+    "Use a bath thermometer or elbow",
+    "Let the baby's feet test it",
+    "Make it as hot as tolerated"
+   ],
+   "answer": "B",
+   "answer_label": "Elbow or thermometer",
+   "bullets": [
+    "Aim for about 100\u00b0F (38\u00b0C)",
+    "Elbow skin senses heat better",
+    "Set water heater at 120\u00b0F or lower",
+    "Never leave a baby alone in the tub"
+   ]
+  },
+  {
+   "qtype": "Legal",
+   "topic": "Legal",
+   "question": "A nurse tells a client, \"If you don't take this pill, I will tie you to the bed.\" What could this be called?",
+   "options": [
+    "Battery",
+    "Negligence",
+    "Defamation",
+    "Assault"
+   ],
+   "answer": "D",
+   "answer_label": "Assault",
+   "bullets": [
+    "Assault is a threat of harm",
+    "Battery is touching without consent",
+    "Never threaten to force care",
+    "Clients have the right to refuse"
+   ]
+  },
+  {
+   "qtype": "Positioning",
+   "topic": "Skin",
+   "question": "A client has a stage 2 pressure injury on the sacrum. Which position is best?",
+   "options": [
+    "30-degree side-lying tilt",
+    "High Fowler's for long periods",
+    "Flat on the back",
+    "Sitting up in a chair all day"
+   ],
+   "answer": "A",
+   "answer_label": "30-degree tilt",
+   "bullets": [
+    "Keep pressure off the injury",
+    "High head of bed adds sacral shear",
+    "Turn at least every 2 hours",
+    "Use pillows to hold the tilt"
+   ]
+  },
+  {
+   "qtype": "Teaching",
+   "topic": "Eye",
+   "question": "A client has a corneal abrasion from wearing contact lenses. Which instruction is correct?",
+   "options": [
+    "Rub the eye to clear grit",
+    "Wear the lenses overnight",
+    "No contacts until it heals",
+    "Use old eye drops from home"
+   ],
+   "answer": "C",
+   "answer_label": "No contacts until healed",
+   "bullets": [
+    "Contacts raise infection risk",
+    "Use prescribed antibiotic drops",
+    "Avoid rubbing the eye",
+    "Report worse pain or vision loss"
+   ]
+  },
+  {
+   "qtype": "Signs + Treatment",
+   "topic": "Infection",
+   "question": "A child was scratched by a kitten. A week later, a lymph node near the scratch is swollen and tender. What is most likely?",
+   "options": [
+    "Rabies",
+    "Cat scratch disease",
+    "Lyme disease",
+    "Tetanus"
+   ],
+   "answer": "B",
+   "answer_label": "Cat scratch disease",
+   "bullets": [
+    "Caused by Bartonella bacteria",
+    "Bump at scratch, then swollen node",
+    "Often gets better on its own",
+    "Wash scratches with soap and water"
+   ]
+  },
+  {
+   "qtype": "ECG Changes",
+   "topic": "Electrolytes",
+   "question": "A client's total calcium is 7.2 mg/dL. Which ECG change should the nurse expect?",
+   "options": [
+    "Prolonged QT interval",
+    "Peaked T waves",
+    "Shortened QT interval",
+    "Prominent U waves"
+   ],
+   "answer": "A",
+   "answer_label": "Prolonged QT",
+   "bullets": [
+    "Low calcium lengthens the QT",
+    "High calcium shortens the QT",
+    "Peaked T waves fit high potassium",
+    "Normal calcium: 8.5 to 10.5 mg/dL"
+   ]
+  },
+  {
+   "qtype": "Priority",
+   "topic": "Newborn",
+   "question": "The nurse uses a bulb syringe to clear a newborn's airway. Which area should be suctioned first?",
+   "options": [
+    "The nose",
+    "Both nostrils at once",
+    "Deep in the back of the throat",
+    "The mouth"
+   ],
+   "answer": "D",
+   "answer_label": "Mouth before nose",
+   "bullets": [
+    "Suction the mouth first, then nose",
+    "Nose suction can trigger a gasp",
+    "A gasp can pull mucus into lungs",
+    "Squeeze the bulb before inserting"
+   ]
+  },
+  {
+   "qtype": "Pharmacology",
+   "topic": "Pharmacology",
+   "question": "A client taking warfarin wants to start high-dose fish oil capsules. What should the nurse say?",
+   "options": [
+    "Take them at the same time",
+    "Fish oil will lower the INR",
+    "Ask the provider first, bleeding risk rises",
+    "Supplements never interact with warfarin"
+   ],
+   "answer": "C",
+   "answer_label": "Bleeding risk",
+   "bullets": [
+    "Fish oil can thin the blood",
+    "It can add to warfarin's effect",
+    "INR may need closer checks",
+    "Report bruising or bleeding gums"
+   ]
+  },
+  {
+   "qtype": "Teaching",
+   "topic": "Infection",
+   "question": "A client with a common cold asks for an antibiotic. What should the nurse explain?",
+   "options": [
+    "Antibiotics shorten a cold by days",
+    "A leftover antibiotic is fine to use",
+    "Any antibiotic will help this cold",
+    "Antibiotics don't work on viruses"
+   ],
+   "answer": "D",
+   "answer_label": "Colds are viral",
+   "bullets": [
+    "Colds are caused by viruses",
+    "Antibiotics treat bacteria only",
+    "Overuse breeds resistant bacteria",
+    "Rest, fluids and symptom care help"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "Safety",
+   "question": "Parents of a 3-year-old live in a second-floor apartment. Which action best prevents falls from windows?",
+   "options": [
+    "Rely on window screens",
+    "Install window guards or stops",
+    "Open windows only at night",
+    "Put a bed under the window"
+   ],
+   "answer": "B",
+   "answer_label": "Window guards",
+   "bullets": [
+    "Screens keep bugs out, not kids",
+    "Stops keep openings under 4 inches",
+    "Move furniture away from windows",
+    "Supervise kids near windows"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "Safety",
+   "question": "Why does the nurse scan the client's wristband and the medication barcode before giving a drug?",
+   "options": [
+    "To confirm the right client and drug",
+    "To bill the insurance company",
+    "To replace the need to assess",
+    "To track the nurse's break times"
+   ],
+   "answer": "A",
+   "answer_label": "Right client, right drug",
+   "bullets": [
+    "Barcode scanning cuts med errors",
+    "Still use 2 client identifiers",
+    "Does not replace nurse judgment",
+    "Fix scan errors, never bypass"
+   ]
+  },
+  {
+   "qtype": "Pharmacology",
+   "topic": "Eye",
+   "question": "The nurse will give an eye drop and an eye ointment to the same eye. Which action is correct?",
+   "options": [
+    "Ointment first, then the drop",
+    "Mix them together in the eye",
+    "Drop first, wait, then ointment",
+    "Skip the drop if ointment is given"
+   ],
+   "answer": "C",
+   "answer_label": "Drop first, then ointment",
+   "bullets": [
+    "Ointment blocks drops from absorbing",
+    "Wait about 5 minutes between them",
+    "Put ointment inside the lower lid",
+    "Don't touch the tip to the eye"
+   ]
+  },
+  {
+   "qtype": "Teaching",
+   "topic": "Pharmacology",
+   "question": "A client asks how to get rid of leftover pain pills at home. Which option is best?",
+   "options": [
+    "Give them to a friend in pain",
+    "Keep them just in case",
+    "Throw loose pills in the trash",
+    "Use a drug take-back program"
+   ],
+   "answer": "D",
+   "answer_label": "Drug take-back program",
+   "bullets": [
+    "Take-back sites are the safest choice",
+    "Many pharmacies have drop boxes",
+    "Never share prescription drugs",
+    "If none, follow FDA disposal steps"
+   ]
+  }
+ ]
+}
