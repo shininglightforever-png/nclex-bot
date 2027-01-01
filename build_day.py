@@ -7,8 +7,8 @@ Writes queue/<date>/ with images, videos and plan.json,
 and bumps state/counter.json so numbering keeps going.
 """
 import json, os, sys, shutil
-from reel3 import render_reel
-from photo_card import photo_card
+from concurrent.futures import ProcessPoolExecutor
+from glow_render import render_reel, photo_card, theme_for  # LifeOS glow style (old Pillow style: reel3.py / photo_card.py)
 from kit import write_kit
 from cta import bio_lines
 
@@ -30,12 +30,15 @@ def main(src, date, folder=None):
     made = [{"num": start + i, "q": q} for i, q in enumerate(qs)]
     nxt = start + len(qs)
     items = []
+    # keep the full question data with the day so it can be re-rendered later
+    json.dump(data, open(f"{out}/questions.json", "w"), indent=1)
+    jobs = []
     # Ryan's original format: 3 questions per 66 second reel
     for i in range(0, len(made) - 2, 3):
         group = made[i:i + 3]
         rid = f"{group[0]['num']:04d}-{group[-1]['num']:04d}"
         v = f"{out}/{rid}_reel.mp4"
-        render_reel([g["q"] for g in group], v)
+        jobs.append(([g["q"] for g in group], v, theme_for(group[0]["num"])))
         hook = group[0]["q"].get("caption", "3 NCLEX questions. How many can you get?")
         cap = (f"{hook}\n\n🧠 3 NCLEX questions. Answer before the timer runs out!"
                f"\n\n👇 How many did you get? Comment below"
@@ -49,6 +52,9 @@ def main(src, date, folder=None):
             "caption": cap,
             "platforms": ["ig_reel", "fb_reel"],  # add "tiktok_inbox" once TikTok is linked
         })
+    # each reel gets its own LifeOS theme; render 4 at a time
+    with ProcessPoolExecutor(4) as ex:
+        list(ex.map(render_reel, *zip(*jobs)))
     # photo kit for the personal Facebook profile (posted by hand)
     photos = []
     pc_path = "state/photo_counter.json"
@@ -56,7 +62,7 @@ def main(src, date, folder=None):
     os.makedirs(f"{out}/photos", exist_ok=True)
     for i, q in enumerate(data.get("photo_questions", [])):
         img = f"{out}/photos/{pnum:04d}.png"
-        photo_card(q, pnum).save(img)
+        photo_card(q, pnum, img, theme_for(pnum))
         photos.append({"num": pnum, "image": img, "topic": q.get("topic", ""),
                        "time": PHOTO_TIMES[i % len(PHOTO_TIMES)],
                        "question": q["question"],
