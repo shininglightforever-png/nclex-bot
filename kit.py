@@ -1,5 +1,13 @@
 """Builds index.html: a phone page with each day's profile photos and captions."""
-import glob, html, json
+import glob, hashlib, html, json, os
+
+
+def v(path):
+    """Add a content tag to a file link so phones reload a file after it's re-rendered."""
+    try:
+        return f"{path}?v={hashlib.sha1(open(path, 'rb').read()).hexdigest()[:8]}"
+    except OSError:
+        return path
 from cta import profile_lines, link_comment, to_bio_version
 
 DAYS_SHOWN = 3  # newest days shown open; older days go in a collapsed archive
@@ -33,7 +41,7 @@ def write_kit(path="index.html"):
         day["reels"] += [it for it in d.get("items", []) if it.get("video") and not it.get("skip")]
     allp = sorted((ph for d in days.values() for ph in d["photos"]), key=lambda ph: ph["num"])
     upnext_data = json.dumps({str(ph["num"]): {
-        "img": ph["image"], "topic": ph["topic"],
+        "img": v(ph["image"]), "topic": ph["topic"],
         "cap": fb_photo_caption(ph["caption"], ph["topic"]),
         "tt": fb_photo_caption(ph["caption"], ph["topic"], "@ryan__glass")} for ph in allp}).replace("</", "<\\/")
     blocks, archive = [], []
@@ -50,9 +58,9 @@ def write_kit(path="index.html"):
                 out.append(f'''
 <article class="post">
   <div class="meta"><span class="num">#{it["id"]}</span><span>post around {it["time"][11:16]}</span></div>
-  <video src="{it["video"]}" controls playsinline preload="{preload}"></video>
+  <video src="{v(it["video"])}" controls playsinline preload="{preload}"></video>
   <div class="row">
-    <button class="btn ghost" onclick="saveMedia(this,'{it["video"]}')">Save to Photos</button>
+    <button class="btn ghost" onclick="saveMedia(this,'{v(it["video"])}')">Save to Photos</button>
     <button class="btn" onclick="copyCap(this)">Copy caption</button>
   </div>
   <details><summary>Show caption</summary><pre>{cap}</pre></details>
@@ -67,9 +75,9 @@ def write_kit(path="index.html"):
                 out.append(f'''
 <article class="post">
   <div class="meta"><span class="num">#{ph["num"]}</span><span>{html.escape(ph["topic"])} · post around {ph["time"]}</span></div>
-  <img src="{ph["image"]}" alt="NCLEX question {ph["num"]}" loading="lazy">
+  <img src="{v(ph["image"])}" alt="NCLEX question {ph["num"]}" loading="lazy">
   <div class="row">
-    <button class="btn ghost" onclick="saveMedia(this,'{ph["image"]}')">Save to Photos</button>
+    <button class="btn ghost" onclick="saveMedia(this,'{v(ph["image"])}')">Save to Photos</button>
     <button class="btn" onclick="copyCap(this)">Copy caption</button>
   </div>
   <div class="row">
@@ -147,7 +155,7 @@ function jump(){{const v=prompt("Start at photo #",getPos(cur));if(v&&!isNaN(+v)
 document.addEventListener("DOMContentLoaded",render);
 async function saveMedia(b,url){{const old=b.textContent;b.textContent='Loading…';
 try{{const r=await fetch(url);const blob=await r.blob();
-const name=url.split('/').pop();const file=new File([blob],name,{{type:blob.type||(name.endsWith('.mp4')?'video/mp4':'image/png')}});
+const name=url.split('?')[0].split('/').pop();const file=new File([blob],name,{{type:blob.type||(name.endsWith('.mp4')?'video/mp4':'image/png')}});
 if(navigator.canShare&&navigator.canShare({{files:[file]}})){{await navigator.share({{files:[file]}})}}
 else{{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click()}}}}
 catch(e){{}} b.textContent=old}}
