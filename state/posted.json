@@ -99,6 +99,11 @@
       "key": "1864-1866:fb_reel",
       "at": "2026-12-27T08:18:00.596578-05:00",
       "error": "FB reel upload: {\"debug_info\":{\"retriable\":false,\"type\":\"FileUrlProcessingError\",\"message\":\"Unable to fetch media from URL, got status code: 503 Service Unavailable\"}}"
+    },
+    {
+      "key": "2062-2064:ig2_reel",
+      "at": "2027-01-02T08:58:07.555752-05:00",
+      "error": "17841400291579810/media_publish: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_title\":\"Cannot Publish\",\"fbtrace_id\":\"AHei0UTDTH_7T2yicqTALiS\"}}"
     }
   ],
   "0154:ig_carousel": {
