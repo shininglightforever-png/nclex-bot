@@ -27,7 +27,7 @@ void main(){
  float near=distance(q,h);light+=glow*exp(-near*4.2)*pull*.95;
  light=1.-exp(-light*1.45);
  float grain=fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453);
- gl_FragColor=vec4(light+(grain-.5)*.016,1.);
+ gl_FragColor=vec4(light+(grain-.5)*0.0,1.);
 }`;
 const build=(type,code)=>{const s=gl.createShader(type);gl.shaderSource(s,code);gl.compileShader(s);return s};
 const program=gl.createProgram();gl.attachShader(program,build(gl.VERTEX_SHADER,vertex));gl.attachShader(program,build(gl.FRAGMENT_SHADER,fragment));gl.linkProgram(program);gl.useProgram(program);
@@ -41,7 +41,7 @@ window.BEAMS={
   frame(t,hand,pull,taps){
     gl.uniform2f(at.size,canvas.width,canvas.height);gl.uniform2f(at.hand,hand[0],hand[1]);gl.uniform1f(at.time,t+20);gl.uniform1f(at.pull,pull);
     const tp=[0,1,2].flatMap(i=>taps[i]?taps[i]:[0,0,-1]);gl.uniform3fv(at.taps,new Float32Array(tp));gl.drawArrays(gl.TRIANGLES,0,3);
-    return canvas.toDataURL('image/jpeg',0.92);
+    return canvas.toDataURL('image/png');
   }
 };
 })();

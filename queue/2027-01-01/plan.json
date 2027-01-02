@@ -99,7 +99,8 @@
    "platforms": [
     "ig_reel",
     "fb_reel"
-   ]
+   ],
+   "skip": true
   },
   {
    "id": "2050-2052",

@@ -120,7 +120,9 @@ def _screen(B, variants, theme):
     fg = _img(pg.screenshot(omit_background=True), H)
     bctx, bpg, _ = B.page(variants[0], theme, H, css_w, fit)
     bpg.add_script_tag(path=str(HERE / "beams_ctl.js"))
-    bpg.evaluate(f"BEAMS.size({round(r[2] * 1.5)},{round(r[3] * 1.5)})")
+    # beams drawn at the exact video pixel size of the box (no upscaling)
+    sc = W / (round(css_w / SAFE_SCALE) if SAFE else css_w)
+    bpg.evaluate(f"BEAMS.size({round(r[2] * sc)},{round(r[3] * sc)})")
     s = W / (round(css_w / SAFE_SCALE) if SAFE else css_w)  # page pixels -> video pixels
     box = [round(v * s) for v in r[:4]]
     # smooth (anti-aliased) rounded edge: draw 4x big, shrink, soften slightly
@@ -172,7 +174,7 @@ def render_reel(questions, out_mp4, theme="aurora", browser=None):
     total = len(questions) * (Q_SECS + A_SECS + R_SECS) + END_SECS
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-f", "lavfi", "-t", str(total), "-i", "anullsrc=r=44100:cl=stereo",
-                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-shortest", "-movflags", "+faststart", out_mp4], stdin=subprocess.PIPE)
     t = 0.0
     for variants, secs, reveal in _screens(questions):
@@ -182,7 +184,7 @@ def render_reel(questions, out_mp4, theme="aurora", browser=None):
                 hand, pull, taps = _motion(t, start if reveal else None)
                 url = S["bpg"].evaluate(f"BEAMS.frame({t},{json.dumps(hand)},{pull},{json.dumps(taps)})")
                 beams = Image.open(io.BytesIO(base64.b64decode(url.split(",")[1]))).convert("RGBA").resize(
-                    (S["box"][2], S["box"][3]), Image.BILINEAR)
+                    (S["box"][2], S["box"][3]), Image.LANCZOS)
                 beams.alpha_composite(S["fg"])
                 frame = base.copy(); frame.paste(beams, tuple(S["box"][:2]), S["mask"])
                 ff.stdin.write(frame.convert("RGB").tobytes())
