@@ -1,0 +1,683 @@
+{
+ "questions": [
+  {
+   "qtype": "Signs",
+   "topic": "Electrolytes",
+   "question": "A client's serum magnesium is 1.1 mg/dL. Which finding should the nurse expect?",
+   "options": [
+    "Absent deep tendon reflexes",
+    "Slow, shallow breathing",
+    "Warm, flushed skin",
+    "Tremors and brisk reflexes"
+   ],
+   "answer": "D",
+   "answer_label": "Tremors, brisk reflexes",
+   "bullets": [
+    "Low magnesium excites nerves and muscles",
+    "Check Chvostek and Trousseau signs",
+    "Risk of torsades de pointes",
+    "High magnesium does the opposite"
+   ],
+   "caption": "A low lab that makes muscles jumpy, a house full of saved stuff and a CPR pace check. 3 for 3?"
+  },
+  {
+   "qtype": "Signs",
+   "topic": "Mental Health",
+   "question": "A client keeps piles of old newspapers and boxes that block the halls at home. He is very upset when anyone tries to throw them away. What is most likely?",
+   "options": [
+    "Hoarding disorder",
+    "Bipolar mania",
+    "Schizophrenia",
+    "Panic disorder"
+   ],
+   "answer": "A",
+   "answer_label": "Hoarding disorder",
+   "bullets": [
+    "Strong distress when items are discarded",
+    "Clutter blocks normal use of rooms",
+    "Raises fall and fire risk",
+    "Treated with therapy, not forced cleanouts"
+   ]
+  },
+  {
+   "qtype": "Emergency",
+   "topic": "Emergency",
+   "question": "During adult CPR, how fast should the nurse give chest compressions?",
+   "options": [
+    "60 to 80 per minute",
+    "80 to 100 per minute",
+    "100 to 120 per minute",
+    "130 to 150 per minute"
+   ],
+   "answer": "C",
+   "answer_label": "100 to 120 per minute",
+   "bullets": [
+    "Push hard and fast",
+    "At least 2 inches deep",
+    "Let the chest fully recoil",
+    "Keep pauses under 10 seconds"
+   ]
+  },
+  {
+   "qtype": "Assessment",
+   "topic": "Cardiac",
+   "question": "The nurse hears a mid-systolic click over the mitral area in a young adult. Which condition does this suggest?",
+   "options": [
+    "Aortic stenosis",
+    "Mitral valve prolapse",
+    "Pericarditis",
+    "Heart failure"
+   ],
+   "answer": "B",
+   "answer_label": "Mitral valve prolapse",
+   "bullets": [
+    "A mitral leaflet bulges back in systole",
+    "Classic sound: mid-systolic click",
+    "A late murmur may follow",
+    "Often harmless, report palpitations"
+   ],
+   "caption": "A heart valve that clicks, a growing belly and a medicine spoon. 3 for 3?"
+  },
+  {
+   "qtype": "Assessment",
+   "topic": "Maternity",
+   "question": "A healthy client is 28 weeks pregnant. About what fundal height should the nurse expect?",
+   "options": [
+    "20 cm",
+    "24 cm",
+    "28 cm",
+    "34 cm"
+   ],
+   "answer": "C",
+   "answer_label": "About 28 cm",
+   "bullets": [
+    "After 20 weeks, cm about equals weeks",
+    "Measure pubic bone to top of uterus",
+    "Off by more than 2 cm needs follow-up",
+    "Have her empty her bladder first"
+   ]
+  },
+  {
+   "qtype": "Calculation",
+   "topic": "Dosage Calc",
+   "question": "A child's liquid medicine dose is 7.5 mL. The parent asks how many teaspoons this is. What should the nurse say?",
+   "options": [
+    "1.5 teaspoons",
+    "1 teaspoon",
+    "2 teaspoons",
+    "2.5 teaspoons"
+   ],
+   "answer": "A",
+   "answer_label": "1.5 teaspoons",
+   "bullets": [
+    "1 teaspoon equals 5 mL",
+    "7.5 divided by 5 is 1.5",
+    "Use an oral syringe, not a kitchen spoon",
+    "Dosing in mL prevents mix-ups"
+   ]
+  },
+  {
+   "qtype": "Signs + Treatment",
+   "topic": "Infection",
+   "question": "A week after a tick bite, a client has fever, headache and a spotted rash that started on the wrists and ankles. Which drug should the nurse expect?",
+   "options": [
+    "Acyclovir",
+    "Doxycycline",
+    "Fluconazole",
+    "Oseltamivir"
+   ],
+   "answer": "B",
+   "answer_label": "Doxycycline",
+   "bullets": [
+    "Points to Rocky Mountain spotted fever",
+    "Rash starts on wrists and ankles",
+    "Start doxycycline right away",
+    "Used even in young children"
+   ],
+   "caption": "A tick rash that starts at the wrists, a pill that hates food and a scar that keeps growing. 3 for 3?"
+  },
+  {
+   "qtype": "Pharmacology",
+   "topic": "Pharmacology",
+   "question": "A client is starting captopril for high blood pressure. When should the client take it?",
+   "options": [
+    "With a high-fat meal",
+    "Right after meals",
+    "Only at bedtime with milk",
+    "1 hour before meals"
+   ],
+   "answer": "D",
+   "answer_label": "1 hour before meals",
+   "bullets": [
+    "Food lowers captopril absorption",
+    "Take on an empty stomach",
+    "Rise slowly, BP may drop",
+    "Report swelling of lips or tongue"
+   ]
+  },
+  {
+   "qtype": "Signs",
+   "topic": "Skin",
+   "question": "A client has a raised, shiny scar on the earlobe that has grown past the edges of an old piercing. What is this?",
+   "options": [
+    "Keloid",
+    "Hypertrophic scar",
+    "Cellulitis",
+    "Lipoma"
+   ],
+   "answer": "A",
+   "answer_label": "Keloid",
+   "bullets": [
+    "Extra collagen builds up after healing",
+    "Grows past the wound edges",
+    "Hypertrophic scars stay inside them",
+    "More common in darker skin"
+   ]
+  },
+  {
+   "qtype": "Evaluation",
+   "topic": "Cardiac",
+   "question": "A client arrives 30 minutes after chest pain began. The first troponin level is normal. What should the nurse expect next?",
+   "options": [
+    "Heart attack is ruled out",
+    "Stop cardiac monitoring",
+    "Repeat troponin in a few hours",
+    "Discharge home now"
+   ],
+   "answer": "C",
+   "answer_label": "Repeat troponin",
+   "bullets": [
+    "Troponin can take hours to rise",
+    "One normal level does not rule out MI",
+    "Serial levels are drawn",
+    "Keep on the monitor, repeat ECGs"
+   ],
+   "caption": "A chest pain lab that needs a second look, a gentle diet and a tornado warning. 3 for 3?"
+  },
+  {
+   "qtype": "Teaching",
+   "topic": "GI",
+   "question": "A client with a Crohn disease flare is placed on a low-residue diet. Which food fits this diet?",
+   "options": [
+    "Raw broccoli",
+    "White rice",
+    "Popcorn",
+    "Brown rice"
+   ],
+   "answer": "B",
+   "answer_label": "White rice",
+   "bullets": [
+    "Low residue means less fiber and bulk",
+    "Choose refined grains",
+    "Avoid raw veggies, seeds and nuts",
+    "Used for flares or before some tests"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "Safety",
+   "question": "A tornado warning is issued for the hospital area. What should the nurse do for clients?",
+   "options": [
+    "Open the blinds to watch",
+    "Take them to the parking lot",
+    "Use elevators to reach the roof",
+    "Move them to halls, away from windows"
+   ],
+   "answer": "D",
+   "answer_label": "Halls, away from windows",
+   "bullets": [
+    "Flying glass is a major danger",
+    "Close blinds and curtains",
+    "Move beds away from windows",
+    "Use interior halls, not elevators"
+   ]
+  },
+  {
+   "qtype": "Signs",
+   "topic": "Peds",
+   "question": "A child had bloody diarrhea after eating an undercooked hamburger. Now the child is pale, bruised and makes very little urine. What should the nurse suspect?",
+   "options": [
+    "Hemolytic uremic syndrome",
+    "Intussusception",
+    "Appendicitis",
+    "Nephrotic syndrome"
+   ],
+   "answer": "A",
+   "answer_label": "Hemolytic uremic syndrome",
+   "bullets": [
+    "Often follows E. coli O157:H7",
+    "Anemia, low platelets, kidney injury",
+    "Track urine output closely",
+    "Avoid antidiarrheal drugs"
+   ],
+   "caption": "Bloody diarrhea then no urine, a drug that freezes every muscle and a worn-out caregiver. 3 for 3?"
+  },
+  {
+   "qtype": "Pharmacology",
+   "topic": "Pharmacology",
+   "question": "A ventilated client is on a vecuronium infusion. Why must sedation also be given?",
+   "options": [
+    "It prevents seizures",
+    "It raises blood pressure",
+    "It paralyzes but does not sedate",
+    "It treats infection"
+   ],
+   "answer": "C",
+   "answer_label": "Paralyzes, no sedation",
+   "bullets": [
+    "Blocks all muscle movement",
+    "Client can still hear and feel pain",
+    "Always give sedation and pain control",
+    "Monitor with train-of-four"
+   ]
+  },
+  {
+   "qtype": "Priority",
+   "topic": "Mental Health",
+   "question": "A woman caring for her husband with Alzheimer disease says she is exhausted and has not slept well in weeks. What should the nurse suggest?",
+   "options": [
+    "Caring for him alone to keep routine",
+    "Respite care for planned breaks",
+    "Cutting back her own checkups",
+    "Keeping him awake all day"
+   ],
+   "answer": "B",
+   "answer_label": "Respite care",
+   "bullets": [
+    "Caregiver strain is common",
+    "Respite gives short, planned breaks",
+    "Adult day programs can help",
+    "Her health affects his care"
+   ]
+  },
+  {
+   "qtype": "Risk Factors",
+   "topic": "Oncology",
+   "question": "A retired shipyard worker has a tumor of the pleura. Which past exposure is most linked to mesothelioma?",
+   "options": [
+    "Silica dust",
+    "Coal dust",
+    "Cotton dust",
+    "Asbestos"
+   ],
+   "answer": "D",
+   "answer_label": "Asbestos",
+   "bullets": [
+    "Asbestos fibers scar the pleura",
+    "Cancer can appear decades later",
+    "Shipyards and old insulation are sources",
+    "Smoking adds to lung cancer risk"
+   ],
+   "caption": "A shipyard lung cancer, a kidney fluid limit and signs that the end is near. 3 for 3?"
+  },
+  {
+   "qtype": "Calculation",
+   "topic": "Renal",
+   "question": "A client with acute kidney injury voided 400 mL in the past 24 hours. About how much fluid should be allowed today?",
+   "options": [
+    "400 mL",
+    "900 mL",
+    "1,500 mL",
+    "2,000 mL"
+   ],
+   "answer": "B",
+   "answer_label": "About 900 mL",
+   "bullets": [
+    "Allowance: output plus about 500 mL",
+    "The 500 mL covers insensible loss",
+    "Daily weights guide changes",
+    "Too much fluid risks overload"
+   ]
+  },
+  {
+   "qtype": "End of Life",
+   "topic": "End of Life",
+   "question": "The family of a dying client asks which signs mean death may be near. Which finding should the nurse describe?",
+   "options": [
+    "Mottled, cool skin on knees and feet",
+    "Warm, pink hands",
+    "More urine output",
+    "A bigger appetite"
+   ],
+   "answer": "A",
+   "answer_label": "Mottled, cool skin",
+   "bullets": [
+    "Circulation slows near death",
+    "Mottling often starts on the legs",
+    "Urine output drops",
+    "Focus on comfort and family"
+   ]
+  },
+  {
+   "qtype": "Priority",
+   "topic": "Priority",
+   "question": "After report, which client should the nurse see first?",
+   "options": [
+    "COPD client with SpO2 of 90%",
+    "Post-op client with pain of 5/10",
+    "DVT client who is suddenly short of breath",
+    "Diabetic client due for insulin in 30 min"
+   ],
+   "answer": "C",
+   "answer_label": "DVT, new dyspnea",
+   "bullets": [
+    "Sudden dyspnea with DVT suggests PE",
+    "PE can be life-threatening",
+    "90% is often baseline in COPD",
+    "Pain and insulin can wait briefly"
+   ],
+   "caption": "A sudden breathless client, a voice change after neck surgery and a plant protein. 3 for 3?"
+  },
+  {
+   "qtype": "Evaluation",
+   "topic": "Endocrine",
+   "question": "After a thyroidectomy, which finding suggests injury to the laryngeal nerve?",
+   "options": [
+    "Mild sore throat when swallowing",
+    "Tingling around the mouth",
+    "Low urine output",
+    "Hoarse, weak voice that does not improve"
+   ],
+   "answer": "D",
+   "answer_label": "Lasting hoarse voice",
+   "bullets": [
+    "The nerve runs close to the thyroid",
+    "Mild hoarseness at first is common",
+    "Lasting or worse hoarseness: report it",
+    "Watch for stridor and airway trouble"
+   ]
+  },
+  {
+   "qtype": "Teaching",
+   "topic": "Nutrition",
+   "question": "A vegetarian client wants a single plant food that is a complete protein. Which should the nurse suggest?",
+   "options": [
+    "Quinoa",
+    "Corn",
+    "Carrots",
+    "White rice"
+   ],
+   "answer": "A",
+   "answer_label": "Quinoa",
+   "bullets": [
+    "Complete: all 9 essential amino acids",
+    "Quinoa and soy are complete",
+    "Pair beans with grains for others",
+    "Variety through the day works too"
+   ]
+  },
+  {
+   "qtype": "Assessment",
+   "topic": "Cardiac",
+   "question": "Where should the nurse place the stethoscope to best hear the aortic valve?",
+   "options": [
+    "4th space, left sternal border",
+    "2nd space, right sternal border",
+    "2nd space, left sternal border",
+    "5th space, midclavicular line"
+   ],
+   "answer": "B",
+   "answer_label": "2nd ICS, right sternal border",
+   "bullets": [
+    "Aortic: 2nd ICS, right of sternum",
+    "Pulmonic: 2nd ICS, left of sternum",
+    "Tricuspid: 4th ICS, left border",
+    "Mitral: 5th ICS, midclavicular"
+   ],
+   "caption": "A stethoscope spot, a salty habit and a fever after a tropical trip. 3 for 3?"
+  },
+  {
+   "qtype": "Teaching",
+   "topic": "Older Adult",
+   "question": "An older adult with high blood pressure says food tastes bland and keeps adding salt. Which suggestion is best?",
+   "options": [
+    "Switch to sea salt",
+    "Add extra sugar",
+    "Eat more canned soup",
+    "Use herbs, lemon and spices"
+   ],
+   "answer": "D",
+   "answer_label": "Herbs, lemon, spices",
+   "bullets": [
+    "Taste buds decline with age",
+    "Salt raises blood pressure",
+    "Sea salt is still sodium",
+    "Herbs add flavor without sodium"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "Infection",
+   "question": "After a tropical trip, a client has high fever, severe body aches and pain behind the eyes. Dengue is suspected. Which pain reliever is safest?",
+   "options": [
+    "Ibuprofen",
+    "Aspirin",
+    "Acetaminophen",
+    "Naproxen"
+   ],
+   "answer": "C",
+   "answer_label": "Acetaminophen",
+   "bullets": [
+    "Dengue spreads by mosquito bites",
+    "It can lower platelets and cause bleeding",
+    "Avoid aspirin and NSAIDs",
+    "Push fluids, watch for warning signs"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "Infection Control",
+   "question": "Before giving an IV drug through a central line, what should the nurse do with the needleless connector?",
+   "options": [
+    "Scrub the hub and let it dry",
+    "Blow on it to dry it",
+    "Wipe it with dry gauze",
+    "Tap it to clear air"
+   ],
+   "answer": "A",
+   "answer_label": "Scrub the hub",
+   "bullets": [
+    "Hubs can carry bacteria into the blood",
+    "Scrub with alcohol or chlorhexidine",
+    "Let it dry fully before use",
+    "Prevents line bloodstream infections"
+   ],
+   "caption": "A line hub scrub, an A1C in the gray zone and a count that doesn't match. 3 for 3?"
+  },
+  {
+   "qtype": "Labs",
+   "topic": "Endocrine",
+   "question": "A client's hemoglobin A1C is 6.0%. How should the nurse interpret this?",
+   "options": [
+    "Normal",
+    "Prediabetes",
+    "Diabetes",
+    "Hypoglycemia"
+   ],
+   "answer": "B",
+   "answer_label": "Prediabetes",
+   "bullets": [
+    "Normal is below 5.7%",
+    "5.7% to 6.4% is prediabetes",
+    "6.5% or higher is diabetes",
+    "Diet and activity can slow progression"
+   ]
+  },
+  {
+   "qtype": "Legal",
+   "topic": "Legal",
+   "question": "At shift change, the opioid count does not match the record. What should the nurse do?",
+   "options": [
+    "Sign now and fix it later",
+    "Ignore a small difference",
+    "Let the next shift recount",
+    "Report it before either nurse leaves"
+   ],
+   "answer": "D",
+   "answer_label": "Report before leaving",
+   "bullets": [
+    "Both nurses stay until it is resolved",
+    "Follow policy and notify the charge nurse",
+    "Never sign a count that is off",
+    "Protects clients and the nurse"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "Neuro",
+   "question": "A client with Lewy body dementia has vivid visual hallucinations and stiff, slow movement. Which drug order should the nurse question?",
+   "options": [
+    "Donepezil",
+    "Acetaminophen",
+    "Haloperidol",
+    "Docusate"
+   ],
+   "answer": "C",
+   "answer_label": "Haloperidol",
+   "bullets": [
+    "Severe sensitivity to antipsychotics",
+    "Can cause rigidity and sudden decline",
+    "Cholinesterase inhibitors often help",
+    "Report new or worse stiffness"
+   ],
+   "caption": "Hallucinations plus stiffness, white bumps in a baby's mouth and a growth chart number. 3 for 3?"
+  },
+  {
+   "qtype": "Signs",
+   "topic": "Newborn",
+   "question": "The nurse sees tiny, firm white bumps on the roof of a newborn's mouth. What should the nurse tell the parents?",
+   "options": [
+    "They are normal and go away",
+    "They are early teeth",
+    "They are thrush and need medicine",
+    "They mean a serious infection"
+   ],
+   "answer": "A",
+   "answer_label": "Epstein pearls, normal",
+   "bullets": [
+    "Called Epstein pearls",
+    "Small cysts seen in many newborns",
+    "Go away in a few weeks",
+    "Thrush: patches that won't wipe off"
+   ]
+  },
+  {
+   "qtype": "Growth + Development",
+   "topic": "Peds",
+   "question": "A child's weight is at the 90th percentile for age. What does this mean?",
+   "options": [
+    "Is at 90% of ideal weight",
+    "Is definitely obese",
+    "Needs a diet right away",
+    "Weighs more than 90% of peers"
+   ],
+   "answer": "D",
+   "answer_label": "Heavier than 90% of peers",
+   "bullets": [
+    "Compares kids of same age and sex",
+    "90th: heavier than 90 of 100 kids",
+    "The trend matters more than one point",
+    "Compare weight with height too"
+   ]
+  },
+  {
+   "qtype": "Assessment",
+   "topic": "Neuro",
+   "question": "The nurse grades a client's biceps reflex as 2+. What does this mean?",
+   "options": [
+    "No response",
+    "Less than normal",
+    "Normal",
+    "Very brisk with clonus"
+   ],
+   "answer": "C",
+   "answer_label": "Normal reflex",
+   "bullets": [
+    "Scale runs from 0 to 4+",
+    "2+ is normal",
+    "1+ is diminished",
+    "4+ is hyperactive with clonus"
+   ],
+   "caption": "A reflex score, a cream that should go on thin and the safe water for a neti pot. 3 for 3?"
+  },
+  {
+   "qtype": "Teaching",
+   "topic": "Pharmacology",
+   "question": "A client is prescribed hydrocortisone cream for eczema. Which instruction is correct?",
+   "options": [
+    "Apply a thick layer",
+    "Apply a thin layer as directed",
+    "Use it on the face for months",
+    "Cover it with plastic wrap nightly"
+   ],
+   "answer": "B",
+   "answer_label": "Thin layer",
+   "bullets": [
+    "A thin layer limits absorption",
+    "Long use can thin the skin",
+    "Do not cover unless told to",
+    "Wash hands after applying"
+   ]
+  },
+  {
+   "qtype": "Safety",
+   "topic": "Respiratory",
+   "question": "A client with sinus congestion wants to use a neti pot. Which water is safe to use?",
+   "options": [
+    "Tap water straight from the sink",
+    "Warm tap water with salt",
+    "Sparkling bottled water",
+    "Distilled or boiled, cooled water"
+   ],
+   "answer": "D",
+   "answer_label": "Distilled or boiled water",
+   "bullets": [
+    "Tap water can carry a rare, deadly amoeba",
+    "Use distilled, sterile or boiled water",
+    "Let boiled water cool first",
+    "Rinse and dry the device after use"
+   ]
+  }
+ ],
+ "photo_questions": [
+  {
+   "topic": "Vitamin D",
+   "question": "During the short, dark days of winter, a client asks which food is a good source of vitamin D. Which food should the nurse suggest?",
+   "options": [
+    "White rice",
+    "Salmon",
+    "Apples",
+    "Lettuce"
+   ],
+   "answer": "B",
+   "rationale": "Fatty fish like salmon is one of the few foods naturally rich in vitamin D. Winter sun gives the skin less chance to make it.",
+   "fb_caption": "\ud83d\udc8a NCLEX PRACTICE QUESTION #{NUM}!\n\n\u2600\ufe0f Less sunlight in winter means less vitamin D. Which food helps fill the gap?\n\nThis is a HIGH-YIELD nutrition question every nursing student should know! \ud83e\ude7a\n\n\ud83d\udc47 Comment your answer before checking!\n\n.\n.\n.\n.\n.\n.\n.\n.\n\n\u2705 Correct Answer: B. Salmon\n\n\ud83e\udde0 Rationale: Fatty fish like salmon is one of the few foods that is naturally rich in vitamin D.\n\nThe skin makes vitamin D from sunlight, and winter days give much less of it.\n\nWhite rice, apples and lettuce have little or no vitamin D.\n\n\ud83d\udcda NCLEX Must-Know: Vitamin D\n\n\ud83e\uddb4 What It Does\n\ud83d\udd39 Helps the body absorb calcium\n\ud83d\udd39 Keeps bones and teeth strong\n\ud83d\udd39 Supports muscle and immune function\n\n\ud83d\udc1f Good Sources\n\ud83d\udd39 Salmon, trout, sardines and tuna\n\ud83d\udd39 Egg yolks\n\ud83d\udd39 Fortified milk, cereal and orange juice\n\n\u26a0\ufe0f Who Is at Risk for Low Levels\n\ud83d\udd39 Older adults\n\ud83d\udd39 People with darker skin\n\ud83d\udd39 People who get little sun\n\ud83d\udd39 Breastfed infants without a supplement\n\n\ud83d\udea8 Signs of Deficiency\n\ud83d\udd39 Bone pain and muscle weakness\n\ud83d\udd39 Rickets in children\n\ud83d\udd39 Osteomalacia in adults\n\n\u2705 Patient Teaching\n\u2705 Eat vitamin D foods often\n\u2705 Ask the provider before high-dose supplements\n\u2705 Too much can raise calcium levels\n\n\ud83d\udca1 NCLEX MEMORY TIP:\n\nShort days, less sun? Let salmon be the one!\n\n\u2764\ufe0f Follow @ryan__glass for daily NCLEX practice questions!\n\n#NCLEX #NursingSchool #NCLEXPrep #VitaminD #Nutrition #BoneHealth #WinterHealth #NursingStudent #FutureRN #NursingEducation"
+  },
+  {
+   "topic": "Flu Recovery",
+   "question": "A client with the flu feels better and wants to go back to work. According to common public health advice, when is it usually okay?",
+   "options": [
+    "As soon as the cough is gone",
+    "The day after feeling better, even with fever",
+    "When improving and fever-free 24 hours without fever reducers",
+    "Only after 14 days at home"
+   ],
+   "answer": "C",
+   "rationale": "Return once symptoms are improving and there has been no fever for 24 hours without fever reducers.",
+   "fb_caption": "\ud83d\udc8a NCLEX PRACTICE QUESTION #{NUM}!\n\n\ud83e\udd12 Flu season is here. When is it safe to head back to work?\n\nThis is a HIGH-YIELD infection control question every nursing student should know! \ud83e\ude7a\n\n\ud83d\udc47 Comment your answer before checking!\n\n.\n.\n.\n.\n.\n.\n.\n.\n\n\u2705 Correct Answer: C. When improving and fever-free 24 hours without fever reducers\n\n\ud83e\udde0 Rationale: A client can usually return to normal activities once symptoms are getting better overall and there has been no fever for at least 24 hours without using fever-reducing medicine.\n\nFever reducers like acetaminophen can hide a fever, so the 24 hours must be without them.\n\nExtra care for the next few days, like masking and hand washing, helps protect others.\n\n\ud83d\udcda NCLEX Must-Know: Influenza\n\n\ud83e\udda0 How It Spreads\n\ud83d\udd39 Droplets from coughs and sneezes\n\ud83d\udd39 Touching contaminated surfaces, then the face\n\n\u26a0\ufe0f Common Signs\n\ud83d\udd39 Sudden fever and chills\n\ud83d\udd39 Body aches and tiredness\n\ud83d\udd39 Cough and sore throat\n\n\ud83d\udea8 When to Get Care Right Away\n\ud83d\udd39 Trouble breathing or chest pain\n\ud83d\udd39 Confusion or hard to wake\n\ud83d\udd39 Fever or cough that gets better, then worse\n\n\u2705 Patient Teaching\n\u2705 Cover coughs and wash hands often\n\u2705 Rest and drink plenty of fluids\n\u2705 Get a flu vaccine every year\n\n\ud83d\udca1 NCLEX MEMORY TIP:\n\n24 hours, no fever, no fever pills, feeling better. Then back to work!\n\n\u2764\ufe0f Follow @ryan__glass for daily NCLEX practice questions!\n\n#NCLEX #NursingSchool #NCLEXPrep #Influenza #FluSeason #InfectionControl #PublicHealth #NursingStudent #FutureRN #NursingEducation"
+  },
+  {
+   "topic": "Weightlifting and Blood Pressure",
+   "question": "A client with high blood pressure starts lifting weights at the gym. Which breathing instruction is best?",
+   "options": [
+    "Breathe out during the lift, never hold it",
+    "Hold your breath during each lift",
+    "Take fast, shallow breaths",
+    "Breathe only between sets"
+   ],
+   "answer": "A",
+   "rationale": "Holding the breath while lifting (Valsalva) causes sharp BP spikes. Exhale during the lift.",
+   "fb_caption": "\ud83d\udc8a NCLEX PRACTICE QUESTION #{NUM}!\n\n\ud83c\udfcb\ufe0f New gym routine and high blood pressure. How should this client breathe?\n\nThis is a HIGH-YIELD cardiac safety question every nursing student should know! \ud83e\ude7a\n\n\ud83d\udc47 Comment your answer before checking!\n\n.\n.\n.\n.\n.\n.\n.\n.\n\n\u2705 Correct Answer: A. Breathe out during the lift, never hold it\n\n\ud83e\udde0 Rationale: Holding the breath while straining is called the Valsalva maneuver.\n\nIt can cause sharp spikes in blood pressure, then sudden drops.\n\nBreathing out during the hardest part of the lift keeps pressure changes smaller and safer.\n\n\ud83d\udcda NCLEX Must-Know: Valsalva Maneuver\n\n\ud83d\udca8 What It Is\n\ud83d\udd39 Bearing down against a closed airway\n\ud83d\udd39 Happens with breath holding while lifting or straining\n\n\u26a0\ufe0f Why It Matters\n\ud83d\udd39 Sudden rise in blood pressure\n\ud83d\udd39 Can slow the heart rate\n\ud83d\udd39 Risky for heart disease and high BP\n\n\u2705 Patient Teaching\n\u2705 Exhale on the lift, inhale on the release\n\u2705 Start with lighter weights and more reps\n\u2705 Ask the provider before starting a new program\n\u2705 Avoid straining during bowel movements too\n\n\ud83d\ude91 Stop and Get Help If\n\ud83d\udd39 Chest pain or pressure\n\ud83d\udd39 Severe headache or dizziness\n\ud83d\udd39 Very short of breath\n\n\ud83d\udca1 NCLEX MEMORY TIP:\n\nLift and exhale. Never hold it in!\n\n\u2764\ufe0f Follow @ryan__glass for daily NCLEX practice questions!\n\n#NCLEX #NursingSchool #NCLEXPrep #BloodPressure #Hypertension #HeartHealth #ExerciseSafety #NursingStudent #FutureRN #NursingEducation"
+  }
+ ]
+}

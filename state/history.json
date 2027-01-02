@@ -10588,5 +10588,185 @@
   "num": "P456",
   "topic": "Dietary Fiber",
   "question": "A client's New Year's resolution is to eat more fiber. Which instruction is best?"
+ },
+ {
+  "num": 2053,
+  "topic": "Electrolytes",
+  "question": "A client's serum magnesium is 1.1 mg/dL. Which finding should the nurse expect?"
+ },
+ {
+  "num": 2054,
+  "topic": "Mental Health",
+  "question": "A client keeps piles of old newspapers and boxes that block the halls at home. He is very upset when anyone tries to throw them away. What is most likely?"
+ },
+ {
+  "num": 2055,
+  "topic": "Emergency",
+  "question": "During adult CPR, how fast should the nurse give chest compressions?"
+ },
+ {
+  "num": 2056,
+  "topic": "Cardiac",
+  "question": "The nurse hears a mid-systolic click over the mitral area in a young adult. Which condition does this suggest?"
+ },
+ {
+  "num": 2057,
+  "topic": "Maternity",
+  "question": "A healthy client is 28 weeks pregnant. About what fundal height should the nurse expect?"
+ },
+ {
+  "num": 2058,
+  "topic": "Dosage Calc",
+  "question": "A child's liquid medicine dose is 7.5 mL. The parent asks how many teaspoons this is. What should the nurse say?"
+ },
+ {
+  "num": 2059,
+  "topic": "Infection",
+  "question": "A week after a tick bite, a client has fever, headache and a spotted rash that started on the wrists and ankles. Which drug should the nurse expect?"
+ },
+ {
+  "num": 2060,
+  "topic": "Pharmacology",
+  "question": "A client is starting captopril for high blood pressure. When should the client take it?"
+ },
+ {
+  "num": 2061,
+  "topic": "Skin",
+  "question": "A client has a raised, shiny scar on the earlobe that has grown past the edges of an old piercing. What is this?"
+ },
+ {
+  "num": 2062,
+  "topic": "Cardiac",
+  "question": "A client arrives 30 minutes after chest pain began. The first troponin level is normal. What should the nurse expect next?"
+ },
+ {
+  "num": 2063,
+  "topic": "GI",
+  "question": "A client with a Crohn disease flare is placed on a low-residue diet. Which food fits this diet?"
+ },
+ {
+  "num": 2064,
+  "topic": "Safety",
+  "question": "A tornado warning is issued for the hospital area. What should the nurse do for clients?"
+ },
+ {
+  "num": 2065,
+  "topic": "Peds",
+  "question": "A child had bloody diarrhea after eating an undercooked hamburger. Now the child is pale, bruised and makes very little urine. What should the nurse suspect?"
+ },
+ {
+  "num": 2066,
+  "topic": "Pharmacology",
+  "question": "A ventilated client is on a vecuronium infusion. Why must sedation also be given?"
+ },
+ {
+  "num": 2067,
+  "topic": "Mental Health",
+  "question": "A woman caring for her husband with Alzheimer disease says she is exhausted and has not slept well in weeks. What should the nurse suggest?"
+ },
+ {
+  "num": 2068,
+  "topic": "Oncology",
+  "question": "A retired shipyard worker has a tumor of the pleura. Which past exposure is most linked to mesothelioma?"
+ },
+ {
+  "num": 2069,
+  "topic": "Renal",
+  "question": "A client with acute kidney injury voided 400 mL in the past 24 hours. About how much fluid should be allowed today?"
+ },
+ {
+  "num": 2070,
+  "topic": "End of Life",
+  "question": "The family of a dying client asks which signs mean death may be near. Which finding should the nurse describe?"
+ },
+ {
+  "num": 2071,
+  "topic": "Priority",
+  "question": "After report, which client should the nurse see first?"
+ },
+ {
+  "num": 2072,
+  "topic": "Endocrine",
+  "question": "After a thyroidectomy, which finding suggests injury to the laryngeal nerve?"
+ },
+ {
+  "num": 2073,
+  "topic": "Nutrition",
+  "question": "A vegetarian client wants a single plant food that is a complete protein. Which should the nurse suggest?"
+ },
+ {
+  "num": 2074,
+  "topic": "Cardiac",
+  "question": "Where should the nurse place the stethoscope to best hear the aortic valve?"
+ },
+ {
+  "num": 2075,
+  "topic": "Older Adult",
+  "question": "An older adult with high blood pressure says food tastes bland and keeps adding salt. Which suggestion is best?"
+ },
+ {
+  "num": 2076,
+  "topic": "Infection",
+  "question": "After a tropical trip, a client has high fever, severe body aches and pain behind the eyes. Dengue is suspected. Which pain reliever is safest?"
+ },
+ {
+  "num": 2077,
+  "topic": "Infection Control",
+  "question": "Before giving an IV drug through a central line, what should the nurse do with the needleless connector?"
+ },
+ {
+  "num": 2078,
+  "topic": "Endocrine",
+  "question": "A client's hemoglobin A1C is 6.0%. How should the nurse interpret this?"
+ },
+ {
+  "num": 2079,
+  "topic": "Legal",
+  "question": "At shift change, the opioid count does not match the record. What should the nurse do?"
+ },
+ {
+  "num": 2080,
+  "topic": "Neuro",
+  "question": "A client with Lewy body dementia has vivid visual hallucinations and stiff, slow movement. Which drug order should the nurse question?"
+ },
+ {
+  "num": 2081,
+  "topic": "Newborn",
+  "question": "The nurse sees tiny, firm white bumps on the roof of a newborn's mouth. What should the nurse tell the parents?"
+ },
+ {
+  "num": 2082,
+  "topic": "Peds",
+  "question": "A child's weight is at the 90th percentile for age. What does this mean?"
+ },
+ {
+  "num": 2083,
+  "topic": "Neuro",
+  "question": "The nurse grades a client's biceps reflex as 2+. What does this mean?"
+ },
+ {
+  "num": 2084,
+  "topic": "Pharmacology",
+  "question": "A client is prescribed hydrocortisone cream for eczema. Which instruction is correct?"
+ },
+ {
+  "num": 2085,
+  "topic": "Respiratory",
+  "question": "A client with sinus congestion wants to use a neti pot. Which water is safe to use?"
+ },
+ {
+  "num": "P457",
+  "topic": "Vitamin D",
+  "question": "During the short, dark days of winter, a client asks which food is a good source of vitamin D. Which food should the nurse suggest?"
+ },
+ {
+  "num": "P458",
+  "topic": "Flu Recovery",
+  "question": "A client with the flu feels better and wants to go back to work. According to common public health advice, when is it usually okay?"
+ },
+ {
+  "num": "P459",
+  "topic": "Weightlifting and Blood Pressure",
+  "question": "A client with high blood pressure starts lifting weights at the gym. Which breathing instruction is best?"
  }
 ]
